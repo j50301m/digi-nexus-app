@@ -1,0 +1,241 @@
+/* The memory marker and cost preview share the same cell width and gap. */
+
+@layer components {
+  .memory {
+    @apply flex items-center gap-3;
+  }
+
+  .memory-track {
+    @apply relative flex items-end rounded-md border border-border bg-surface px-1.5 pb-[9px] pt-[5px];
+    /* --mc = the active marker / pulse colour, set by the sign class below. */
+    --mc: var(--accent);
+    --mem-cell: clamp(13px, 3.3cqw, 22px);
+    --mem-gap: clamp(1px, 0.22cqw, 2px);
+    gap: var(--mem-gap);
+  }
+  .memory-track.is-you {
+    --mc: var(--you);
+  }
+  .memory-track.is-opp {
+    --mc: var(--opp);
+  }
+
+  .memory-cell {
+    @apply grid flex-none place-items-center rounded-[5px] border border-border font-mono font-bold tabular-nums text-fg-muted;
+    width: var(--mem-cell);
+    height: calc(var(--mem-cell) + 6px);
+    font-size: calc((var(--mem-cell) - 2px) * 0.8);
+    line-height: 1;
+    transition: color 0.12s, border-color 0.12s, background 0.12s;
+  }
+  .memory-cell.is-you {
+    color: color-mix(in srgb, var(--you) 75%, var(--fg));
+    border-color: color-mix(in srgb, var(--you) 32%, transparent);
+  }
+  .memory-cell.is-opp {
+    color: color-mix(in srgb, var(--opp) 78%, var(--fg));
+    border-color: color-mix(in srgb, var(--opp) 32%, transparent);
+  }
+  .memory-cell.is-zero {
+    @apply font-black text-fg;
+    border-color: var(--border-strong);
+  }
+  /* The current cell — coloured solid by the side that owns the memory. */
+  .memory-cell.is-active {
+    color: var(--bg);
+    font-weight: 900;
+    background: var(--mc);
+    border-color: var(--mc);
+    box-shadow: 0 0 12px 1px var(--mc);
+  }
+  .memory-cell.is-pulse {
+    animation: mem-cell-pulse 0.42s ease-out;
+  }
+  @keyframes mem-cell-pulse {
+    0% {
+      transform: translateY(0) scale(1);
+    }
+    35% {
+      transform: translateY(-5px) scale(1.12);
+      box-shadow: 0 0 14px 2px var(--mc);
+    }
+    100% {
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  /* Thin sliding marker along the bottom — left = track padding (6px); step = one cell + gap, so
+     it stays aligned to the cells at every board-scope cell size. */
+  .memory-marker {
+    @apply pointer-events-none absolute bottom-[2px] left-1.5 h-1 rounded-sm;
+    width: var(--mem-cell);
+    background: var(--mc);
+    transform: translateX(calc(var(--idx, 10) * (var(--mem-cell) + var(--mem-gap))));
+    transition: transform 0.28s cubic-bezier(0.2, 0.9, 0.3, 1.2), background 0.2s;
+    box-shadow: 0 0 8px 1px var(--mc);
+  }
+
+  /* Drag/hover cost preview: the projected landing span gets dashed frames tinted
+     by each cell's OWN side (--pc; opp landing = red, your side = blue, zero = warning), with
+     the cost value floating above the worst-case cell. One signal only — no separate ghost
+     frame stacked on the span cells. */
+  .memory-ghost-val {
+    @apply pointer-events-none absolute font-mono text-[11px] font-black tabular-nums;
+    /* --pc is consumed as `color` below, so every value it takes must be a TEXT variant. */
+    --pc: var(--accent-text);
+    top: -17px;
+    left: 6px;
+    width: var(--mem-cell);
+    text-align: center;
+    color: var(--pc);
+    text-shadow: 0 0 10px color-mix(in srgb, var(--pc) 60%, transparent);
+    transform: translateX(calc(var(--idx, 10) * (var(--mem-cell) + var(--mem-gap))));
+    transition: transform 0.18s ease;
+    white-space: nowrap;
+  }
+  .memory-ghost-val.is-you {
+    --pc: var(--you-text);
+  }
+  .memory-ghost-val.is-opp {
+    --pc: var(--opp-text);
+  }
+  .memory-ghost-val.is-zero {
+    /* The TEXT variant — this is an 11px readout, not a border or a tint. */
+    --pc: var(--warning-text);
+  }
+  /* The projected span between best/worst landings — framed by each cell's own side colour
+     (NOT the current marker's --mc, which reads as a contradictory second colour when the
+     landing is on the other side of the gauge). */
+  .memory-cell.is-preview {
+    --pc: var(--warning); /* the zero cell */
+    border: 2px dashed var(--pc);
+    background: color-mix(in srgb, var(--pc) 14%, transparent);
+  }
+  .memory-cell.is-preview.is-you {
+    --pc: var(--you);
+  }
+  .memory-cell.is-preview.is-opp {
+    --pc: var(--opp);
+  }
+
+  /* Cross-zero handoff flash + label across the whole track. */
+  .memory-handoff {
+    @apply pointer-events-none absolute rounded-md opacity-0;
+    inset: -3px;
+    box-shadow: 0 0 0 2px var(--hc, var(--accent)), 0 0 40px 6px color-mix(in srgb, var(--hc, var(--accent)) 55%, transparent);
+  }
+  .memory-handoff.is-toYou {
+    --hc: var(--you);
+  }
+  .memory-handoff.is-toOpp {
+    --hc: var(--opp);
+  }
+  .memory-handoff.is-fire {
+    animation: mem-handoff-pulse 0.85s ease-out;
+  }
+  @keyframes mem-handoff-pulse {
+    0% {
+      opacity: 0;
+    }
+    25% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+  .memory-handoff-text {
+    @apply absolute left-1/2 whitespace-nowrap text-[12px] font-black uppercase tracking-wider opacity-0;
+    top: -22px;
+    color: var(--hc, var(--accent));
+    text-shadow: 0 0 16px color-mix(in srgb, var(--hc, var(--accent)) 60%, transparent);
+    transform: translateX(-50%) translateY(8px);
+  }
+  .memory-handoff-text.is-toYou {
+    --hc: var(--you);
+  }
+  .memory-handoff-text.is-toOpp {
+    --hc: var(--opp);
+  }
+  .memory-handoff-text.is-fire {
+    animation: mem-handoff-text 1.1s cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
+  @keyframes mem-handoff-text {
+    0% {
+      opacity: 0;
+      transform: translateX(-50%) translateY(8px);
+    }
+    20% {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    78% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+      transform: translateX(-50%) translateY(-8px);
+    }
+  }
+
+  /* Readout: the cost about to be paid while previewing (idle it renders nothing but keeps
+     its footprint — width AND height — so the centre bar never shifts and the absolutely-
+     positioned delta float stays anchored where the value line used to sit). */
+  .memory-readout {
+    @apply relative flex shrink-0 flex-col leading-tight;
+    min-width: 54px;
+    /* The populated height exactly: 22px value × 1.25 leading (27.5) + 10px side × 1.25
+       (12.5). At 38px the preview spans OVERFLOWED the reserve by 2px, grew the centre bar,
+       and pulsed the whole table's fit-scale on every drag-over. */
+    min-height: 40px;
+  }
+  .memory-value {
+    @apply font-mono text-[22px] font-black tabular-nums text-fg;
+    transition: color 0.3s;
+  }
+  .memory-value.is-you {
+    color: var(--you-text);
+  }
+  .memory-value.is-opp {
+    color: var(--opp-text);
+  }
+  /* The readout doubles as the cost display while previewing; a landing at
+     exactly 0 keeps the turn but sits on the edge — warn-tint it like the ghost. */
+  .memory-value.is-zero {
+    color: var(--warning-text);
+  }
+  .memory-side {
+    @apply text-[10px] font-bold uppercase tracking-wider text-fg-muted;
+  }
+  .memory-delta {
+    @apply absolute left-full ml-2 whitespace-nowrap font-mono text-base font-black opacity-0;
+    top: 0;
+  }
+  .memory-delta.is-gain {
+    color: var(--accent-2-text);
+  }
+  .memory-delta.is-loss {
+    color: var(--opp-text);
+  }
+  .memory-delta.is-show {
+    animation: mem-delta-rise 1s cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+  }
+  @keyframes mem-delta-rise {
+    0% {
+      opacity: 0;
+      transform: translateY(14px) scale(0.8);
+    }
+    20% {
+      opacity: 1;
+      transform: translateY(0) scale(1.05);
+    }
+    70% {
+      opacity: 1;
+      transform: translateY(-6px) scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(-26px) scale(0.95);
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "audit_date": "2026-10-04",
+  "policy": "Keep raw snapshot immutable. Effect-text corrections feed the current importer; non-effect entries remain pending until their exact field is implemented. Latest official ruling/errata outranks card tables; preserve source and translation qualifications.",
+  "patches": [
+    {
+      "card_number": "P-058",
+      "path": [
+        "localizations",
+        "en",
+        "effect"
+      ],
+      "kind": "official-image-correction",
+      "snapshot_value": "[When Digivolving] Trash the top 3 cards of your deck. Then, if you have a Tamer in play, this Digimon gets +3000 DP for the turn.",
+      "value": "[Your Turn] While you have a red Tamer in play, this Digimon can also attack your opponent's unsuspended Digimon.",
+      "sources": [
+        "https://world.digimoncard.com/images/cardlist/card/P-058.png",
+        "https://digimoncard.com/cards/?category=503901&search=true"
+      ],
+      "note": "Official EN table copied P-047 text; use the actual P-058 official image.",
+      "review_status": "reviewed",
+      "review_record": "overrides-review.json"
+    },
+    {
+      "card_number": "LM-020",
+      "path": [
+        "localizations",
+        "ja",
+        "effect"
+      ],
+      "kind": "official-ruling-wording",
+      "snapshot_value": "【進化時】デジモン1体を持ち主のセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中から1枚を相手のデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンは宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。",
+      "value": "【進化時】デジモン1体を持ち主のセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中から1枚を相手のデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンはこのデジモン以外の、宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。",
+      "sources": [
+        "https://digimoncard.com/rule/?card_no=LM-020"
+      ],
+      "note": "Q4003 corrected the wording on 2024-08-01; Q4011 confirms other friendly effects are also excluded. Other languages require official errata or reviewed annotated translation before display; their old source is preserved.",
+      "review_status": "reviewed",
+      "review_record": "overrides-review.json"
+    },
+    {
+      "card_number": "LM-013",
+      "path": [
+        "localizations",
+        "en",
+        "effect"
+      ],
+      "kind": "official-errata",
+      "snapshot_value": "{Hand} [Counter] ＜Blast Digivolve＞ (One of your Digimon may digivolve into this card without paying the cost.) [On Play] [When Digivolving] Suspend 1 of your opponent's Digimon. Then, if they have no unsuspended Digimon, gain 2 memory. [When Attacking] You may play 1 Digimon card with [Angoramon] in its text from your hand without paying the cost. At the end of your opponent’s turn, return that Digimon to the hand.\n[Special Rule] ＜Overflow (-4)＞ (As this card moves from the battle area or under a card to another area, lose 4 memory.)",
+      "value": "{Hand} [Counter] ＜Blast Digivolve＞ (One of your Digimon may digivolve into this card without paying the cost.) [On Play] [When Digivolving] Suspend 1 of your opponent's Digimon. Then, if they have no unsuspended Digimon, gain 2 memory. [When Attacking] You may play 1 Digimon card with [Angoramon] in its text from your hand without paying the cost. At the next end of your opponent’s turn, return that Digimon to the hand.\n[Special Rule] ＜Overflow (-4)＞ (As this card moves from the battle area or under a card to another area, lose 4 memory.)",
+      "sources": [
+        "https://world.digimoncard.com/rule/errata_card/"
+      ],
+      "note": "2025-04-25 errata says at the next end of your opponent’s turn. It means the next occurrence of that end timing, not necessarily a turn after the currently running opponent turn.",
+      "review_status": "reviewed",
+      "review_record": "overrides-review.json"
+    },
+    {
+      "card_number": "P-190",
+      "path": [
+        "localizations",
+        "en",
+        "effect"
+      ],
+      "kind": "official-semantic-deduplication",
+      "snapshot_value": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[On Play] ＜Draw 1＞\n[Link DP] +2000 DP\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Linking] ＜Draw 1＞\n＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)[When Linking] ＜Draw 1＞",
+      "value": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[On Play] ＜Draw 1＞\n[Link DP] +2000 DP\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Linking] ＜Draw 1＞",
+      "sources": [
+        "https://world.digimoncard.com/cards/?category=522901&search=true"
+      ],
+      "note": "One Link Condition and one Link Effect are printed; the trailing unlabelled copy duplicates them. JA Link DP is mislabeled Special Rule by sync, not a true Rule or Inherited effect. See P box inventory.",
+      "review_status": "reviewed",
+      "review_record": "overrides-review.json"
+    },
+    {
+      "card_number": "LM-020",
+      "path": [
+        "localizations",
+        "en",
+        "effect"
+      ],
+      "kind": "reviewed-ruling-translation",
+      "snapshot_value": "[When Digivolving] By placing 1 Digimon on top of its owner's security stack, reveal all of your opponent's security cards, and place 1 card among them on top of your opponent's deck. Shuffle the rest and return them to the security stack. [Start of Opponent's Turn] Declare 1 card category. Then, reveal the top card of your opponent's deck. If that card is of the declared category, this Digimon isn't affected by the effects of that card category for the turn. Return the revealed card to the top or the bottom of your opponent's deck.",
+      "value": "[When Digivolving] By placing 1 Digimon on top of its owner's security stack, reveal all of your opponent's security cards, and place 1 card among them on top of your opponent's deck. Shuffle the rest and return them to the security stack. [Start of Opponent's Turn] Declare 1 card category. Then, reveal the top card of your opponent's deck. If that card is of the declared category, this Digimon isn't affected by the effects of other cards/Digimon of that card category for the turn. Return the revealed card to the top or the bottom of your opponent's deck.",
+      "sources": [
+        "https://digimoncard.com/rule/?card_no=LM-020"
+      ],
+      "note": "Nonofficial correction of the omitted self exclusion in Q4003/Q4011; other original EN sentences retain the original official wording.",
+      "review_status": "reviewed",
+      "origin": "unofficial_translation",
+      "label": "非官方翻譯",
+      "source_language": "ja",
+      "source_effective_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27",
+      "review_record": "overrides-review.json"
+    },
+    {
+      "card_number": "LM-020",
+      "path": [
+        "localizations",
+        "zh-Hant",
+        "effect"
+      ],
+      "kind": "reviewed-ruling-translation",
+      "snapshot_value": "【進化時】將1隻數碼寶貝放置在其持有者的安全區上面，並翻開對方全數安全區卡片，將其中1張卡片放置在對方卡組上面。其餘卡片洗牌後放回安全區。【對方回合開始時】宣告出1種卡片種類。之後，從對方卡組最上面翻開1張卡片，若該卡片為宣告的卡片種類，在回合結束前，此數碼寶貝不受宣告的卡片種類的效果影響。將翻開的卡片放回對方卡組的上面或下面。",
+      "value": "【進化時】將1隻數碼寶貝放置在其持有者的安全區上面，並翻開對方全數安全區卡片，將其中1張卡片放置在對方卡組上面。其餘卡片洗牌後放回安全區。【對方回合開始時】宣告出1種卡片種類。之後，從對方卡組最上面翻開1張卡片，若該卡片為宣告的卡片種類，在回合結束前，此數碼寶貝不受此數碼寶貝以外、宣告的卡片種類的效果影響。將翻開的卡片放回對方卡組的上面或下面。",
+      "sources": [
+        "https://digimoncard.com/rule/?card_no=LM-020"
+      ],
+      "note": "Nonofficial correction of the omitted self exclusion in Q4003/Q4011; includes both players other sources.",
+      "review_status": "reviewed",
+      "origin": "unofficial_translation",
+      "label": "非官方翻譯",
+      "source_language": "ja",
+      "source_effective_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27",
+      "review_record": "overrides-review.json"
+    },
+    {
+      "card_number": "LM-020",
+      "path": [
+        "localizations",
+        "zh-Hans",
+        "effect"
+      ],
+      "kind": "reviewed-ruling-translation",
+      "snapshot_value": "【进化时】可将1只数码宝贝置于其持有者的安防区最上方，并翻开对方的所有安防卡牌，将其中1张卡牌置于对方的卡组最上方。切洗剩余的卡牌并放回安防区。\n【对方的回合开始时】宣言一种卡牌类别。此后，翻开对方卡组最上方的1张卡牌，若该卡牌为宣言的卡牌类别，则直到回合结束为止，此数码宝贝不受宣言卡牌类别的效果影响。将翻开的卡牌放回到对方的卡组最上方或最下方。",
+      "value": "【进化时】可将1只数码宝贝置于其持有者的安防区最上方，并翻开对方的所有安防卡牌，将其中1张卡牌置于对方的卡组最上方。切洗剩余的卡牌并放回安防区。\n【对方的回合开始时】宣言一种卡牌类别。此后，翻开对方卡组最上方的1张卡牌，若该卡牌为宣言的卡牌类别，则直到回合结束为止，此数码宝贝不受此数码宝贝以外、宣言卡牌类别的效果影响。将翻开的卡牌放回到对方的卡组最上方或最下方。",
+      "sources": [
+        "https://digimoncard.com/rule/?card_no=LM-020"
+      ],
+      "note": "Nonofficial correction of the omitted self exclusion in Q4003/Q4011; includes both players other sources.",
+      "review_status": "reviewed",
+      "origin": "unofficial_translation",
+      "label": "非官方翻譯",
+      "source_language": "ja",
+      "source_effective_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27",
+      "review_record": "overrides-review.json"
+    },
+    {
+      "card_number": "P-072",
+      "path": [
+        "localizations",
+        "zh-Hant",
+        "inherited_effect"
+      ],
+      "kind": "reviewed-ruling-translation",
+      "snapshot_value": "【雙方回合】名稱包含「暴龍獸」或「奧米加獸」的此數碼寶貝因對方的效果即將消滅，或放回手牌、卡組時，從此數碼寶貝的進化元中，廢除2張相同Lv.的卡片，此數碼寶貝即不會消滅，不會放回手牌、卡組。",
+      "value": "【雙方回合】名稱包含「暴龍獸」或「奧米加獸」的此數碼寶貝因效果即將消滅，或放回手牌、卡組時，從此數碼寶貝的進化元中，廢除2張相同Lv.的卡片，此數碼寶貝即不會消滅，不會放回手牌、卡組。",
+      "sources": [
+        "https://digimoncard.com/cards/?category=503901&search=true",
+        "https://world.digimoncard.com/cards/?category=522901&search=true"
+      ],
+      "note": "JA and EN both allow either player effect; Hant table incorrectly limits it to opponent effects. Remaining wording retains the original official localization.",
+      "review_status": "reviewed",
+      "origin": "unofficial_translation",
+      "label": "非官方翻譯",
+      "source_language": "ja",
+      "source_effective_sha256": "8d4589f430b2ff913c42bc58720cd9808f63c0371df632786a14d9e44aac9419",
+      "review_record": "overrides-review.json"
+    }
+  ],
+  "semantic_notes": [
+    {
+      "card_number": "P-009",
+      "field": "localizations.zh-Hans.digi_types",
+      "problem": "CN API says Mammal instead of Reptile. The structured localization patch corrects it using the JA/EN identity and official CN P-001 trait terminology.",
+      "sources": [
+        "https://digimoncard.com/cards/?category=503901&search=true",
+        "https://hk.digimoncard.com/cardlist/?category=507017&search=true"
+      ]
+    },
+    {
+      "card_number": "P-190",
+      "field": "Link",
+      "problem": "JA labels Link DP as Special Rule; EN duplicates Link lines. Link condition/effect/DP are separate semantic boxes, never inherited or Rule.",
+      "sources": [
+        "https://digimoncard.com/cards/?category=503901&search=true",
+        "https://world.digimoncard.com/cards/?category=522901&search=true"
+      ]
+    },
+    {
+      "card_numbers": [
+        "P-072",
+        "P-073",
+        "P-101"
+      ],
+      "field": "effect wording",
+      "problem": "Current permanent Card Rule follows the 2026-04-17 official change and Q4173/Q4175/Q4186, not the legacy effect text. See P per-box Rule records before publication.",
+      "sources": [
+        "https://digimoncard.com/rule/revised/"
+      ]
+    }
+  ]
+}

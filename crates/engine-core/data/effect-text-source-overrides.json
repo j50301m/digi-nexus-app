@@ -1,0 +1,1291 @@
+{
+  "EX10-016": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "4fda599c5defc23bc03a7af76f912eb2406fb4cd67d31b09c320512651558526",
+        "text": "[Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[Your Turn] [Once Per Turn] When this Digimon gets linked, you may suspend 1 of your opponent's Digimon.\n＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[When Attacking] By trashing 1 of this Digimon's link cards, suspend 2 of your opponent's Digimon.\n[Linked Together] +2000 DP",
+        "source_url": "https://en.digimoncard.com/cardlist/?category=508033&search=true"
+      }
+    }
+  },
+  "BT12-030": {
+    "ja": {
+      "effect": {
+        "corpus_sha256": "459455b290390f282eb8eb2793658e03714c20a9e75015a46c9b0587e0066c6c",
+        "text": "[特殊進化] 〔進化〕「パイルドラモン」か「ディノビーモン」から3\n【進化時】このデジモンの進化元に、青のカードがあるとき、このデジモンをアクティブにする。緑のカードがあるとき、相手のデジモン1体をレストさせる。【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに進化コストを支払って進化できる。この効果で進化するとき、支払う進化コスト-2。",
+        "source_url": "https://digimoncard.com/images/cardlist/card/BT12-030.png?04"
+      }
+    }
+  },
+  "BT2-104": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "【主要】將我方1隻持有《格擋》的數碼寶貝置為活動狀態。",
+        "source_url": "https://digimoncard.com/cards/?search=true&card_no=BT2-104",
+        "source_language": "ja",
+        "translation": true,
+        "review": {
+          "reviewed_by": "Independent source review",
+          "reviewed_at": "2026-10-05",
+          "source_sha256": "5f9dd333b566a09cbf65fe995df991ef68d72127f7bc40b08a024eee092a46e5",
+          "text_sha256": "52a765c1746b3f04edf862c03732903469638117032283c31a74cce37c76f239"
+        }
+      },
+      "security_effect": {
+        "corpus_sha256": "72b6769389e3fb87ed6da0b63819e3d1a6402e1b6cee32a9e29946c4eea049fd",
+        "text": "【安全區】將我方持有《格擋》的數碼寶貝全體置為活動狀態，並在這個回合，DP值+5000。",
+        "source_url": "https://digimoncard.com/cards/?search=true&card_no=BT2-104",
+        "source_language": "ja",
+        "translation": true,
+        "review": {
+          "reviewed_by": "Independent source review",
+          "reviewed_at": "2026-10-05",
+          "source_sha256": "a011401c633de8e67600b92498c25f02844046c7fe58a1c9012404573e2dd693",
+          "text_sha256": "0f178b2d31aae72dd1dd46a9189281081c2b5f32f7244a90a8a399be1c591436"
+        }
+      }
+    }
+  },
+  "BT7-091": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "273954328c5a057d6d5237492d47da295712d0dcc4d603dbc674e72e237b84ef",
+        "text": "【登場時】《1抽》（從我方的卡組中抽取1張卡片）。之後，廢除我方手牌1張。",
+        "source_url": "https://hk.digimoncard.com/cardlist/?search=true&card_no=BT7-091"
+      }
+    }
+  },
+  "BT7-090": {
+    "zh-Hans": {
+      "security_effect": {
+        "corpus_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "【安防】不支付费用登场此卡牌。",
+        "source_url": "https://digimoncard-1258002530.file.myqcloud.com/DTCG/ch_BT7-090.png"
+      }
+    }
+  },
+  "EX3-057": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "e4179ad670264fe692c673092431d9614f59f033080a08895b82b91bd3c939b8",
+        "text": "進化:由『名稱包含「基爾獸」』為2【進化時】消滅對方1隻DP值3000以下的數碼寶貝。以此效果沒有消滅對方的數碼寶貝時，從雙方卡組最上面廢除2張卡片。",
+        "source_url": "https://digimoncard.com/cards/?search=true&card_no=EX3-057",
+        "source_language": "ja",
+        "translation": true,
+        "review": {
+          "reviewed_by": "Independent source review",
+          "reviewed_at": "2026-10-05",
+          "source_sha256": "5992041ab5cd1a8a14ec868f498a5e5c94ed6c6d285a859949ea66b567464edc",
+          "text_sha256": "306d8cfca67b6ba452bd978a3f81efc9d38165d25a44ea355bd9c10ed1233c05"
+        }
+      }
+    }
+  },
+  "BT25-085": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "404809b3b08106e258ebe01cb02a68abe58077114d804f4f0d0f2c09b8ed2dbb",
+        "text": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3《格擋》【進化時】【攻擊時】［每回合1次］從我方手牌中或從此數碼寶貝的進化元中，1張擁有「三槍手」/「TS」特徵的行動卡不需耗費消耗值即可使用。【進化時】【攻擊時】【反擊】［每回合1次］從我方數碼寶貝的進化元中或連線卡片中，廢除1張行動卡，並將此數碼寶貝置為活動狀態。\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）",
+        "source_url": "https://hk.digimoncard.com/cardlist/?category=507038&search=true"
+      }
+    }
+  },
+  "ST6-04": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "1351c88bc57f6d6236e17e24e39be6a9f37f794acbc4b94765c5ef8c7fdd36f6",
+        "text": "【登場時】可以從我方廢卡區中，將1張使用消耗值為1或7的紫色行動卡放回手牌。",
+        "source_url": "https://digimoncard.com/cardlist/?search=true&card_no=ST6-04",
+        "source_language": "ja",
+        "translation": true,
+        "review": {
+          "reviewed_by": "Independent review",
+          "reviewed_at": "2026-09-27",
+          "source_sha256": "a3ffe2ddd0fe8b0ccc28526fdaa61ff3c7f99148ec6b045a4e70216a00daf6b0",
+          "text_sha256": "d29aa16cf14023a0fd0ad5703cbf266fca1d4c4930410c2fb2c1277bf983df2e"
+        }
+      }
+    }
+  },
+  "BT17-100": {
+    "zh-Hant": {
+      "inherited_effect": {
+        "corpus_sha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+        "text": "【雙方回合】此數碼寶貝因對方效果將離開戰鬥區時，可消滅我方其他1隻「超惡魔獸」，使此數碼寶貝不離開。【對方回合結束時】從此數碼寶貝的進化元中，將1張「終末之鐘」放置在戰鬥區。",
+        "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT17-100.png",
+        "source_language": "ja",
+        "translation": true,
+        "review": {
+          "reviewed_by": "Independent review",
+          "reviewed_at": "2026-09-27",
+          "source_sha256": "bdd736c0b67b69534829dea9ecf6da60013ffd6f8c5dcb8b527a4af7df7467ce",
+          "text_sha256": "f0b3033c31c98ab07987222642dba0e762394375b2022d95bf78735458298d55"
+        }
+      }
+    }
+  },
+  "BT23-044": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "360edf7eddc36fe25427db6357e7e71620efcb816452c1ac081ff38d5c7d4ec1",
+        "text": "〔進化〕擁有「CS」特徵Lv.4:消耗值3這張卡片從手牌中登場時，若場上存在我方的「神代悠子」或擁有「CS」特徵的數碼寶貝，耗費登場消耗值-3。【登場時】【進化時】使1隻數碼寶貝休息，在對方回合結束前，我方1隻含有「植物型」/「妖精型」特徵或擁有「CS」特徵的數碼寶貝不會因對方的效果而放回手牌/卡組。",
+        "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT23-044.png",
+        "source_language": "ja",
+        "translation": true,
+        "review": {
+          "reviewed_by": "Independent review",
+          "reviewed_at": "2026-09-27",
+          "source_sha256": "dd6018de207e863ead6b99f208ed1356753543c26fe971762b367543ffa2387f",
+          "text_sha256": "6cc5d106b1c9d4e84d9af230ce5723072e137b1d37205d6f141b414993d80bce"
+        }
+      }
+    }
+  },
+  "BT23-067": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "2d94eccdd49b1890b72492224462ada5f013ea32d4ceb9e7148db1b879fa8541",
+        "text": "〔進化〕擁有「CS」特徵Lv.4:消耗值3這張卡片從手牌中登場時，若場上存在我方的「天女獸」/「御神樂米蕾」，耗費登場消耗值-3。《格擋》【登場時】【進化時】消滅對方1隻Lv.4以下的數碼寶貝。",
+        "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT23-067.png",
+        "source_language": "ja",
+        "translation": true,
+        "review": {
+          "reviewed_by": "Independent review",
+          "reviewed_at": "2026-09-27",
+          "source_sha256": "124b8c53a15565d8a1ea7129bf0276acc71196fd473587f0040dedcf2c40bffc",
+          "text_sha256": "e853149c6d723774a10a600808e9343f6c2db02b996e500b7231d3546fb5fb9b"
+        }
+      }
+    }
+  },
+  "P-059": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "166575dd60b897f2925feef091d063a8e4803fd4e89037e95d4182e2eb8ced98",
+        "text": "",
+        "source_url": "https://world.digimoncard.com/images/cardlist/card/P-059.png",
+        "review": {
+          "reviewed_by": "Source preparation; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "evidence": {
+          "note": "English image has no Main effect; inherited retained."
+        }
+      }
+    }
+  },
+  "P-060": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "0d08db994917a2e67043aeb3824bcad28b8a68a46654bf44796eb2dfa5d95820",
+        "text": "",
+        "source_url": "https://world.digimoncard.com/images/cardlist/card/P-060.png",
+        "review": {
+          "reviewed_by": "Source preparation; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "evidence": {
+          "note": "English image has no Main effect; inherited retained."
+        }
+      },
+      "inherited_effect": {
+        "corpus_sha256": "08156c66f7ba65c494e03cdeb86b8f3762751f250627f33b6a552c2c99e645b4",
+        "text": "[When Attacking][Once Per Turn] If you have a [Ruli Tsukiyono] in play, gain 1 memory.",
+        "source_url": "https://world.digimoncard.com/rule/errata_card/index.php#P-060",
+        "review": {
+          "reviewed_by": "Source preparation; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "0e44d8fc2c2d7d0c7e2b8929b69a293de287aa2abaa6643fdfd5144ee72a2109"
+        },
+        "evidence": {
+          "note": "Official errata 2022-04-22; current image prints Ruli."
+        }
+      }
+    }
+  },
+  "P-045": {
+    "en": {
+      "inherited_effect": {
+        "corpus_sha256": "c301680ca28574d56cc52e6f7c12212df6c6356a6970487c1191e4781e32cbc9",
+        "text": "[All Turns] All of your other Digimon with the same name as this Digimon gain ＜Decoy (Black/White)＞. (When one of your other black or white Digimon would be deleted by an opponent's effect, you may delete this Digimon to prevent that deletion.)",
+        "source_url": "https://world.digimoncard.com/rule/errata_card/index.php#P-045",
+        "review": {
+          "reviewed_by": "Source preparation; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "8232f0d107025f6776b838d89f38fd035a2ec409b04b577c237be1a9f5798699"
+        },
+        "evidence": {
+          "note": "Official errata 2021-11-12: other recipients and opponent-effect reminder."
+        }
+      }
+    },
+    "zh-Hans": {
+      "inherited_effect": {
+        "corpus_sha256": "77ec8a30771d291d685f5baba2d6d96718b42a6b39cf93629514941418ef3bc5",
+        "text": "【双方的回合】我方所有与此数码宝贝名称相同的其他数码宝贝获得≪诱饵《黑》《白》≫（当我方其它黑色或白色数码宝贝因对方的效果将要被消灭时，可消灭此数码宝贝，并使其中的1只黑色或白色数码宝贝不会被消灭）效果。",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-045",
+        "review": {
+          "reviewed_by": "Source preparation; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "503ce39e57d68c7d382f61201809a71224e8f24ba0faaa94abe279f708d749ca",
+          "source_sha256": "4c9e7322428f4d109832fed7616defe9ea8c5e06a58f100d31e113e9125186b4"
+        },
+        "evidence": {
+          "note": "Japanese authority plus English errata; CN API and image omit other. This is not official CN errata."
+        },
+        "source_language": "ja",
+        "translation": true
+      }
+    }
+  },
+  "P-057": {
+    "zh-Hans": {
+      "inherited_effect": {
+        "corpus_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "【我方的回合】此数码宝贝为Lv.6或更高等级的期间，此数码宝贝的DP+2000。",
+        "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=10000",
+        "review": {
+          "reviewed_by": "Source preparation; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "a8da3084714f4da23e0f49a437d7dec1af58e0477f521c77ab68f92b23b154b0"
+        },
+        "evidence": {
+          "note": "Transcribed from the official API-linked Chinese image; API text field is empty.",
+          "image_url": "https://source.windoent.com/DTCG/P-057.png"
+        }
+      }
+    }
+  },
+  "P-041": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "668eae3edc241fc4d94f8f6d832f4c0b15318c60b694543edb27fdd01e3fa9f6",
+        "text": "【攻擊時】《1抽》（從我方的卡組中抽取1張卡片）。",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-041",
+        "review": {
+          "reviewed_by": "Source preparation; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "52d0f4303753b571c905ef4d558e1149eef6915533a467207760a556601a4361",
+          "source_sha256": "8aa3bdf577899511b96a410353bf4ff0911512c939c36b64241d4cb67dfd2d15"
+        },
+        "evidence": {
+          "note": "Japanese authority correction retaining HK first sentence; no published HK corrected full field. HK-hosted image is Japanese."
+        },
+        "source_language": "ja",
+        "translation": true
+      }
+    }
+  },
+  "P-032": {
+    "zh-Hant": {
+      "inherited_effect": {
+        "corpus_sha256": "55f895b4242973116f71b72545da1b68e22daa3414d457762a60e88e3877e544",
+        "text": "【我方回合】這張卡片因此數碼寶貝發揮的《數碼爆裂》而被廢除時，在這個回合，我方1隻數碼寶貝獲得《干擾》（此數碼寶貝與安全區數碼寶貝對戰不會消滅）。",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-032",
+        "review": {
+          "reviewed_by": "Source preparation; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "d810fb874bc9f7130da72611faad13c7586caeaad524c3196fcb269b646fd468",
+          "source_sha256": "199714330b7dab8d83dff38737d83ea8c169d96c30e284f9e571b928045704da"
+        },
+        "evidence": {
+          "note": "Japanese physical-card subject translated; HK-hosted image is Japanese, not corrected Chinese."
+        },
+        "source_language": "ja",
+        "translation": true
+      }
+    }
+  },
+  "P-023": {
+    "ja": {
+      "effect": {
+        "corpus_sha256": "b883bbcc210b591a694ca72693148d18273d341ef6716a3a7d7458779158b659",
+        "text": "【メイン】自分の「高石タケル」がいるとき、自分の「パタモン」1体を自分のセキュリティの下に裏向きで置く。そのデジモンの進化元は破棄する。",
+        "source_url": "https://digimoncard.com/images/cardlist/card/P-023.png",
+        "review": {
+          "reviewed_by": "Root and source author viewed official Japanese image; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "3e5c711b33c3f9ba86ff5e79ff5d0ec246674e08e38ecfe66b6ce2421082acfa"
+        },
+        "evidence": {
+          "note": "Personally viewed official Japanese image; the referenced exact name has no added whitespace. This is a field-specific HTML correction, not a global matcher normalization."
+        }
+      }
+    }
+  },
+  "P-024": {
+    "ja": {
+      "effect": {
+        "corpus_sha256": "d23d54a47cbea54ec93bf06f3c244b0f21f9409a11771f20b919330643cddd5a",
+        "text": "【メイン】自分の「八神太一」がいるとき、自分の「アグモン」1体をデッキの下に戻すことで、≪3ドロー≫（自分のデッキからカードを3枚引く）。そのデジモンの進化元は破棄する。",
+        "source_url": "https://digimoncard.com/images/cardlist/card/P-024.png",
+        "review": {
+          "reviewed_by": "Root and source author viewed official Japanese image; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "248ff7bf1edbec91452d3085e2a1e2dfaf98761a015973776c8f7e289d3ae555"
+        },
+        "evidence": {
+          "note": "Personally viewed official Japanese image; the referenced exact name has no added whitespace. This is a field-specific HTML correction, not a global matcher normalization."
+        }
+      }
+    }
+  },
+  "P-061": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "97464544b3b8cb01972e3958c00ab06cb5c081ee3ff230edcbec783595b7b391",
+        "text": "",
+        "source_url": "https://world.digimoncard.com/images/cardlist/card/P-061.png?260529",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "evidence": {
+          "image_url": "https://world.digimoncard.com/images/cardlist/card/P-061.png?260529",
+          "note": "Official EN image prints no upper effect. JA/Hant/Hans agree; current EN HTML repeats P-050 effects and also has an incorrect DP."
+        }
+      }
+    }
+  },
+  "P-088": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "43f58c44245aeea7d259ff3f411526bb2fa74fa48163200269def68a852ab244",
+        "text": "[When Digivolving] By placing 1 card with [Gammamon] in its name from your hand as this Digimon's bottom digivolution card, this Digimon gets +2000 DP for the turn.\n[When Attacking] Delete 1 of your opponent's Digimon with 6000 DP or less. If this Digimon has 12000 DP or more, delete 2 such Digimon instead.",
+        "source_url": "https://world.digimoncard.com/images/cardlist/card/P-088.png?260529",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "c85aba5dabf28a87c75b47d9b8c774586e3c1292ee74a927a285e9af96ff516d"
+        },
+        "evidence": {
+          "image_url": "https://world.digimoncard.com/images/cardlist/card/P-088.png?260529",
+          "note": "Transcribed from the current official EN image: exactly one card from hand, rather than an unspecified Digimon in play. JA image agrees."
+        }
+      }
+    }
+  },
+  "P-089": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "4b3c16cb8fd0ebba1894d6a2aa228ceb10988d5d8cb9791c0efc0e5d0a2ac491",
+        "text": "[When Digivolving] Trash up to 3 blue cards in your hand. For each one, you may trash any 1 card under your opponent's Digimon or Tamers. Then, until the end of your opponent's next turn, 1 of their Digimon or Tamers without cards under it can't suspend.\n[Opponent's Turn][Once Per Turn] When an opponent's Digimon attacks, by returning 3 cards with [Jellymon] in their texts from your trash to the bottom of the deck, end the attack.",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-089",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "bdb7948008a3efd2a734d0d788337212b63a5522bd7beab6423156323a0f818b",
+          "source_sha256": "9c1f06eca034fec5bd8b1f80c971ce833c9199b0f5631f4cde93c1dcdc80237f"
+        },
+        "evidence": {
+          "image_url": "https://digimoncard.com/images/cardlist/card/P-089.png?04",
+          "note": "JA-based unofficial correction: preserve the attached-card trash action established by EN/JA images, but explicitly end at the next opponent turn as the JA/Hans text requires. EN image omits next; Q4181 only proves the complete three-card payment and does not resolve duration.",
+          "additional_evidence": [
+            {
+              "image_url": "https://world.digimoncard.com/images/cardlist/card/P-089.png?260529",
+              "printed_duration": "until the end of your opponent's turn",
+              "note": "Official EN card image omits next; retained as evidence of the language discrepancy, not authority for the corrected duration."
+            }
+          ]
+        },
+        "translation": true,
+        "source_language": "ja"
+      }
+    },
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "b9ad4b007eeb17c55dac369b399f9de4da3fe7c5de18e11d215aae2040121f73",
+        "text": "【進化時】可以廢除我方手牌中至多3張藍色卡片。以此效果每廢除1張卡片，可以選擇並廢除對方數碼寶貝/馴獸師下面的卡片1張。之後，在下一個對方回合結束前，對方1隻下面沒有卡片的數碼寶貝/馴獸師無法休息。【對方回合】［每回合1次］對方的數碼寶貝攻擊時，從我方廢卡區中，將3張有記載「海蜇獸」的卡片放回卡組下面，即可結束該攻擊。",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-089",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "df3107096077ab6d95e8682103eb8b930961b34836d75055a859e10f900df943",
+          "source_sha256": "9c1f06eca034fec5bd8b1f80c971ce833c9199b0f5631f4cde93c1dcdc80237f"
+        },
+        "evidence": {
+          "image_url": "https://hk.digimoncard.com/images/cardlist/card/P-089.png?260529",
+          "note": "HK-hosted image is Japanese. JA text specifies the end of the next opponent turn; the Chinese HTML omits next. Explicit JA-based unofficial correction."
+        },
+        "translation": true,
+        "source_language": "ja"
+      }
+    }
+  },
+  "P-115": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "056eade123a0deaeebd68e6edf5d8eff4c0a24e5e31c6183a629b864071422e8",
+        "text": "[On Deletion] You may play 1 Tamer card with [Nene Amano]/[Yuu Amano] in its name from your hand or trash without paying the cost. Then, ＜Save＞.",
+        "source_url": "https://world.digimoncard.com/rule/errata_card/index.php#P-115",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "73757f1e0308f15fdb5374450274cf6397227c6d6045e61e6d652b91b400e9c5"
+        },
+        "evidence": {
+          "image_url": "https://world.digimoncard.com/images/rule/errata_card/dijimon_p-115.png?v=080125",
+          "note": "Official EN errata 2024-05-17 limits the name to Nene Amano/Yuu Amano; official corrected image and current JA/Q4223 agree."
+        }
+      }
+    }
+  },
+  "P-097": {
+    "en": {
+      "inherited_effect": {
+        "corpus_sha256": "0fbc75f613a785f4ed60e8092140b0aa17a3b865c2a3fe4b577fc9c21586fd15",
+        "text": "[Your Turn] While you have a black or [Legend-Arms] trait Digimon, this Digimon gains ＜Raid＞.",
+        "source_url": "https://world.digimoncard.com/images/cardlist/card/P-097.png?260529",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "d4ad72c8da2c867a045654e2466e11084d057c7aafa779e3ad21076f20e81280"
+        },
+        "evidence": {
+          "image_url": "https://world.digimoncard.com/images/cardlist/card/P-097.png?260529",
+          "note": "Current official EN image prints Legend-Arms with its hyphen; corpus and HTML omit it in this inherited field."
+        }
+      }
+    }
+  },
+  "P-072": {
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "982c222d70056f7675072c715e95d1279447b757408415cf6607d2fc19ce4f41",
+        "text": "进化：从“机械暴龙兽”起0\n〈规则〉名称：也视为“机械暴龙兽”。\n【进化时】当我方的场上存在驯兽师时，消灭对方1只DP不高于5000的数码宝贝。",
+        "source_url": "https://digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "de9fd125fbc13b1a087306fba7eb83978c2ffe475144c467ea118e541c7cc953",
+          "source_sha256": "c7838b5405e248390ef72bc09421ce238c089640c1604878deefccfee5835278"
+        },
+        "evidence": {
+          "document_url": "https://digimoncard.com/rule/revised/",
+          "official_revised_clause": "〈ルール〉名称:「メタルグレイモン」としても扱う。",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation.",
+          "additional_evidence": [
+            {
+              "image_url": "https://yugioh-1258002530.file.myqcloud.com/dtcg/Picture/1691997797720P-072.png",
+              "note": "Official API-linked Chinese image prints the name-specific cost-0 evolution condition omitted by its API effect field."
+            }
+          ]
+        },
+        "translation": true,
+        "source_language": "ja"
+      }
+    },
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "37951c7269fa924b3cfae64b5f82478ce5d95134d77c2ea24dc5c9e528dace0a",
+        "text": "〔進化〕「機械暴龍獸」起0\n〈規則〉名稱:也可視為「機械暴龍獸」。【進化時】場上存在我方馴獸師時，消滅對方1隻DP值5000以下的數碼寶貝。",
+        "source_url": "https://digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "618f28a58977f967d1a1a2e53369d46d7c78bcda1cf3afbd51051203d34e12d2",
+          "source_sha256": "c7838b5405e248390ef72bc09421ce238c089640c1604878deefccfee5835278"
+        },
+        "evidence": {
+          "document_url": "https://digimoncard.com/rule/revised/",
+          "official_revised_clause": "〈ルール〉名称:「メタルグレイモン」としても扱う。",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation.",
+          "additional_evidence": [
+            {
+              "image_url": "https://hk.digimoncard.com/images/cardlist/card/P-072.png?260529",
+              "note": "HK-hosted image is Japanese and contains the named cost-0 evolution condition omitted by the Chinese HTML. Chinese rendering is explicitly an unofficial JA-based correction."
+            }
+          ]
+        },
+        "translation": true,
+        "source_language": "ja"
+      }
+    },
+    "en": {
+      "effect": {
+        "corpus_sha256": "ddce0e38e024d27293a778d643f3fa2a1b85556bf1124caa86a9571cf75949ac",
+        "text": "[Special Digivolution Condition] [Digivolve] 0 from [MetalGreymon]\n⟨Rule⟩ Name: Also treated as [MetalGreymon].[When Digivolving] If you have a Tamer in play, delete 1 of your opponent's Digimon with 5000 DP or less.",
+        "source_url": "https://world.digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "e7b51dbbec8aeab58429a420f761d8329bf57c31c9d510202a459ad9f4e32243"
+        },
+        "evidence": {
+          "document_url": "https://world.digimoncard.com/rule/revised/",
+          "official_revised_clause": "⟨Rule⟩ Name: Also treated as [MetalGreymon].",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation."
+        }
+      }
+    },
+    "ja": {
+      "effect": {
+        "corpus_sha256": "e6718a658fba7656841e8a8a17ca894e5d14e7e6243cbc5f6ae04e253d3baeef",
+        "text": "[特殊進化] 〔進化〕「メタルグレイモン」から0\n〈ルール〉名称:「メタルグレイモン」としても扱う。【進化時】自分のテイマーがいるとき、DP5000以下の相手のデジモン1体を消滅させる。",
+        "source_url": "https://digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "c7838b5405e248390ef72bc09421ce238c089640c1604878deefccfee5835278"
+        },
+        "evidence": {
+          "document_url": "https://digimoncard.com/rule/revised/",
+          "official_revised_clause": "〈ルール〉名称:「メタルグレイモン」としても扱う。",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation."
+        }
+      }
+    }
+  },
+  "P-073": {
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "5ec7a4730ce76619e861561537691c6c79e38680d138b8961d20a5c6bf512c84",
+        "text": "进化：从“狼人加鲁鲁兽”起0\n〈规则〉名称：也视为“狼人加鲁鲁兽”。\n【进化时】当我方的场上存在驯兽师时，将对方2只Lv.3的数码宝贝放回到其手牌中。",
+        "source_url": "https://digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "6900910ee35e26d2f962649c77857283926b679245dd00e67ce7e0c61f549970",
+          "source_sha256": "caab1c4918d51b052d6cde19b5e154f607d1bddba2d19e46ff72aa1c4f5badaf"
+        },
+        "evidence": {
+          "document_url": "https://digimoncard.com/rule/revised/",
+          "official_revised_clause": "〈ルール〉名称:「ワーガルルモン」としても扱う。",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation.",
+          "additional_evidence": [
+            {
+              "image_url": "https://yugioh-1258002530.file.myqcloud.com/dtcg/Picture/1691997797722P-073.png",
+              "note": "Official API-linked Chinese image prints the name-specific cost-0 evolution condition omitted by its API effect field."
+            }
+          ]
+        },
+        "translation": true,
+        "source_language": "ja"
+      }
+    },
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "d48185787646c2bd25e2850bb22c1fd624cc05be1cc13f7769452eb7dc494750",
+        "text": "〔進化〕「獸人加魯魯」起0\n〈規則〉名稱:也可視為「獸人加魯魯」。【進化時】場上存在我方馴獸師時，將對方2隻Lv.3的數碼寶貝放回手牌。",
+        "source_url": "https://digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "55ed5003e683c07b529202e96db77707385baf726d629fbc0e4f313cd9b3c992",
+          "source_sha256": "caab1c4918d51b052d6cde19b5e154f607d1bddba2d19e46ff72aa1c4f5badaf"
+        },
+        "evidence": {
+          "document_url": "https://digimoncard.com/rule/revised/",
+          "official_revised_clause": "〈ルール〉名称:「ワーガルルモン」としても扱う。",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation.",
+          "additional_evidence": [
+            {
+              "image_url": "https://hk.digimoncard.com/images/cardlist/card/P-073.png?260529",
+              "note": "HK-hosted image is Japanese and contains the named cost-0 evolution condition omitted by the Chinese HTML. Chinese rendering is explicitly an unofficial JA-based correction."
+            }
+          ]
+        },
+        "translation": true,
+        "source_language": "ja"
+      }
+    },
+    "en": {
+      "effect": {
+        "corpus_sha256": "135f992295c72ef39989f0f3404f1bbc2a91c1ce3da96d7b6e67cc5566d8a905",
+        "text": "[Special Digivolution Condition] [Digivolve] 0 from [WereGarurumon]\n⟨Rule⟩ Name: Also treated as [WereGarurumon].[When Digivolving] If you have a Tamer in play, return 2 of your opponent’s level 3 Digimon to their owners’ hands.",
+        "source_url": "https://world.digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "f1ea672632b3ea3f9d8bd8dfa090027119f33c7452bf12a52d6a265a49a2cae5"
+        },
+        "evidence": {
+          "document_url": "https://world.digimoncard.com/rule/revised/",
+          "official_revised_clause": "⟨Rule⟩ Name: Also treated as [WereGarurumon].",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation."
+        }
+      }
+    },
+    "ja": {
+      "effect": {
+        "corpus_sha256": "512a4fbb6ca10412d18b244b05dbbaa0443175c90e1f98126c32e26bd6515b25",
+        "text": "[特殊進化] 〔進化〕「ワーガルルモン」から0\n〈ルール〉名称:「ワーガルルモン」としても扱う。【進化時】自分のテイマーがいるとき、Lv.3の相手のデジモン2体を手札に戻す。",
+        "source_url": "https://digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "caab1c4918d51b052d6cde19b5e154f607d1bddba2d19e46ff72aa1c4f5badaf"
+        },
+        "evidence": {
+          "document_url": "https://digimoncard.com/rule/revised/",
+          "official_revised_clause": "〈ルール〉名称:「ワーガルルモン」としても扱う。",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation."
+        }
+      }
+    }
+  },
+  "P-099": {
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "ad8d429b15382298be925afc340cf63993e10304f804956d4f3495501d1cec90",
+        "text": "进化：〈名称中包含“大便兽”的Lv.4〉起3\n【登场时】【进化时】将对方的1只数码宝贝《退化1》。",
+        "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=10000",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "d5cf18676f45bbf6c1b53155f88783ef9b9beda1c30b16abe956fa792509b886"
+        },
+        "evidence": {
+          "image_url": "https://yugioh-1258002530.file.myqcloud.com/dtcg/Picture/1699938605196P-099.png",
+          "note": "Official API-linked Chinese image prints the name-specific evolution condition omitted by its API effect field."
+        }
+      }
+    }
+  },
+  "P-120": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "10c030be86a35965785698ba083ecffa736351196e2d9374f7ae2cfd407a3ac5",
+        "text": "《壁壘》（此數碼寶貝在戰鬥中將消滅時，從我方安全區最上面廢除1張卡片，即不會消滅）",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-120",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "e5ef1311fe82e805ebb3633671a79ac30bc77c3e0349b6d1caf91ca0cc3c0d6b",
+          "source_sha256": "88798c22afccd935fab8e353dbfed5da1d2a88e2ede9abf62d040934b1a9ff00"
+        },
+        "evidence": {
+          "image_url": "https://hk.digimoncard.com/images/cardlist/card/P-120_P1.png?260529",
+          "note": "HK-hosted image is Japanese. JA Barrier reminder applies to battle deletion only; the Chinese HTML omits battle. Explicit JA-based unofficial correction."
+        },
+        "translation": true,
+        "source_language": "ja"
+      }
+    }
+  },
+  "P-111": {
+    "zh-Hant": {
+      "inherited_effect": {
+        "corpus_sha256": "7cb7b35bd5a28a0c3c62fd2d76dea2d5625211a301093f0c601ea50a43da2865",
+        "text": "【雙方回合】［每回合1次］其他數碼寶貝攻擊時，從我方手牌中，1張黃色/黑色Lv.3的數碼寶貝卡不需耗費消耗值即可登場。",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-111",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "30af54a689e8e751416f1528beb52476a45192f3f656ddd4245549cca85a66aa",
+          "source_sha256": "1d7a40afe1b9add4f0b1c75b3743d50a89d1bf1bcb874d7481dbb9d28df3f981"
+        },
+        "evidence": {
+          "image_url": "https://hk.digimoncard.com/images/cardlist/card/P-111.png?260529",
+          "note": "HK-hosted image is Japanese; remove the stray Japanese black-colour glyph while preserving the printed yellow-or-black level-3 restriction. Explicit JA-based unofficial correction."
+        },
+        "translation": true,
+        "source_language": "ja"
+      }
+    }
+  },
+  "P-114": {
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "1103cf856d10b0f1e783b1a2bbdc8b338e79c4b62adcae723497e7668160c470",
+        "text": "[手牌]【反击】《突风进化》（我方的数码宝贝可以不支付费用进化成此卡牌）\n【进化时】【攻击时】可以不支付费用登场1只“超恶魔兽”（数码宝贝·费用14·Lv.6·白·究极体·不明·种族不明·DP3000）的替代卡。\n【双方的回合】[每回合1次]当其它的数码宝贝通过效果登场时，可以消灭对方1只登场费用不高于3的数码宝贝。我方的场上每存在1只“超恶魔兽”，此效果的登场费用上限+2。\n※此卡不属于名称中包含“恶魔兽”的数码宝贝",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-114",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "6e4f607afe35f7ca0385ae6cb6cf269a3913be2fbae4a3e5ecf2e5f7e1222ff4",
+          "source_sha256": "fc527a33e4ffea9b68864e8dfd79f15b0794fa7893a9c4647fb8f40eadcd5e0b"
+        },
+        "evidence": {
+          "image_url": "https://yugioh-1258002530.file.myqcloud.com/dtcg/Picture/1702369362987P-114.png",
+          "note": "Chinese image and API omit the optional can for the last triggered deletion; JA and EN card text both explicitly permit decline. Explicit JA-based unofficial correction, not a Chinese official erratum."
+        },
+        "translation": true,
+        "source_language": "ja"
+      }
+    }
+  },
+  "P-101": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "3fb7e2190f02c6eb7471ba1e2367a5a41f8e6d8303df6b6b2e0a8a6436012a82",
+        "text": "⟨Rule⟩ Trait: Also treated as having the [Cyborg] type.[On Play][When Digivolving] By trashing 1 card in your hand, ＜Draw 2＞.",
+        "source_url": "https://world.digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "657423b89fa5c5218a740f37f8a5c6ab822abde14f43812acf2c096f71bcd345"
+        },
+        "evidence": {
+          "document_url": "https://world.digimoncard.com/rule/revised/",
+          "official_revised_clause": "⟨Rule⟩ Trait: Also treated as having the [Cyborg] type.",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation."
+        }
+      }
+    },
+    "ja": {
+      "effect": {
+        "corpus_sha256": "7c173b1eb94a7b961fa1ee6a9177713322ab6fd6047ee5d18c9fcb35edebd570",
+        "text": "〈ルール〉特徴:タイプ「サイボーグ型」を持つ。【登場時】【進化時】自分の手札を1枚破棄することで、≪2ドロー≫。",
+        "source_url": "https://digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "7133f492f3234e755a28bf5ba625fa10a5131d2105d995ad81e6977c32921d36"
+        },
+        "evidence": {
+          "document_url": "https://digimoncard.com/rule/revised/",
+          "official_revised_clause": "〈ルール〉特徴:タイプ「サイボーグ型」を持つ。",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation."
+        }
+      }
+    },
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "12692b2c92d511b05419c69d59b86bda1a44ecd918ff820d6bcb039d6d6e8e1b",
+        "text": "〈規則〉特徵:也可視為擁有「生化型」類型。【登場時】【進化時】廢除我方手牌1張，並《2抽》。",
+        "source_url": "https://hk.digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "966cbdab54840a6719c06f9e5130c5d7883b5e151c071a793910215bf77157f4"
+        },
+        "evidence": {
+          "document_url": "https://hk.digimoncard.com/rule/revised/",
+          "official_revised_clause": "〈規則〉特徵:也可視為擁有「生化型」類型。",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation."
+        }
+      }
+    },
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "c63da421400e82be1a420a11710199ec866797eb1ef9411651bebda43faa115c",
+        "text": "〈规则〉特征：也视为拥有“改造型”类型。\n【登场时】【进化时】可丢弃我方的1张手牌，并《抽2张卡》。",
+        "source_url": "https://digimoncard.com/rule/revised/",
+        "review": {
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "99b7cf5bf1f4f2b0756cb7e28c3ea89d46c04748790af17fad7bc896d7e2549e",
+          "source_sha256": "7133f492f3234e755a28bf5ba625fa10a5131d2105d995ad81e6977c32921d36"
+        },
+        "evidence": {
+          "document_url": "https://digimoncard.com/rule/revised/",
+          "official_revised_clause": "〈ルール〉特徴:タイプ「サイボーグ型」を持つ。",
+          "note": "Current official revised notice changes alias/trait text into an always-valid Rule; Chinese missing official rendering uses JA-based unofficial translation."
+        },
+        "translation": true,
+        "source_language": "ja"
+      }
+    }
+  },
+  "P-148": {
+    "en": {
+      "inherited_effect": {
+        "corpus_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "[When Attacking] [Once Per Turn] If this Digimon has the [NSp] trait, ＜Draw 1＞.",
+        "source_url": "https://world.digimoncard.com/images/cardlist/card/P-148.png",
+        "review": {
+          "reviewed_by": "Independent source review and primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693101+00:00",
+          "text_sha256": "e31b765646cfcb7208f07a63e95acea115b537b7b7d271246bc720a4b1ff5632",
+          "note": "Official EN image explicitly labels this Inherited Effect; HTML puts it in Security."
+        },
+        "evidence": {}
+      },
+      "security_effect": {
+        "corpus_sha256": "e31b765646cfcb7208f07a63e95acea115b537b7b7d271246bc720a4b1ff5632",
+        "text": "",
+        "source_url": "https://world.digimoncard.com/images/cardlist/card/P-148.png",
+        "review": {
+          "reviewed_by": "Independent source review and primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693379+00:00",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "note": "Official EN image has no Security Effect; preserve original misfiled HTML in corpus."
+        },
+        "evidence": {}
+      }
+    }
+  },
+  "P-149": {
+    "en": {
+      "inherited_effect": {
+        "corpus_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "[When Attacking] [Once Per Turn] If this Digimon is multicolored, by trashing 1 card in your hand, delete 1 of your opponent's level 3 Digimon.",
+        "source_url": "https://world.digimoncard.com/images/cardlist/card/P-149.png",
+        "review": {
+          "reviewed_by": "Independent source review and primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693384+00:00",
+          "text_sha256": "4985b156221d15967b5f34023b152ebc3c583e12751fb6e2d13c792227677ce6",
+          "note": "Official EN image explicitly labels this Inherited Effect; HTML puts it in Security."
+        },
+        "evidence": {}
+      },
+      "security_effect": {
+        "corpus_sha256": "4985b156221d15967b5f34023b152ebc3c583e12751fb6e2d13c792227677ce6",
+        "text": "",
+        "source_url": "https://world.digimoncard.com/images/cardlist/card/P-149.png",
+        "review": {
+          "reviewed_by": "Independent source review and primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693387+00:00",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "note": "Official EN image has no Security Effect; preserve original misfiled HTML in corpus."
+        },
+        "evidence": {}
+      }
+    },
+    "zh-Hans": {
+      "inherited_effect": {
+        "corpus_sha256": "3578a541bdbbb9f51cc582c20c171e26cce02713566230fbfa630c69eba2f772",
+        "text": "【攻击时】[每回合1次]若此数码宝贝为多色，则可丢弃我方的1张手牌，并消灭对方1只Lv.3的数码宝贝。",
+        "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-149",
+        "review": {
+          "reviewed_by": "late author independent of middle card implementation; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693434+00:00",
+          "text_sha256": "b2c4ddef9ae18f945050ac7b4bc52cf85453b8c4ab44dda322515585ce57c96a",
+          "note": "JA and EN image specify Once Per Turn; CN omits it.",
+          "source_sha256": "a0cf3583a63a4ee52ef2ca03e33298c8e1184ad4dd8f7b99b74aed909a00a225"
+        },
+        "translation": true,
+        "source_language": "ja",
+        "evidence": {}
+      }
+    }
+  },
+  "P-154": {
+    "en": {
+      "inherited_effect": {
+        "corpus_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "＜Blocker＞ (This Digimon can block in the blocker timing.)",
+        "source_url": "https://world.digimoncard.com/images/cardlist/card/P-154.png",
+        "review": {
+          "reviewed_by": "Independent source review and primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693390+00:00",
+          "text_sha256": "02f47834428a529ed8a1aa1971e45f2880a97f778e6a6882e888949619a3a7f3",
+          "note": "Exact official EN image inherited box, missing from EN HTML."
+        },
+        "evidence": {}
+      },
+      "effect": {
+        "corpus_sha256": "c865ba4020ee76f82e5231b70253be7ebe3436dded7849754bf62c56415a3f5d",
+        "text": "[All Turns] When any of your other Digimon with [Knightmon] in their texts would leave the battle area by your opponent's effects, by placing this Digimon as any of those Digimon's bottom digivolution card, they don't leave.",
+        "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-154",
+        "review": {
+          "reviewed_by": "Independent source review and primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693393+00:00",
+          "text_sha256": "2e284b478783bbda2a5c587fee75838fb757ded314b75d61d78e50deb0594668",
+          "note": "JA explicitly says other friendly Digimon; Hant/Hans corroborate; EN omits other.",
+          "source_sha256": "90e5dca420ddea6b31cf6a806e7b711bce146f35dd432b56ff352f326c82cca4"
+        },
+        "translation": true,
+        "source_language": "ja",
+        "evidence": {}
+      }
+    }
+  },
+  "P-122": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "a672989386ebe0429bcb0810dc421f5573e8e3bb295a40d191c8a5d34df376dc",
+        "text": "【登場時】確認我方安全區全數卡片。可將其中1張含有黃色/黑色的2色以上卡片加入手牌。若有加入手牌，《復活+1《卡組》》。之後，將我方安全區卡片洗牌。",
+        "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-122",
+        "review": {
+          "reviewed_by": "independent middle source reviewer; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693395+00:00",
+          "text_sha256": "3a6b93a8545ea34cc6597231d261dafd9987896b811e20882b7845a13cbbb8d5",
+          "note": "JA 加えられる optional add; Q4848 says shuffle even when none added.",
+          "source_sha256": "0697ef80a90ff2d87454d692f73e70bde1b897f7a098746391fb86b994dd75dd"
+        },
+        "translation": true,
+        "source_language": "ja",
+        "evidence": {}
+      }
+    }
+  },
+  "P-142": {
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "3649945335c175ebebdfffc5f45943317176867eb119e192ab8fe9746330724e",
+        "text": "〔进化〕“皮那兽”：费用0\n【登场时】将对方1只等级不高于Lv.6的数码宝贝转换为休息状态。此后，可将此数码宝贝置于我方1只名称中包含“渡鸦兽”的数码宝贝进化源最下方，并可以用该数码宝贝攻击对方数码宝贝。",
+        "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-142",
+        "review": {
+          "reviewed_by": "late author independent of middle card implementation; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693399+00:00",
+          "text_sha256": "faaf3d739d1fe179742e463845248d0c49fd7c1c5f30d24940fb7083ffff6b01",
+          "note": "JA レスト; EN/Hant confirm suspend, not unsuspend.",
+          "source_sha256": "4e39a8168bee79f4b8440f20ed5a9581dab91632269666b924f6a3be360ed67f"
+        },
+        "translation": true,
+        "source_language": "ja",
+        "evidence": {}
+      }
+    }
+  },
+  "P-147": {
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "6fd7dabf542dc11d26254f92405c3949461328b93d1bda68fd312008dc409825",
+        "text": "〔进化〕“哔哔兽”：费用0\n【攻击时】[每回合1次]可从我方的手牌中，将1张记述有“脉冲兽”的Lv.4卡牌置于此数码宝贝的进化源最下方，并将放置卡牌的1个进化时效果作为此数码宝贝的效果发动。\n【我方的回合】我方的场上存在驯兽师期间，此数码宝贝的DP+3000。\n<规则>名称：也视为“脉冲兽”",
+        "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-147",
+        "review": {
+          "reviewed_by": "late author independent of middle card implementation; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693429+00:00",
+          "text_sha256": "4bb8948ee33fc88ce0a7b8ecafe59be0b29f8b17adc5499bfa38aa362e223f2e",
+          "note": "JA special evolution Bibimon cost0 missing from CN field; complete Tamer noun using official Chinese term. Independent value review corrected Bibimon to official Hans 哔哔兽, as BT6-003/BT8-004/BT17-003/BT20-003.",
+          "source_sha256": "c54671c5f4a33150e80895bc146767b63ad48bcea623fd5167db77396a5b9db1"
+        },
+        "translation": true,
+        "source_language": "ja",
+        "evidence": {}
+      }
+    }
+  },
+  "P-137": {
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "d6124dbe6586912b1cb7962faffa62aaccceb0c7b1a75d86ed8882a8758a8eb7",
+        "text": "〔进化〕“V仔兽”：费用2\n《突进》《装甲解除》\n【我方的回合】［每回合1次］当此数码宝贝的攻击对象被变更时，对方将其安防区最上方的1张卡牌加入手牌。",
+        "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-137",
+        "review": {
+          "reviewed_by": "independent middle source reviewer; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693437+00:00",
+          "text_sha256": "d6124dbe6586912b1cb7962faffa62aaccceb0c7b1a75d86ed8882a8758a8eb7",
+          "note": "Current official CN API lists Veemon cost3; current JA/EN/Hant specify2. Preserve prior2 with honest Japanese-authority provenance. CN image fetch failed; no image credit.",
+          "source_sha256": "08bbe8e7997a4a720d49fcdc9a16c6328e2542b3759547feba0edc592589ffd1"
+        },
+        "translation": true,
+        "source_language": "ja",
+        "evidence": {}
+      }
+    }
+  },
+  "P-162": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "f2fbc25ae0aad07d046460e704bac86569ffabe2a32e6b101cc25a2fb1cbb835",
+        "text": "[Special Digivolution Condition] [Digivolve] Lv.3 w/[DS] trait: Cost 2\n[On Play] [When Digivolving] Until the end of your opponent’s turn, 1 of your [DS] trait Digimon can't have its DP reduced by your opponent's effects and isn't affected by ＜De-Digivolve＞ effects.",
+        "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-162",
+        "review": {
+          "reviewed_by": "independent middle source reviewer; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693440+00:00",
+          "text_sha256": "124d55af78ff38a021ddaec376ee8570947dd58227498239ee4572b9f9ce986c",
+          "note": "JA/Hant/Hans separately scope DP reduction to opponent effects; De-Digivolve immunity is unqualified.",
+          "source_sha256": "b8189a50fd25b39846e2f85d43b590fb91812785ba8e22b8885f38dd017b8ad7"
+        },
+        "translation": true,
+        "source_language": "ja",
+        "evidence": {}
+      }
+    }
+  },
+  "P-133": {
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "890329175b3d5c8db7ee8304e694a3faca015c31a5e5936a809189ac942b544f",
+        "text": "【登场时】可以从我方的手牌中，不支付费用登场1张“飞翼兽”。\n【我方的回合】[每回合1次]当我方数码宝贝进化成特征中包含“鸟”的数码宝贝时，可将此驯兽师转换为休息状态，并使内存值+1。",
+        "translation": true,
+        "source_language": "ja",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-133",
+        "review": {
+          "reviewed_by": "early source proposal independently verified by root against fresh JA exact current timing",
+          "reviewed_at": "2026-10-13T08:29:50.756996+00:00",
+          "text_sha256": "1c4c32cfe21c17291b6b54de18f6a8134e2ccca3d1435f7ab12786c0e2acb0a5",
+          "source_sha256": "eb5198a93cc015a0eb5b076631bd6133fd4552cf3d38e0cf0391e45e4b84a6e0",
+          "note": "The CN face has the mistyped heading 我放的回合. Current JA is 自分のターン and EN is Your Turn. Correct only 放→方 and retain the remainder verbatim. This is a JA-based correction, not a quotation claiming official CN corrected its print."
+        },
+        "evidence": {}
+      }
+    }
+  },
+  "P-136": {
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "bceb761bdd9fa16e43a6e0574ea3e4633e75ee695454de849f691fc62d75d71d",
+        "text": "【登场时】可以从我方的手牌中，不支付费用登场1张“鞋鞋兽”。\n【我方的回合】[每回合1次]当我方数码宝贝进化成拥有“玩偶型”特征的数码宝贝时，可将此驯兽师转换为休息状态，并使内存值+1。",
+        "translation": true,
+        "source_language": "ja",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-136",
+        "review": {
+          "reviewed_by": "early source proposal independently verified by root against fresh JA exact current timing",
+          "reviewed_at": "2026-10-13T08:29:50.757105+00:00",
+          "text_sha256": "aae38dbc1dbcfe3e8b9f0ce6f526772e9349e025a9f6162b227ec48ca1dd7dbb",
+          "source_sha256": "ebb7e4ab528049d35de6e4f3739c8070bfd1761c886812f02d5463b0b34388b7",
+          "note": "The CN face has the mistyped heading 我放的回合. Current JA is 自分のターン and EN is Your Turn. Correct only 放→方 and retain the remainder verbatim. This is a JA-based correction, not a quotation claiming official CN corrected its print."
+        },
+        "evidence": {}
+      }
+    }
+  },
+  "P-186": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "c00e8fa3a17e1f345c74a471311102fc7a288da00c465218644956f4690b7b51",
+        "text": "〔進化〕名稱包含「大古拉獸」Lv.5:消耗值3這張卡片登場時，若場上存在DP值13000以上的數碼寶貝，雙方的廢卡區合計每有5張卡片，耗費登場消耗值-2。《速攻》《格擋》【登場時】【進化時】消滅1隻DP值13000以上的數碼寶貝。若以此效果沒有消滅，《復活+1《卡組》》。",
+        "translation": true,
+        "source_language": "ja",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-186",
+        "review": {
+          "reviewed_by": "Independent final-value review and primary source and wording verification",
+          "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+          "text_sha256": "3448a8a4edf73f09f21c2b0c7840df7cdb5f65d424af0825ef7f9167f6ef8d30",
+          "source_sha256": "e2ef99a54d04b9e9f03c05e88235854f468b32103781ea79ca77e6db678e2726",
+          "note": "Exact independently approved Japanese-derived overlay; not an official target-language quote or errata."
+        },
+        "evidence": {}
+      }
+    }
+  },
+  "P-213": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "11239705a3bc49dec0654b89c3511d78e5cf25a5bbbde09036c25d3ca8a1704a",
+        "text": "〔進化〕「埃癸奧獸」:消耗值3《突進》《解碼《「埃癸奧獸」》》【進化時】若我方安全區卡片在3張以下，在對方回合結束前，此數碼寶貝獲得《速攻》，DP+3000。之後，可使用此數碼寶貝進行攻擊。〈規則〉特徵:擁有「龍人型」類型。",
+        "translation": true,
+        "source_language": "ja",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-213",
+        "review": {
+          "reviewed_by": "Independent final-value review and primary source and wording verification",
+          "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+          "text_sha256": "48cf20bf3c66ca7eea9c5298c3e17be06d466f6ad048db4d394ff2b93f3c3abf",
+          "source_sha256": "aacc432bff42e4211bdce89941a206cc70782a1185ce557df46886c5ce579bca",
+          "note": "Exact independently approved Japanese-derived overlay; not an official target-language quote or errata."
+        },
+        "evidence": {}
+      }
+    },
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "a2d86c98d19a5c9ddbdce830519a056b0c6e705333523227ea25fc213fd96aa5",
+        "text": "〔进化〕“埃癸奥兽”：费用3\n《突进》≪解码《“埃癸奥兽”》≫\n【进化时】若我方持有的安防卡牌不多于3张，则直到对方的回合结束为止，此数码宝贝获得《速攻》效果，且DP+3000。此后，可以用此数码宝贝进行攻击。\n<规则>特征：拥有类型“龙人型”。",
+        "translation": true,
+        "source_language": "ja",
+        "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-213",
+        "review": {
+          "reviewed_by": "Independent final-value review and primary source and wording verification",
+          "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+          "text_sha256": "847db25cc3c68d5343034660e345201bc0b856e45b92fbf115d2a547cdcf3cf6",
+          "source_sha256": "aacc432bff42e4211bdce89941a206cc70782a1185ce557df46886c5ce579bca",
+          "note": "Exact independently approved Japanese-derived overlay; not an official target-language quote or errata."
+        },
+        "evidence": {}
+      }
+    }
+  },
+  "BT26-019": {
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "9049ad96b37df7e9f1947a31b9291f611b7ce9e0585308d3a7c8c18153a9e188",
+        "text": "〔进化〕拥有“应用兽”特征的Lv.2：费用0\n《分离《特征“七代码”》》（当此数码宝贝因我方效果以外的方式将要离开战斗区时，可丢弃此数码宝贝的1张指定的链接卡牌，并使此数码宝贝不会离开）\n【攻击时】若我方持有的手牌不多于7张，则《抽1张卡》。\n[链接DP] DP+3000\n[链接条件] 〈链接〉特征“应用兽”：费用3（从手牌/战斗区中，将此卡牌以横向状态插入战斗区中指定的数码宝贝中）\n[链接中效果] 【链接时】直到对方的回合结束为止，对方的1只数码宝贝/驯兽师无法转换为休息状态。",
+        "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=BT26-019",
+        "review": {
+          "reviewed_by": "Independent primary printed-face value review",
+          "reviewed_at": "2026-10-14",
+          "text_sha256": "f4fbe09f55b9e43953ce955d3e6902a4b2b8d800a09114b9505ccea91f4cf4a1"
+        },
+        "evidence": {
+          "image_url": "https://source.windoent.com/dtcg/Picture/1787036566157BT26-019.png",
+          "note": "The official API response supplies this printed-card image. Its text field omits all Link cells; root inspected the actual Chinese printed lower box. Preserve the existing upper field and append the lower Link cells with normalized section labels. This is an official face correction, not a translation. Independent source review remains required."
+        }
+      }
+    }
+  },
+  "BT26-037": {
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "83828eb52079f0dbac752a7df28534b10b9d330f1d835347ee4241a3fe33f3ee",
+        "text": "〔APP合體〕「ウェザーモン」＆「ロケットモン」＆「ニュースモン」:消耗值0《格擋》《分離《「七代碼」特徵》》（此數碼寶貝因我方效果以外的原因離開戰鬥區時，廢除1張此數碼寶貝指定的連線卡片，即不會離開）【登場時】【進化時】從此數碼寶貝的進化元中，1張擁有「導航」/「系統」/「七代碼」特徵Lv.3的數碼寶貝卡不需耗費消耗值即可與此數碼寶貝連線。集結-2:擁有「ナビ」/「系統」/「七代碼」特徵Lv.3的數碼寶貝卡\nDP+3000〈連線〉特徵「APP獸」：消耗值3（從手牌/戰鬥區，將這張卡片以橫向插入戰鬥區指定的數碼寶貝）【連線時】可使此數碼寶貝與對方1隻數碼寶貝進行對戰。",
+        "source_url": "https://digimoncard.com/cards/?category=503040&search=true",
+        "source_language": "ja",
+        "translation": true,
+        "review": {
+          "reviewed_by": "Independent final-value review",
+          "reviewed_at": "2026-10-14",
+          "source_sha256": "5c6903531afbe7b8cbbf01fa138ce834f366b2d84755f865171b52afa9d517d5",
+          "text_sha256": "9a9e05902be48953bc68412389bb0bf0c0543475f96847837085dc3ec6811fba"
+        },
+        "evidence": {
+          "image_url": "https://hk.digimoncard.com/images/cardlist/card/BT26-037.png?260529",
+          "note": "Official HK site serves a Japanese printed face. Its Link effect is optional battle, corroborated by the official HK product page and frozen Japanese/English/Chinese-simplified text. The HK Traditional-Chinese text field incorrectly says suspend. Preserve its original field; the one-clause correction is explicitly an unofficial Japanese translation."
+        }
+      }
+    }
+  },
+  "EX4-024": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "e0e0171eb356a38d42ba066d7c6d568a37ca5c8e47d2ba53b1de747c7379e9cb",
+        "text": "[Special Digivolution Condition] [Digivolve] [Viximon]: Cost 0\n[On Play] Until the end of your opponent's turn, 2 of their Digimon with 4000 DP or less can't attack.",
+        "source_url": "https://world.digimoncard.com/cards/?search=true&card_no=EX4-024",
+        "review": {
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "d5276b106e07cadae7cae1c585ec306edd51ba50c66fd75f72b12338efdb2143",
+          "note": "Exact independent source value review; preserve official vs unofficial translation status and normalization qualifications."
+        },
+        "evidence": {}
+      }
+    },
+    "ja": {
+      "effect": {
+        "corpus_sha256": "8afcfef744d72b25a028182ed1f53826648a477f68f347337af678ae600c2d59",
+        "text": "[特殊進化] 〔進化〕「ポコモン」:コスト0\n【登場時】相手のターン終了まで、DP4000以下の相手のデジモン2体はアタックできない。",
+        "source_url": "https://digimoncard.com/cards/?card_no=EX4-024&search=true",
+        "review": {
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "987b1c992301db71a41e89d4e063d0e9109870e4acc699979f139086e8fe687f",
+          "note": "Exact independent source value review; preserve official vs unofficial translation status and normalization qualifications."
+        },
+        "evidence": {}
+      }
+    },
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "7b551b211994e29cf17147c677f8ded9df8c6137eb78095b6774ce48c202884f",
+        "text": "進化:由「小狐獸」為0\n【登場時】在對方回合結束前，對方2隻DP值4000以下的數碼寶貝無法攻擊。",
+        "source_url": "https://digimoncard.com/cards/?card_no=EX4-024&search=true",
+        "review": {
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "91fd1a3afc1c0cbf3fc858f881cc2166437e74ac3a063bd9f1efce6f023c297b",
+          "note": "Exact independent source value review; preserve official vs unofficial translation status and normalization qualifications.",
+          "source_sha256": "987b1c992301db71a41e89d4e063d0e9109870e4acc699979f139086e8fe687f"
+        },
+        "evidence": {},
+        "translation": true,
+        "source_language": "ja"
+      }
+    },
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "e3c35efc25f29bb5e534cfa90b939d41f6d15bf6adda8623d952a402e591897f",
+        "text": "进化：“波可兽”起0\n【登场时】直到对方的回合结束为止，对方2只DP不高于4000的数码宝贝无法攻击。",
+        "source_url": "https://digimoncard.com/cards/?card_no=EX4-024&search=true",
+        "review": {
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "1a03b1de1c59147ae1d3bb7902f994d502586cc57da49bdbd4810ba7bbf9235c",
+          "note": "Exact independent source value review; preserve official vs unofficial translation status and normalization qualifications.",
+          "source_sha256": "987b1c992301db71a41e89d4e063d0e9109870e4acc699979f139086e8fe687f"
+        },
+        "evidence": {},
+        "translation": true,
+        "source_language": "ja"
+      }
+    }
+  },
+  "P-095": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "4cafada30176cab0be75a9dc7ea6a8c40aa5ad6a99c28a713a93435b30f4f55f",
+        "text": "While you have a Tamer, you may use this card without meeting its color requirements.\n[Main] Until the end of your opponent's turn, 1 of your opponent's Digimon gets -6000 DP and that Digimon's [When Digivolving] effects don't activate.",
+        "source_url": "https://en.digimoncard.com/cardlist/?search=true&card_no=P-095",
+        "review": {
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "54d70e7df6033693062c3833ad87533d732e7ff4bae920b6ef1d7b0514be4c4f",
+          "note": "Exact independent source value review; preserve official vs unofficial translation status and normalization qualifications."
+        },
+        "evidence": {}
+      }
+    },
+    "ja": {
+      "effect": {
+        "corpus_sha256": "c7e0f087cb08887151e920922d8fc31535db83508f4824d1b29d104a6310639a",
+        "text": "自分のテイマーがいる間、このカードは色条件を無視できる。\n【メイン】相手のターン終了まで、相手のデジモン1体の【進化時】効果は発揮せず、DP-6000。",
+        "source_url": "https://digimoncard.com/cards/?card_no=P-095&search=true",
+        "review": {
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "691ffd425f065e62f4975f32045bd2a7d8909a20343ddbffa6a072eccd2bdc5f",
+          "note": "Exact independent source value review; preserve official vs unofficial translation status and normalization qualifications."
+        },
+        "evidence": {}
+      },
+      "security_effect": {
+        "corpus_sha256": "be231505a6ceb8fb7a71099de0d19fe636cabdc7a860cb2d5f2a5bf17a51e7fc",
+        "text": "【セキュリティ】ターン終了まで、相手のデジモン1体をDP-6000。その後、このカードを手札に加える。",
+        "source_url": "https://digimoncard.com/cards/?card_no=P-095&search=true",
+        "review": {
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "e472924d630582694749ee5b193e171a5ba9192cf3b1a4dad55062e3038c3ce2",
+          "note": "Exact independent source value review; preserve official vs unofficial translation status and normalization qualifications."
+        },
+        "evidence": {}
+      }
+    },
+    "zh-Hant": {
+      "effect": {
+        "corpus_sha256": "4dbf31f5199a1d584c92a71e37a4a51c31d183e983f59599a3144519bdf8be28",
+        "text": "場上存在我方馴獸師時，可無視顏色條件使用此張卡片。\n【主要】在對方回合結束前，對方1隻數碼寶貝不會發揮【進化時】效果、DP值-6000。",
+        "source_url": "https://hk.digimoncard.com/cardlist/?search=true&card_no=P-095",
+        "review": {
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "7976443922045c2a4aad0faff5b805425bd71124597aff80422cffd99b5b840e",
+          "note": "Exact independent source value review; preserve official vs unofficial translation status and normalization qualifications."
+        },
+        "evidence": {}
+      },
+      "security_effect": {
+        "corpus_sha256": "658629b6fe16e2e3b1613acaec8c73ad82294427a5476c51d5f4ab5ffd37c698",
+        "text": "【安全區】在回合結束前，對方1隻數碼寶貝的DP值-6000。之後，將這張卡片加入手牌。",
+        "source_url": "https://hk.digimoncard.com/cardlist/?search=true&card_no=P-095",
+        "review": {
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "9ab926f945c1458f08fcc3796e7ef237683035e0c3b85be026692ccc85ac36b0",
+          "note": "Exact independent source value review; preserve official vs unofficial translation status and normalization qualifications."
+        },
+        "evidence": {}
+      }
+    },
+    "zh-Hans": {
+      "effect": {
+        "corpus_sha256": "0db3720ef3b7e379bd6156e22adbc1de487a6ced4a3a8dd24d0f1fe57ed49d4a",
+        "text": "我方的场上存在驯兽师期间，此卡牌可以无视颜色条件。\n【主要】直到对方的回合结束为止，对方的1只数码宝贝不发动【进化时】效果，且DP-6000。",
+        "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=P-095",
+        "review": {
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "0f1afadb2cc707ee92512de3f1a5285a8c372afdb6aae1ba0a9cfedc8afe5bc7",
+          "note": "Exact independent source value review; preserve official vs unofficial translation status and normalization qualifications."
+        },
+        "evidence": {}
+      },
+      "security_effect": {
+        "corpus_sha256": "ead054f27db3d0f2beb02ef92e125c361b0f100b98cb30cc5c7ebf7c7da8ff3d",
+        "text": "【安防】直到回合结束为止，对方1只数码宝贝的DP-6000。此后，此卡牌加入手牌。",
+        "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=P-095",
+        "review": {
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "9dbd918185fb5d148231af0c3a49762cdc22c4c952b39ae994632151a4194b0a",
+          "note": "Exact independent source value review; preserve official vs unofficial translation status and normalization qualifications."
+        },
+        "evidence": {}
+      }
+    }
+  },
+  "EX10-023": {
+    "en": {
+      "effect": {
+        "corpus_sha256": "4dcc5e8ff3380d69d7deda3dd48ef1c772eab6f4de6b96737bbe6d921ae777b4",
+        "text": "[Special Digivolution Condition] [Digivolve] While you have [Ryoma Mogami], [Astamon]: Cost 7\n{Hand} [Counter] ＜Blast Digivolve＞ (Your Digimon may digivolve into this card without paying the cost.)[On Play] [When Digivolving] Suspend all other Digimon and Tamers.[When Digivolving] [When Attacking] [Once Per Turn] Delete 1 of your opponent's suspended Digimon.[All Turns] Other than this Digimon, no Digimon or Tamers can unsuspend in the unsuspend phase.\nOverflow (-5) (As this card moves from the field or under a card to an area other than those, lose 5 memory.)",
+        "source_url": "https://world.digimoncard.com/images/cardlist/card/EX10-023.png?260529",
+        "review": {
+          "reviewed_by": "Root official English card-image transcription",
+          "reviewed_at": "2026-10-18",
+          "text_sha256": "a3e8f53ddb25e01b384824140c1013d2e1f893ff48f4ebcc5253e0aee418f830"
+        },
+        "evidence": {
+          "note": "The current official English HTML omits the ACE footer. Its own English card image prints this exact Overflow sentence. Existing corpus text is preserved verbatim; only the printed footer is appended, without translation or a new EffectText box."
+        }
+      }
+    }
+  }
+}

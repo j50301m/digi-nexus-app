@@ -1,0 +1,3905 @@
+{
+  "fields": [
+    {
+      "number": "P-009",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "",
+      "text": null,
+      "origin": null,
+      "source_language": "ja",
+      "source_corpus": "",
+      "localization": {
+        "name": "亞古獸",
+        "effect": null,
+        "inherited_effect": "【我方回合】此數碼寶貝在名稱包含「暴龍獸」時，此數碼寶貝的DP值+2000。",
+        "security_effect": null,
+        "digi_types": [
+          "爬蟲類型"
+        ],
+        "rarity": "推廣"
+      },
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "P-009",
+      "language": "zh-Hant",
+      "field": "inherited_effect",
+      "corpus_text": "",
+      "text": "【我方回合】此數碼寶貝在名稱包含「暴龍獸」時，此數碼寶貝的DP值+2000。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-009",
+          "language": "ja",
+          "field": "inherited_effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true",
+          "source_sha256": "a454fec986b049892c66e920e43a13082b0183c8ba59f5e92e4a7cd2827f493e"
+        },
+        "reviewed_by": "census_route_review",
+        "reviewed_at": "2026-10-04",
+        "text_sha256": "92c01807c3308509b56ae9fedb848b9f2b401c8a77ea8c29d38a818f9290f96d"
+      },
+      "source_language": "ja",
+      "source_corpus": "【自分のターン】このデジモンが名称に「グレイモン」を含む間、このデジモンのDPを+2000する。",
+      "localization": {
+        "name": "亞古獸",
+        "effect": null,
+        "inherited_effect": "【我方回合】此數碼寶貝在名稱包含「暴龍獸」時，此數碼寶貝的DP值+2000。",
+        "security_effect": null,
+        "digi_types": [
+          "爬蟲類型"
+        ],
+        "rarity": "推廣"
+      },
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "P-009",
+      "language": "zh-Hant",
+      "field": "security_effect",
+      "corpus_text": "",
+      "text": null,
+      "origin": null,
+      "source_language": "ja",
+      "source_corpus": "",
+      "localization": {
+        "name": "亞古獸",
+        "effect": null,
+        "inherited_effect": "【我方回合】此數碼寶貝在名稱包含「暴龍獸」時，此數碼寶貝的DP值+2000。",
+        "security_effect": null,
+        "digi_types": [
+          "爬蟲類型"
+        ],
+        "rarity": "推廣"
+      },
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "P-010",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "",
+      "text": "【我方回合】此數碼寶貝的進化元中有「亞古獸」時，此數碼寶貝獲得《安全區攻擊+1》（此數碼寶貝進行確認的張數+1）。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-010",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true",
+          "source_sha256": "a35f0348c0261b2a405f3c09c1dde28efa4ad7da167eddd1079a3bcdf58eefff"
+        },
+        "reviewed_by": "census_route_review",
+        "reviewed_at": "2026-10-04",
+        "text_sha256": "c48fe81d066c9e86806847fc52ef1ff87f2f7e5d369acbab2ef198db1ea9c339"
+      },
+      "source_language": "ja",
+      "source_corpus": "【自分のターン】このデジモンの進化元に「アグモン」がある間、≪セキュリティアタック+1≫（このデジモンがセキュリティにアタックしたときにチェックする枚数+1）を得る。",
+      "localization": {
+        "name": "暴龍獸",
+        "effect": "【我方回合】此數碼寶貝的進化元中有「亞古獸」時，此數碼寶貝獲得《安全區攻擊+1》（此數碼寶貝進行確認的張數+1）。",
+        "inherited_effect": null,
+        "security_effect": null,
+        "digi_types": [
+          "恐龍型"
+        ],
+        "rarity": "推廣"
+      },
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "P-010",
+      "language": "zh-Hant",
+      "field": "inherited_effect",
+      "corpus_text": "",
+      "text": null,
+      "origin": null,
+      "source_language": "ja",
+      "source_corpus": "",
+      "localization": {
+        "name": "暴龍獸",
+        "effect": "【我方回合】此數碼寶貝的進化元中有「亞古獸」時，此數碼寶貝獲得《安全區攻擊+1》（此數碼寶貝進行確認的張數+1）。",
+        "inherited_effect": null,
+        "security_effect": null,
+        "digi_types": [
+          "恐龍型"
+        ],
+        "rarity": "推廣"
+      },
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "P-010",
+      "language": "zh-Hant",
+      "field": "security_effect",
+      "corpus_text": "",
+      "text": null,
+      "origin": null,
+      "source_language": "ja",
+      "source_corpus": "",
+      "localization": {
+        "name": "暴龍獸",
+        "effect": "【我方回合】此數碼寶貝的進化元中有「亞古獸」時，此數碼寶貝獲得《安全區攻擊+1》（此數碼寶貝進行確認的張數+1）。",
+        "inherited_effect": null,
+        "security_effect": null,
+        "digi_types": [
+          "恐龍型"
+        ],
+        "rarity": "推廣"
+      },
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "P-058",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "",
+      "text": "【我方回合】場上存在我方紅色馴獸師時，此數碼寶貝也可攻擊對方活動狀態的數碼寶貝。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-058",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true",
+          "source_sha256": "a0be30dcd33857c14da896070ef7beb81d8de46fda2c1a9f8d673edf0f5f1fed"
+        },
+        "reviewed_by": "census_route_review",
+        "reviewed_at": "2026-10-04",
+        "text_sha256": "20cffac6b8a5b73eacc681beda7e860f83373d9e325a972e3aec54e22d463ad5"
+      },
+      "source_language": "ja",
+      "source_corpus": "【自分のターン】赤の自分のテイマーがいる間、このデジモンは、アクティブ状態の相手のデジモンにもアタックできる。",
+      "localization": {
+        "name": "伽馬獸",
+        "effect": "【我方回合】場上存在我方紅色馴獸師時，此數碼寶貝也可攻擊對方活動狀態的數碼寶貝。",
+        "inherited_effect": null,
+        "security_effect": null,
+        "digi_types": [
+          "角龍型"
+        ],
+        "rarity": "推廣"
+      },
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "P-058",
+      "language": "zh-Hant",
+      "field": "inherited_effect",
+      "corpus_text": "",
+      "text": null,
+      "origin": null,
+      "source_language": "ja",
+      "source_corpus": "",
+      "localization": {
+        "name": "伽馬獸",
+        "effect": "【我方回合】場上存在我方紅色馴獸師時，此數碼寶貝也可攻擊對方活動狀態的數碼寶貝。",
+        "inherited_effect": null,
+        "security_effect": null,
+        "digi_types": [
+          "角龍型"
+        ],
+        "rarity": "推廣"
+      },
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "P-058",
+      "language": "zh-Hant",
+      "field": "security_effect",
+      "corpus_text": "",
+      "text": null,
+      "origin": null,
+      "source_language": "ja",
+      "source_corpus": "",
+      "localization": {
+        "name": "伽馬獸",
+        "effect": "【我方回合】場上存在我方紅色馴獸師時，此數碼寶貝也可攻擊對方活動狀態的數碼寶貝。",
+        "inherited_effect": null,
+        "security_effect": null,
+        "digi_types": [
+          "角龍型"
+        ],
+        "rarity": "推廣"
+      },
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "P-058",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[When Digivolving] Trash the top 3 cards of your deck. Then, if you have a Tamer in play, this Digimon gets +3000 DP for the turn.",
+      "text": "[Your Turn] While you have a red Tamer in play, this Digimon can also attack your opponent's unsuspended Digimon.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-058",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/P-058.png",
+          "source_sha256": "e5dad3b16438dedbd879b4603694833bca3c886ca05db10d8fe7ec1cb7cf5ecb"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[When Digivolving] Trash the top 3 cards of your deck. Then, if you have a Tamer in play, this Digimon gets +3000 DP for the turn.",
+      "localization": null,
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "LM-020",
+      "language": "ja",
+      "field": "effect",
+      "corpus_text": "【進化時】デジモン1体を持ち主のセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中から1枚を相手のデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンは宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。",
+      "text": "【進化時】デジモン1体を持ち主のセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中から1枚を相手のデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンはこのデジモン以外の、宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "LM-020",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+          "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+        }
+      },
+      "source_language": "ja",
+      "source_corpus": "【進化時】デジモン1体を持ち主のセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中から1枚を相手のデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンは宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。",
+      "localization": null,
+      "corpus_prints": {
+        "1": "【進化時】デジモン1体をセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中の1枚をデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンはこのデジモン以外の、宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。"
+      },
+      "official_prints": [],
+      "source_corpus_prints": {
+        "1": "【進化時】デジモン1体をセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中の1枚をデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンはこのデジモン以外の、宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。"
+      }
+    },
+    {
+      "number": "LM-013",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "{Hand} [Counter] ＜Blast Digivolve＞ (One of your Digimon may digivolve into this card without paying the cost.) [On Play] [When Digivolving] Suspend 1 of your opponent's Digimon. Then, if they have no unsuspended Digimon, gain 2 memory. [When Attacking] You may play 1 Digimon card with [Angoramon] in its text from your hand without paying the cost. At the end of your opponent’s turn, return that Digimon to the hand.\n[Special Rule] ＜Overflow (-4)＞ (As this card moves from the battle area or under a card to another area, lose 4 memory.)",
+      "text": "{Hand} [Counter] ＜Blast Digivolve＞ (One of your Digimon may digivolve into this card without paying the cost.) [On Play] [When Digivolving] Suspend 1 of your opponent's Digimon. Then, if they have no unsuspended Digimon, gain 2 memory. [When Attacking] You may play 1 Digimon card with [Angoramon] in its text from your hand without paying the cost. At the next end of your opponent’s turn, return that Digimon to the hand.\n[Special Rule] ＜Overflow (-4)＞ (As this card moves from the battle area or under a card to another area, lose 4 memory.)",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "LM-013",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/rule/errata_card/",
+          "source_sha256": "9d8eeb910c4785ff66e9d70d2b5a1c5df785ff501b45cd47850dbfc7c85c14f3"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "{Hand} [Counter] ＜Blast Digivolve＞ (One of your Digimon may digivolve into this card without paying the cost.) [On Play] [When Digivolving] Suspend 1 of your opponent's Digimon. Then, if they have no unsuspended Digimon, gain 2 memory. [When Attacking] You may play 1 Digimon card with [Angoramon] in its text from your hand without paying the cost. At the end of your opponent’s turn, return that Digimon to the hand.\n[Special Rule] ＜Overflow (-4)＞ (As this card moves from the battle area or under a card to another area, lose 4 memory.)",
+      "localization": null,
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "P-190",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[On Play] ＜Draw 1＞\n[Link DP] +2000 DP\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Linking] ＜Draw 1＞\n＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)[When Linking] ＜Draw 1＞",
+      "text": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[On Play] ＜Draw 1＞\n[Link DP] +2000 DP\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Linking] ＜Draw 1＞",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-190",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/cards/?category=522901&search=true",
+          "source_sha256": "8b36ca604a5538039346d055c8ee1157b956c047ef4ba4b8a9251b6542ceec34"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[On Play] ＜Draw 1＞\n[Link DP] +2000 DP\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Linking] ＜Draw 1＞\n＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)[When Linking] ＜Draw 1＞",
+      "localization": null,
+      "corpus_prints": {
+        "2": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[On Play] ＜Draw 1＞\n[Link DP] DP+2000\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Linking] ＜Draw 1＞"
+      },
+      "official_prints": [],
+      "source_corpus_prints": {
+        "2": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[On Play] ＜Draw 1＞\n[Link DP] DP+2000\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Linking] ＜Draw 1＞"
+      }
+    },
+    {
+      "number": "LM-020",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[When Digivolving] By placing 1 Digimon on top of its owner's security stack, reveal all of your opponent's security cards, and place 1 card among them on top of your opponent's deck. Shuffle the rest and return them to the security stack. [Start of Opponent's Turn] Declare 1 card category. Then, reveal the top card of your opponent's deck. If that card is of the declared category, this Digimon isn't affected by the effects of that card category for the turn. Return the revealed card to the top or the bottom of your opponent's deck.",
+      "text": "[When Digivolving] By placing 1 Digimon on top of its owner's security stack, reveal all of your opponent's security cards, and place 1 card among them on top of your opponent's deck. Shuffle the rest and return them to the security stack. [Start of Opponent's Turn] Declare 1 card category. Then, reveal the top card of your opponent's deck. If that card is of the declared category, this Digimon isn't affected by the effects of other cards/Digimon of that card category for the turn. Return the revealed card to the top or the bottom of your opponent's deck.",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "LM-020",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+          "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+        },
+        "reviewed_by": "census_route_review",
+        "reviewed_at": "2026-10-04",
+        "text_sha256": "f7a55c89d714d1b4ef860153b832392ad6058e2807ccc10ebf889fb652a2838a"
+      },
+      "source_language": "ja",
+      "source_corpus": "【進化時】デジモン1体を持ち主のセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中から1枚を相手のデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンは宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。",
+      "localization": null,
+      "corpus_prints": {
+        "1": "[When Digivolving] By placing 1 Digimon as the top security card, reveal all of your opponent's security cards, and place 1 card among them on top of the deck. Shuffle the rest and return them to the security stack.[Start of Opponent's Turn] Declare 1 card category. Then, reveal the top card of your opponent's deck. If it's of that category, this Digimon isn't affected by that category's effects, other than this Digimon's effects, for the turn. Return the revealed cards to the top or bottom of your opponent's deck."
+      },
+      "official_prints": [
+        1
+      ],
+      "source_corpus_prints": {
+        "1": "【進化時】デジモン1体をセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中の1枚をデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンはこのデジモン以外の、宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。"
+      }
+    },
+    {
+      "number": "LM-020",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "【進化時】將1隻數碼寶貝放置在其持有者的安全區上面，並翻開對方全數安全區卡片，將其中1張卡片放置在對方卡組上面。其餘卡片洗牌後放回安全區。【對方回合開始時】宣告出1種卡片種類。之後，從對方卡組最上面翻開1張卡片，若該卡片為宣告的卡片種類，在回合結束前，此數碼寶貝不受宣告的卡片種類的效果影響。將翻開的卡片放回對方卡組的上面或下面。",
+      "text": "【進化時】將1隻數碼寶貝放置在其持有者的安全區上面，並翻開對方全數安全區卡片，將其中1張卡片放置在對方卡組上面。其餘卡片洗牌後放回安全區。【對方回合開始時】宣告出1種卡片種類。之後，從對方卡組最上面翻開1張卡片，若該卡片為宣告的卡片種類，在回合結束前，此數碼寶貝不受此數碼寶貝以外、宣告的卡片種類的效果影響。將翻開的卡片放回對方卡組的上面或下面。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "LM-020",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+          "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+        },
+        "reviewed_by": "census_route_review",
+        "reviewed_at": "2026-10-04",
+        "text_sha256": "a16e26b940a36da0e46ccbe34b1065395d9830e186c389fcd4fc98a7c73939bf"
+      },
+      "source_language": "ja",
+      "source_corpus": "【進化時】デジモン1体を持ち主のセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中から1枚を相手のデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンは宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。",
+      "localization": null,
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {
+        "1": "【進化時】デジモン1体をセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中の1枚をデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンはこのデジモン以外の、宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。"
+      }
+    },
+    {
+      "number": "LM-020",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "【进化时】可将1只数码宝贝置于其持有者的安防区最上方，并翻开对方的所有安防卡牌，将其中1张卡牌置于对方的卡组最上方。切洗剩余的卡牌并放回安防区。\n【对方的回合开始时】宣言一种卡牌类别。此后，翻开对方卡组最上方的1张卡牌，若该卡牌为宣言的卡牌类别，则直到回合结束为止，此数码宝贝不受宣言卡牌类别的效果影响。将翻开的卡牌放回到对方的卡组最上方或最下方。",
+      "text": "【进化时】可将1只数码宝贝置于其持有者的安防区最上方，并翻开对方的所有安防卡牌，将其中1张卡牌置于对方的卡组最上方。切洗剩余的卡牌并放回安防区。\n【对方的回合开始时】宣言一种卡牌类别。此后，翻开对方卡组最上方的1张卡牌，若该卡牌为宣言的卡牌类别，则直到回合结束为止，此数码宝贝不受此数码宝贝以外、宣言卡牌类别的效果影响。将翻开的卡牌放回到对方的卡组最上方或最下方。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "LM-020",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+          "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+        },
+        "reviewed_by": "census_route_review",
+        "reviewed_at": "2026-10-04",
+        "text_sha256": "bba03e7ce42e5ecf691f191fdbfa11e82f48dc84dbe2733538f48203ae35f3dd"
+      },
+      "source_language": "ja",
+      "source_corpus": "【進化時】デジモン1体を持ち主のセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中から1枚を相手のデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンは宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。",
+      "localization": null,
+      "corpus_prints": {
+        "1": "【进化时】可将1只数码宝贝置于其安防区最上方，并翻开对方的所有安防卡牌，将其中的1张卡牌置于其卡组最上方。切洗剩余的卡牌并放回其安防区。\n【对方的回合开始时】宣言1种卡牌类别。此后，翻开对方卡组最上方的1张卡牌，若该卡牌为宣言的卡牌类别，则直到回合结束为止，此数码宝贝不受到此数码宝贝以外的宣言的卡牌类别的效果影响。将翻开的卡牌放回到对方卡组的最上方或最下方。"
+      },
+      "official_prints": [
+        1
+      ],
+      "source_corpus_prints": {
+        "1": "【進化時】デジモン1体をセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中の1枚をデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンはこのデジモン以外の、宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。"
+      }
+    },
+    {
+      "number": "P-072",
+      "language": "zh-Hant",
+      "field": "inherited_effect",
+      "corpus_text": "【雙方回合】名稱包含「暴龍獸」或「奧米加獸」的此數碼寶貝因對方的效果即將消滅，或放回手牌、卡組時，從此數碼寶貝的進化元中，廢除2張相同Lv.的卡片，此數碼寶貝即不會消滅，不會放回手牌、卡組。",
+      "text": "【雙方回合】名稱包含「暴龍獸」或「奧米加獸」的此數碼寶貝因效果即將消滅，或放回手牌、卡組時，從此數碼寶貝的進化元中，廢除2張相同Lv.的卡片，此數碼寶貝即不會消滅，不會放回手牌、卡組。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-072",
+          "language": "ja",
+          "field": "inherited_effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true",
+          "source_sha256": "8d4589f430b2ff913c42bc58720cd9808f63c0371df632786a14d9e44aac9419"
+        },
+        "reviewed_by": "census_route_review",
+        "reviewed_at": "2026-10-04",
+        "text_sha256": "5aa768921ed8fa696433ae8c656de28a4720ac28e6a8ddd0861983d33a99ce68"
+      },
+      "source_language": "ja",
+      "source_corpus": "【お互いのターン】名称に「グレイモン」か「オメガモン」を含むこのデジモンが効果で消滅するときか、手札、デッキに戻るとき、このデジモンの進化元から、Lv.の同じカード2枚を破棄することで、消滅せず、手札、デッキに戻らない。",
+      "localization": null,
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {}
+    },
+    {
+      "number": "EX10-016",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[Your Turn] [Once Per Turn] When this Digimon gets linked, you may suspend 1 of your opponent's Digimon.\n[Link DP] +3000 DP\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 2 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Attacking] By trashing 1 of this Digimon's link cards, 1 of your opponent's Digimon gets -6000 DP for the turn.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[Your Turn] [Once Per Turn] When this Digimon gets linked, you may suspend 1 of your opponent's Digimon.\n＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[When Attacking] By trashing 1 of this Digimon's link cards, suspend 2 of your opponent's Digimon.\n[Linked Together] +2000 DP",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "EX10-016",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://en.digimoncard.com/cardlist/?category=508033&search=true",
+          "source_sha256": "dbc0780860dc8e0c0a4f9f26e4b6a89c7cb26d9bcde54157ecc2be00b6571970"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[Your Turn] [Once Per Turn] When this Digimon gets linked, you may suspend 1 of your opponent's Digimon.\n[Link DP] +3000 DP\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 2 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Attacking] By trashing 1 of this Digimon's link cards, 1 of your opponent's Digimon gets -6000 DP for the turn.",
+      "localization": null
+    },
+    {
+      "number": "BT12-030",
+      "language": "ja",
+      "field": "effect",
+      "corpus_text": "[特殊進化] 〔進化〕「パイルドラモン」か「ディノビーモン」から3\n【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに進化できる。この効果で進化するとき、支払う進化コスト-2。【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに進化コストを支払って進化できる。この効果で進化するとき、支払う進化コスト-2。",
+      "corpus_prints": {
+        "1": "[特殊進化] 〔進化〕「パイルドラモン」/「ディノビーモン」:コスト3\n【進化時】このデジモンの進化元に、青のカードがあるなら、このデジモンをアクティブにする。緑のカードがあるなら、相手のデジモン1体をレストさせる。【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに支払う進化コスト-2で進化できる。"
+      },
+      "official_prints": [],
+      "source_corpus_prints": {
+        "1": "[特殊進化] 〔進化〕「パイルドラモン」/「ディノビーモン」:コスト3\n【進化時】このデジモンの進化元に、青のカードがあるなら、このデジモンをアクティブにする。緑のカードがあるなら、相手のデジモン1体をレストさせる。【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに支払う進化コスト-2で進化できる。"
+      },
+      "text": "[特殊進化] 〔進化〕「パイルドラモン」か「ディノビーモン」から3\n【進化時】このデジモンの進化元に、青のカードがあるとき、このデジモンをアクティブにする。緑のカードがあるとき、相手のデジモン1体をレストさせる。【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに進化コストを支払って進化できる。この効果で進化するとき、支払う進化コスト-2。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "BT12-030",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/images/cardlist/card/BT12-030.png?04",
+          "source_sha256": "89b65b3d09c1251db54aa4cf8b68fc0d89f3680128bbdb5c8cb0ca8b0a44a57a"
+        }
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「パイルドラモン」か「ディノビーモン」から3\n【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに進化できる。この効果で進化するとき、支払う進化コスト-2。【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに進化コストを支払って進化できる。この効果で進化するとき、支払う進化コスト-2。",
+      "localization": null
+    },
+    {
+      "number": "BT2-104",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【主要】將我方1隻持有《格擋》的數碼寶貝置為活動狀態。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "BT2-104",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?search=true&card_no=BT2-104",
+          "source_sha256": "5f9dd333b566a09cbf65fe995df991ef68d72127f7bc40b08a024eee092a46e5"
+        },
+        "reviewed_by": "Independent source review",
+        "reviewed_at": "2026-10-05",
+        "text_sha256": "52a765c1746b3f04edf862c03732903469638117032283c31a74cce37c76f239"
+      },
+      "source_language": "ja",
+      "source_corpus": "【メイン】≪ブロッカー≫を持つ自分のデジモン1体をアクティブにする。",
+      "localization": null
+    },
+    {
+      "number": "BT2-104",
+      "language": "zh-Hant",
+      "field": "security_effect",
+      "corpus_text": "【安全區】將我方1隻持有《格擋》的數碼寶貝置為活動狀態。\n【安全區】將我方持有《格擋》的數碼寶貝全體置為活動狀態，並在這個回合，DP值+5000。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【安全區】將我方持有《格擋》的數碼寶貝全體置為活動狀態，並在這個回合，DP值+5000。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "BT2-104",
+          "language": "ja",
+          "field": "security_effect",
+          "source_url": "https://digimoncard.com/cards/?search=true&card_no=BT2-104",
+          "source_sha256": "a011401c633de8e67600b92498c25f02844046c7fe58a1c9012404573e2dd693"
+        },
+        "reviewed_by": "Independent source review",
+        "reviewed_at": "2026-10-05",
+        "text_sha256": "0f178b2d31aae72dd1dd46a9189281081c2b5f32f7244a90a8a399be1c591436"
+      },
+      "source_language": "ja",
+      "source_corpus": "【セキュリティ】≪ブロッカー≫を持つ自分のデジモン全てをアクティブにし、このターンの間、DPを+5000する。",
+      "localization": null
+    },
+    {
+      "number": "BT7-091",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "【登場時《1抽》（從我方的卡組中抽取1張卡片）。之後，廢除我方手牌1張。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【登場時】《1抽》（從我方的卡組中抽取1張卡片）。之後，廢除我方手牌1張。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "BT7-091",
+          "language": "zh-Hant",
+          "field": "effect",
+          "source_url": "https://hk.digimoncard.com/cardlist/?search=true&card_no=BT7-091",
+          "source_sha256": "98c0ae1d7ed7ba08ec0dc4615b38792f0242f410f3178c20f13b907eed7c8523"
+        }
+      },
+      "source_language": "zh-Hant",
+      "source_corpus": "【登場時《1抽》（從我方的卡組中抽取1張卡片）。之後，廢除我方手牌1張。",
+      "localization": null
+    },
+    {
+      "number": "BT7-090",
+      "language": "zh-Hans",
+      "field": "security_effect",
+      "corpus_text": "",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【安防】不支付费用登场此卡牌。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "BT7-090",
+          "language": "zh-Hans",
+          "field": "security_effect",
+          "source_url": "https://digimoncard-1258002530.file.myqcloud.com/DTCG/ch_BT7-090.png",
+          "source_sha256": "451ff644f7a8bcc43dd35939ae1a10e44241d3eb2f57e0f2ccb706f784b9115c"
+        }
+      },
+      "source_language": "zh-Hans",
+      "source_corpus": "",
+      "localization": null
+    },
+    {
+      "number": "EX3-057",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "進化:由『名稱包含「基爾獸」』為2【消滅時】消滅對方1隻DP值3000以下的數碼寶貝。以此效果沒有消滅對方的數碼寶貝時，從雙方卡組最上面廢除2張卡片。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "進化:由『名稱包含「基爾獸」』為2【進化時】消滅對方1隻DP值3000以下的數碼寶貝。以此效果沒有消滅對方的數碼寶貝時，從雙方卡組最上面廢除2張卡片。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "EX3-057",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?search=true&card_no=EX3-057",
+          "source_sha256": "5992041ab5cd1a8a14ec868f498a5e5c94ed6c6d285a859949ea66b567464edc"
+        },
+        "reviewed_by": "Independent source review",
+        "reviewed_at": "2026-10-05",
+        "text_sha256": "306d8cfca67b6ba452bd978a3f81efc9d38165d25a44ea355bd9c10ed1233c05"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕『名称に「ギルモン」を含む』から2\n【進化時】DP3000以下の相手のデジモン1体を消滅させる。この効果で相手のデジモンが消滅しなかったとき、お互いのデッキを上から2枚破棄する。",
+      "localization": null
+    },
+    {
+      "number": "BT25-085",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）",
+      "corpus_prints": {
+        "1": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3《格擋》【進化時】【攻擊時】［每回合1次］從我方手牌中或從此數碼寶貝的進化元中，1張擁有「三槍手」/「TS」特徵的行動卡不需耗費消耗值即可使用。【進化時】【攻擊時】【反擊】［每回合1次］從我方數碼寶貝的進化元中或連線卡片中，廢除1張行動卡，並將此數碼寶貝置為活動狀態。\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）",
+        "2": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3《格擋》【進化時】【攻擊時】［每回合1次］從我方手牌中或從此數碼寶貝的進化元中，1張擁有「三槍手」/「TS」特徵的行動卡不需耗費消耗值即可使用。【進化時】【攻擊時】【反擊】［每回合1次］從我方數碼寶貝的進化元中或連線卡片中，廢除1張行動卡，並將此數碼寶貝置為活動狀態。\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）"
+      },
+      "official_prints": [],
+      "source_corpus_prints": {
+        "1": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3《格擋》【進化時】【攻擊時】［每回合1次］從我方手牌中或從此數碼寶貝的進化元中，1張擁有「三槍手」/「TS」特徵的行動卡不需耗費消耗值即可使用。【進化時】【攻擊時】【反擊】［每回合1次］從我方數碼寶貝的進化元中或連線卡片中，廢除1張行動卡，並將此數碼寶貝置為活動狀態。\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）",
+        "2": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3《格擋》【進化時】【攻擊時】［每回合1次］從我方手牌中或從此數碼寶貝的進化元中，1張擁有「三槍手」/「TS」特徵的行動卡不需耗費消耗值即可使用。【進化時】【攻擊時】【反擊】［每回合1次］從我方數碼寶貝的進化元中或連線卡片中，廢除1張行動卡，並將此數碼寶貝置為活動狀態。\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）"
+      },
+      "text": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3《格擋》【進化時】【攻擊時】［每回合1次］從我方手牌中或從此數碼寶貝的進化元中，1張擁有「三槍手」/「TS」特徵的行動卡不需耗費消耗值即可使用。【進化時】【攻擊時】【反擊】［每回合1次］從我方數碼寶貝的進化元中或連線卡片中，廢除1張行動卡，並將此數碼寶貝置為活動狀態。\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "BT25-085",
+          "language": "zh-Hant",
+          "field": "effect",
+          "source_url": "https://hk.digimoncard.com/cardlist/?category=507038&search=true",
+          "source_sha256": "e16124deaf4191ccf0d201ba3333403c1592537e579769c0bafe21279d5d3fdc"
+        }
+      },
+      "source_language": "zh-Hant",
+      "source_corpus": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）",
+      "localization": null
+    },
+    {
+      "number": "ST6-04",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "【消滅時】從我方廢卡區中，將1張紫色的行動卡放回手牌。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【登場時】可以從我方廢卡區中，將1張使用消耗值為1或7的紫色行動卡放回手牌。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "ST6-04",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cardlist/?search=true&card_no=ST6-04",
+          "source_sha256": "a3ffe2ddd0fe8b0ccc28526fdaa61ff3c7f99148ec6b045a4e70216a00daf6b0"
+        },
+        "reviewed_by": "Independent review",
+        "reviewed_at": "2026-09-27",
+        "text_sha256": "d29aa16cf14023a0fd0ad5703cbf266fca1d4c4930410c2fb2c1277bf983df2e"
+      },
+      "source_language": "ja",
+      "source_corpus": "【登場時】自分のトラッシュから、紫の使用コスト1か7のオプションカード1枚を手札に戻せる。",
+      "localization": null
+    },
+    {
+      "number": "BT17-100",
+      "language": "zh-Hant",
+      "field": "inherited_effect",
+      "corpus_text": "-",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【雙方回合】此數碼寶貝因對方效果將離開戰鬥區時，可消滅我方其他1隻「超惡魔獸」，使此數碼寶貝不離開。【對方回合結束時】從此數碼寶貝的進化元中，將1張「終末之鐘」放置在戰鬥區。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "BT17-100",
+          "language": "ja",
+          "field": "inherited_effect",
+          "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT17-100.png",
+          "source_sha256": "bdd736c0b67b69534829dea9ecf6da60013ffd6f8c5dcb8b527a4af7df7467ce"
+        },
+        "reviewed_by": "Independent review",
+        "reviewed_at": "2026-09-27",
+        "text_sha256": "f0b3033c31c98ab07987222642dba0e762394375b2022d95bf78735458298d55"
+      },
+      "source_language": "ja",
+      "source_corpus": "【お互いのターン】このデジモンが相手の効果でバトルエリアを離れるとき、他の自分の「ディアボロモン」1体を消滅させることで、離れない。【相手のターン終了時】このデジモンの進化元から、「終末のトケイ」1枚をバトルエリアに置く。",
+      "localization": null
+    },
+    {
+      "number": "BT23-044",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "〔進化〕擁有「CS」特徵Lv.4:消耗值3這張卡片從手牌中登場時，若場上存在我方的「神代悠子」或擁有「CS」特徵的數碼寶貝，耗費進化消耗值-3。【登場時】【進化時】使1隻數碼寶貝休息，在對方回合結束前，我方1隻含有「植物型」/「妖精型」特徵或擁有「CS」特徵的數碼寶貝不會因對方的效果而放回手牌/卡組。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔進化〕擁有「CS」特徵Lv.4:消耗值3這張卡片從手牌中登場時，若場上存在我方的「神代悠子」或擁有「CS」特徵的數碼寶貝，耗費登場消耗值-3。【登場時】【進化時】使1隻數碼寶貝休息，在對方回合結束前，我方1隻含有「植物型」/「妖精型」特徵或擁有「CS」特徵的數碼寶貝不會因對方的效果而放回手牌/卡組。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "BT23-044",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT23-044.png",
+          "source_sha256": "dd6018de207e863ead6b99f208ed1356753543c26fe971762b367543ffa2387f"
+        },
+        "reviewed_by": "Independent review",
+        "reviewed_at": "2026-09-27",
+        "text_sha256": "6cc5d106b1c9d4e84d9af230ce5723072e137b1d37205d6f141b414993d80bce"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕特徴に「CS」を持つLv.4:コスト3\nこのカードが手札から登場するとき、自分の「神代悠子」か特徴に「CS」を持つ自分のデジモンがいるなら、支払う登場コスト-3。【登場時】【進化時】デジモン1体をレストさせることで、相手のターン終了まで、特徴に「植物型」/「妖精型」を含むか特徴に「CS」を持つ自分のデジモン1体は相手の効果で手札/デッキに戻らない。",
+      "localization": null
+    },
+    {
+      "number": "BT23-067",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "〔進化〕擁有「CS」特徵Lv.4:消耗值3這張卡片從手牌中登場時，若場上存在我方的「天女獸」/「御神樂米蕾」，耗費進化消耗值-3。《格擋》【登場時】【進化時】消滅對方1隻Lv.4以下的數碼寶貝。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔進化〕擁有「CS」特徵Lv.4:消耗值3這張卡片從手牌中登場時，若場上存在我方的「天女獸」/「御神樂米蕾」，耗費登場消耗值-3。《格擋》【登場時】【進化時】消滅對方1隻Lv.4以下的數碼寶貝。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "BT23-067",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT23-067.png",
+          "source_sha256": "124b8c53a15565d8a1ea7129bf0276acc71196fd473587f0040dedcf2c40bffc"
+        },
+        "reviewed_by": "Independent review",
+        "reviewed_at": "2026-09-27",
+        "text_sha256": "e853149c6d723774a10a600808e9343f6c2db02b996e500b7231d3546fb5fb9b"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕特徴に「CS」を持つLv.4:コスト3\nこのカードが手札から登場するとき、自分の「エンジェウーモン」/「御神楽ミレイ」がいるなら、支払う登場コスト-3。≪ブロッカー≫【登場時】【進化時】Lv.4以下の相手のデジモン1体を消滅させる。",
+      "localization": null
+    },
+    {
+      "number": "P-059",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[When Digivolving] Trash the top 3 cards of your deck. Then, if you have a Tamer in play, this Digimon gets +3000 DP for the turn.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-059",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/P-059.png",
+          "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[When Digivolving] Trash the top 3 cards of your deck. Then, if you have a Tamer in play, this Digimon gets +3000 DP for the turn.",
+      "localization": null
+    },
+    {
+      "number": "P-060",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[When Digivolving] If you have a Tamer in play, this Digimon gains ＜Security Attack +1＞ for the turn. (This Digimon checks 1 additional security card.) [Your Turn][Once Per Turn] When this Digimon is blocked, trash the top card of your opponent's security stack.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-060",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/P-060.png",
+          "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[When Digivolving] If you have a Tamer in play, this Digimon gains ＜Security Attack +1＞ for the turn. (This Digimon checks 1 additional security card.) [Your Turn][Once Per Turn] When this Digimon is blocked, trash the top card of your opponent's security stack.",
+      "localization": null
+    },
+    {
+      "number": "P-060",
+      "language": "en",
+      "field": "inherited_effect",
+      "corpus_text": "[When Attacking][Once Per Turn] If you have a [Ruri Tsukiyono] in play, gain 1 memory.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[When Attacking][Once Per Turn] If you have a [Ruli Tsukiyono] in play, gain 1 memory.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-060",
+          "language": "en",
+          "field": "inherited_effect",
+          "source_url": "https://world.digimoncard.com/rule/errata_card/index.php#P-060",
+          "source_sha256": "0e44d8fc2c2d7d0c7e2b8929b69a293de287aa2abaa6643fdfd5144ee72a2109"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[When Attacking][Once Per Turn] If you have a [Ruri Tsukiyono] in play, gain 1 memory.",
+      "localization": null
+    },
+    {
+      "number": "P-045",
+      "language": "en",
+      "field": "inherited_effect",
+      "corpus_text": "[All Turns] All of your Digimon with the same name as this Digimon gain ＜Decoy (Black/White)＞. (When one of your other black or white Digimon would be deleted, you may delete this Digimon to prevent it.)",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[All Turns] All of your other Digimon with the same name as this Digimon gain ＜Decoy (Black/White)＞. (When one of your other black or white Digimon would be deleted by an opponent's effect, you may delete this Digimon to prevent that deletion.)",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-045",
+          "language": "en",
+          "field": "inherited_effect",
+          "source_url": "https://world.digimoncard.com/rule/errata_card/index.php#P-045",
+          "source_sha256": "8232f0d107025f6776b838d89f38fd035a2ec409b04b577c237be1a9f5798699"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[All Turns] All of your Digimon with the same name as this Digimon gain ＜Decoy (Black/White)＞. (When one of your other black or white Digimon would be deleted, you may delete this Digimon to prevent it.)",
+      "localization": null
+    },
+    {
+      "number": "P-045",
+      "language": "zh-Hans",
+      "field": "inherited_effect",
+      "corpus_text": "【双方的回合】我方所有与此数码宝贝名称相同的数码宝贝获得≪诱饵《黑》《白》≫（当我方其它黑色或白色数码宝贝因对方的效果将要被消灭时，可消灭此数码宝贝，并使其中的1只黑色或白色数码宝贝不会被消灭）效果。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【双方的回合】我方所有与此数码宝贝名称相同的其他数码宝贝获得≪诱饵《黑》《白》≫（当我方其它黑色或白色数码宝贝因对方的效果将要被消灭时，可消灭此数码宝贝，并使其中的1只黑色或白色数码宝贝不会被消灭）效果。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-045",
+          "language": "ja",
+          "field": "inherited_effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-045",
+          "source_sha256": "4c9e7322428f4d109832fed7616defe9ea8c5e06a58f100d31e113e9125186b4"
+        },
+        "reviewed_by": "Source preparation; independent full review pending",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "503ce39e57d68c7d382f61201809a71224e8f24ba0faaa94abe279f708d749ca"
+      },
+      "source_language": "ja",
+      "source_corpus": "【お互いのターン】このデジモンと同じ名称の他の自分のデジモン全ては≪デコイ《黒》《白》≫（他の黒か白の自分のデジモンが相手の効果で消滅するとき、このデジモンを消滅させることで、その中の黒か白のデジモン1体は消滅しない）を得る。",
+      "localization": null
+    },
+    {
+      "number": "P-057",
+      "language": "zh-Hans",
+      "field": "inherited_effect",
+      "corpus_text": "",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【我方的回合】此数码宝贝为Lv.6或更高等级的期间，此数码宝贝的DP+2000。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-057",
+          "language": "zh-Hans",
+          "field": "inherited_effect",
+          "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=10000",
+          "source_sha256": "a8da3084714f4da23e0f49a437d7dec1af58e0477f521c77ab68f92b23b154b0"
+        }
+      },
+      "source_language": "zh-Hans",
+      "source_corpus": "",
+      "localization": null
+    },
+    {
+      "number": "P-041",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "【攻擊時】《1抽》（從我方的卡組中抽取1張卡片）。之後，廢除我方1張手牌。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【攻擊時】《1抽》（從我方的卡組中抽取1張卡片）。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-041",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-041",
+          "source_sha256": "8aa3bdf577899511b96a410353bf4ff0911512c939c36b64241d4cb67dfd2d15"
+        },
+        "reviewed_by": "Source preparation; independent full review pending",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "52d0f4303753b571c905ef4d558e1149eef6915533a467207760a556601a4361"
+      },
+      "source_language": "ja",
+      "source_corpus": "【アタック時】≪1ドロー≫（自分のデッキからカードを1枚引く）",
+      "localization": null
+    },
+    {
+      "number": "P-032",
+      "language": "zh-Hant",
+      "field": "inherited_effect",
+      "corpus_text": "【我方回合】此數碼寶貝因發揮《數碼爆裂》效果而被廢除時，在這個回合，我方1隻數碼寶貝獲得《干擾》（此數碼寶貝與安全區數碼寶貝對戰不會消滅）。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【我方回合】這張卡片因此數碼寶貝發揮的《數碼爆裂》而被廢除時，在這個回合，我方1隻數碼寶貝獲得《干擾》（此數碼寶貝與安全區數碼寶貝對戰不會消滅）。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-032",
+          "language": "ja",
+          "field": "inherited_effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-032",
+          "source_sha256": "199714330b7dab8d83dff38737d83ea8c169d96c30e284f9e571b928045704da"
+        },
+        "reviewed_by": "Source preparation; independent full review pending",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "d810fb874bc9f7130da72611faad13c7586caeaad524c3196fcb269b646fd468"
+      },
+      "source_language": "ja",
+      "source_corpus": "【自分のターン】このデジモンが発揮した≪デジバースト≫でこのカードが破棄されたとき、このターンの間、自分のデジモン1体は≪ジャミング≫（このデジモンはセキュリティデジモンとのバトルでは消滅しない）を得る。",
+      "localization": null
+    },
+    {
+      "number": "P-023",
+      "language": "ja",
+      "field": "effect",
+      "corpus_text": "【メイン】自分の「高石 タケル」がいるとき、自分の「パタモン」1体を自分のセキュリティの下に裏向きで置く。そのデジモンの進化元は破棄する。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【メイン】自分の「高石タケル」がいるとき、自分の「パタモン」1体を自分のセキュリティの下に裏向きで置く。そのデジモンの進化元は破棄する。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-023",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/images/cardlist/card/P-023.png",
+          "source_sha256": "3e5c711b33c3f9ba86ff5e79ff5d0ec246674e08e38ecfe66b6ce2421082acfa"
+        }
+      },
+      "source_language": "ja",
+      "source_corpus": "【メイン】自分の「高石 タケル」がいるとき、自分の「パタモン」1体を自分のセキュリティの下に裏向きで置く。そのデジモンの進化元は破棄する。",
+      "localization": null
+    },
+    {
+      "number": "P-024",
+      "language": "ja",
+      "field": "effect",
+      "corpus_text": "【メイン】自分の「八神 太一」がいるとき、自分の「アグモン」1体をデッキの下に戻すことで、≪3ドロー≫（自分のデッキからカードを3枚引く）。そのデジモンの進化元は破棄する。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【メイン】自分の「八神太一」がいるとき、自分の「アグモン」1体をデッキの下に戻すことで、≪3ドロー≫（自分のデッキからカードを3枚引く）。そのデジモンの進化元は破棄する。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-024",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/images/cardlist/card/P-024.png",
+          "source_sha256": "248ff7bf1edbec91452d3085e2a1e2dfaf98761a015973776c8f7e289d3ae555"
+        }
+      },
+      "source_language": "ja",
+      "source_corpus": "【メイン】自分の「八神 太一」がいるとき、自分の「アグモン」1体をデッキの下に戻すことで、≪3ドロー≫（自分のデッキからカードを3枚引く）。そのデジモンの進化元は破棄する。",
+      "localization": null
+    },
+    {
+      "number": "P-061",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[When Digivolving] If you have a Tamer in play, delete 1 of your opponent's Digimon with 13000 DP or more. [When Attacking] Delete 1 of your opponent's Digimon with 4000 DP or less.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-061",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/P-061.png?260529",
+          "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[When Digivolving] If you have a Tamer in play, delete 1 of your opponent's Digimon with 13000 DP or more. [When Attacking] Delete 1 of your opponent's Digimon with 4000 DP or less.",
+      "localization": null
+    },
+    {
+      "number": "P-088",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[When Digivolving] By placing a Digimon with [Gammamon] in its name under this Digimon as its bottom digivolution card, this card gets +2000 DP for the turn.[When Attacking] Delete 1 of your opponent's Digimon with 6000 DP or less. If this Digimon has 12000 DP or more, delete 2 of your opponent's Digimon with 6000 DP or less instead.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[When Digivolving] By placing 1 card with [Gammamon] in its name from your hand as this Digimon's bottom digivolution card, this Digimon gets +2000 DP for the turn.\n[When Attacking] Delete 1 of your opponent's Digimon with 6000 DP or less. If this Digimon has 12000 DP or more, delete 2 such Digimon instead.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-088",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/P-088.png?260529",
+          "source_sha256": "c85aba5dabf28a87c75b47d9b8c774586e3c1292ee74a927a285e9af96ff516d"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[When Digivolving] By placing a Digimon with [Gammamon] in its name under this Digimon as its bottom digivolution card, this card gets +2000 DP for the turn.[When Attacking] Delete 1 of your opponent's Digimon with 6000 DP or less. If this Digimon has 12000 DP or more, delete 2 of your opponent's Digimon with 6000 DP or less instead.",
+      "localization": null
+    },
+    {
+      "number": "P-089",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[When Digivolving] You may trash up to 3 blue cards from your hand. For each card trashed by this effect, you may choose 1 of your opponent's Digimon or Tamers and trash it. Then, 1 of your opponent's Digimon or Tamers without cards under it can't suspend until the end of your opponent's turn.[Opponent's Turn][Once Per Turn] When an opponent's Digimon attacks, end that attack by returning 3 cards with [Jellymon] in their text from your trash to the bottom of your deck.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[When Digivolving] Trash up to 3 blue cards in your hand. For each one, you may trash any 1 card under your opponent's Digimon or Tamers. Then, until the end of your opponent's next turn, 1 of their Digimon or Tamers without cards under it can't suspend.\n[Opponent's Turn][Once Per Turn] When an opponent's Digimon attacks, by returning 3 cards with [Jellymon] in their texts from your trash to the bottom of the deck, end the attack.",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-089",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-089",
+          "source_sha256": "9c1f06eca034fec5bd8b1f80c971ce833c9199b0f5631f4cde93c1dcdc80237f"
+        },
+        "reviewed_by": "Independent source review and primary image and published-rule review",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "bdb7948008a3efd2a734d0d788337212b63a5522bd7beab6423156323a0f818b"
+      },
+      "source_language": "ja",
+      "source_corpus": "【進化時】自分の手札の青のカードを3枚まで破棄できる。この効果で破棄した1枚ごとに、相手のデジモンかテイマーの下から選んで1枚破棄できる。その後、次の相手のターン終了まで、下にカードが無い相手のデジモンかテイマー1体はレストできない。【相手のターン】[ターンに1回]相手のデジモンがアタックしたとき、自分のトラッシュから、「ジェリーモン」の記述があるカード3枚をデッキの下に戻すことで、そのアタックを終了させる。",
+      "localization": null
+    },
+    {
+      "number": "P-089",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "【進化時】可以廢除我方手牌中至多3張藍色卡片。以此效果每廢除1張卡片，可以選擇並廢除對方數碼寶貝/馴獸師下面的卡片1張。之後，在對方回合結束前，對方1隻下面沒有卡片的數碼寶貝/馴獸師無法休息。【對方回合】［每回合1次］對方的數碼寶貝攻擊時，從我方廢卡區中，將3張有記載「海蜇獸」的卡片放回卡組下面，即可結束該攻擊。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【進化時】可以廢除我方手牌中至多3張藍色卡片。以此效果每廢除1張卡片，可以選擇並廢除對方數碼寶貝/馴獸師下面的卡片1張。之後，在下一個對方回合結束前，對方1隻下面沒有卡片的數碼寶貝/馴獸師無法休息。【對方回合】［每回合1次］對方的數碼寶貝攻擊時，從我方廢卡區中，將3張有記載「海蜇獸」的卡片放回卡組下面，即可結束該攻擊。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-089",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-089",
+          "source_sha256": "9c1f06eca034fec5bd8b1f80c971ce833c9199b0f5631f4cde93c1dcdc80237f"
+        },
+        "reviewed_by": "Independent source review and primary image and published-rule review",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "df3107096077ab6d95e8682103eb8b930961b34836d75055a859e10f900df943"
+      },
+      "source_language": "ja",
+      "source_corpus": "【進化時】自分の手札の青のカードを3枚まで破棄できる。この効果で破棄した1枚ごとに、相手のデジモンかテイマーの下から選んで1枚破棄できる。その後、次の相手のターン終了まで、下にカードが無い相手のデジモンかテイマー1体はレストできない。【相手のターン】[ターンに1回]相手のデジモンがアタックしたとき、自分のトラッシュから、「ジェリーモン」の記述があるカード3枚をデッキの下に戻すことで、そのアタックを終了させる。",
+      "localization": null
+    },
+    {
+      "number": "P-115",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[On Deletion] You may play 1 Tamer card with [Amano] in its name from your hand or trash without paying the cost. Then, ＜Save＞.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[On Deletion] You may play 1 Tamer card with [Nene Amano]/[Yuu Amano] in its name from your hand or trash without paying the cost. Then, ＜Save＞.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-115",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/rule/errata_card/index.php#P-115",
+          "source_sha256": "73757f1e0308f15fdb5374450274cf6397227c6d6045e61e6d652b91b400e9c5"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[On Deletion] You may play 1 Tamer card with [Amano] in its name from your hand or trash without paying the cost. Then, ＜Save＞.",
+      "localization": null
+    },
+    {
+      "number": "P-097",
+      "language": "en",
+      "field": "inherited_effect",
+      "corpus_text": "[Your Turn] While you have a black or [Legend Arms] trait Digimon, this Digimon gains ＜Raid＞.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[Your Turn] While you have a black or [Legend-Arms] trait Digimon, this Digimon gains ＜Raid＞.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-097",
+          "language": "en",
+          "field": "inherited_effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/P-097.png?260529",
+          "source_sha256": "d4ad72c8da2c867a045654e2466e11084d057c7aafa779e3ad21076f20e81280"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[Your Turn] While you have a black or [Legend Arms] trait Digimon, this Digimon gains ＜Raid＞.",
+      "localization": null
+    },
+    {
+      "number": "P-072",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "此卡牌/数码宝贝的名称也视为“机械暴龙兽”。\n【进化时】当我方的场上存在驯兽师时，消灭对方1只DP不高于5000的数码宝贝。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "进化：从“机械暴龙兽”起0\n〈规则〉名称：也视为“机械暴龙兽”。\n【进化时】当我方的场上存在驯兽师时，消灭对方1只DP不高于5000的数码宝贝。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-072",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/revised/",
+          "source_sha256": "c7838b5405e248390ef72bc09421ce238c089640c1604878deefccfee5835278"
+        },
+        "reviewed_by": "Independent source review and primary image and published-rule review",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "de9fd125fbc13b1a087306fba7eb83978c2ffe475144c467ea118e541c7cc953"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「メタルグレイモン」から0\nこのカード/デジモンの名称は「メタルグレイモン」としても扱う。【進化時】自分のテイマーがいるとき、DP5000以下の相手のデジモン1体を消滅させる。",
+      "localization": null
+    },
+    {
+      "number": "P-072",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "此卡片/數碼寶貝的名稱也可視為「機械暴龍獸」。【進化時】場上存在我方馴獸師時，消滅對方1隻DP值5000以下的數碼寶貝。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔進化〕「機械暴龍獸」起0\n〈規則〉名稱:也可視為「機械暴龍獸」。【進化時】場上存在我方馴獸師時，消滅對方1隻DP值5000以下的數碼寶貝。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-072",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/revised/",
+          "source_sha256": "c7838b5405e248390ef72bc09421ce238c089640c1604878deefccfee5835278"
+        },
+        "reviewed_by": "Independent source review and primary image and published-rule review",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "618f28a58977f967d1a1a2e53369d46d7c78bcda1cf3afbd51051203d34e12d2"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「メタルグレイモン」から0\nこのカード/デジモンの名称は「メタルグレイモン」としても扱う。【進化時】自分のテイマーがいるとき、DP5000以下の相手のデジモン1体を消滅させる。",
+      "localization": null
+    },
+    {
+      "number": "P-072",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[Special Digivolution Condition] [Digivolve] 0 from [MetalGreymon]\nThe name of this card/Digimon is also treated as [MetalGreymon].[When Digivolving] If you have a Tamer in play, delete 1 of your opponent's Digimon with 5000 DP or less.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[Special Digivolution Condition] [Digivolve] 0 from [MetalGreymon]\n⟨Rule⟩ Name: Also treated as [MetalGreymon].[When Digivolving] If you have a Tamer in play, delete 1 of your opponent's Digimon with 5000 DP or less.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-072",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/rule/revised/",
+          "source_sha256": "e7b51dbbec8aeab58429a420f761d8329bf57c31c9d510202a459ad9f4e32243"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[Special Digivolution Condition] [Digivolve] 0 from [MetalGreymon]\nThe name of this card/Digimon is also treated as [MetalGreymon].[When Digivolving] If you have a Tamer in play, delete 1 of your opponent's Digimon with 5000 DP or less.",
+      "localization": null
+    },
+    {
+      "number": "P-072",
+      "language": "ja",
+      "field": "effect",
+      "corpus_text": "[特殊進化] 〔進化〕「メタルグレイモン」から0\nこのカード/デジモンの名称は「メタルグレイモン」としても扱う。【進化時】自分のテイマーがいるとき、DP5000以下の相手のデジモン1体を消滅させる。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[特殊進化] 〔進化〕「メタルグレイモン」から0\n〈ルール〉名称:「メタルグレイモン」としても扱う。【進化時】自分のテイマーがいるとき、DP5000以下の相手のデジモン1体を消滅させる。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-072",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/revised/",
+          "source_sha256": "c7838b5405e248390ef72bc09421ce238c089640c1604878deefccfee5835278"
+        }
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「メタルグレイモン」から0\nこのカード/デジモンの名称は「メタルグレイモン」としても扱う。【進化時】自分のテイマーがいるとき、DP5000以下の相手のデジモン1体を消滅させる。",
+      "localization": null
+    },
+    {
+      "number": "P-073",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "此卡牌/数码宝贝的名称也视为“狼人加鲁鲁兽”。\n【进化时】当我方的场上存在驯兽师时，将对方2只Lv.3的数码宝贝放回到其手牌中。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "进化：从“狼人加鲁鲁兽”起0\n〈规则〉名称：也视为“狼人加鲁鲁兽”。\n【进化时】当我方的场上存在驯兽师时，将对方2只Lv.3的数码宝贝放回到其手牌中。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-073",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/revised/",
+          "source_sha256": "caab1c4918d51b052d6cde19b5e154f607d1bddba2d19e46ff72aa1c4f5badaf"
+        },
+        "reviewed_by": "Independent source review and primary image and published-rule review",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "6900910ee35e26d2f962649c77857283926b679245dd00e67ce7e0c61f549970"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「ワーガルルモン」から0\nこのカード/デジモンの名称は「ワーガルルモン」としても扱う。【進化時】自分のテイマーがいるとき、Lv.3の相手のデジモン2体を手札に戻す。",
+      "localization": null
+    },
+    {
+      "number": "P-073",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "此卡片/數碼寶貝的名稱也可視為「獸人加魯魯」。【進化時】場上存在我方馴獸師時，將對方2隻Lv.3的數碼寶貝放回手牌。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔進化〕「獸人加魯魯」起0\n〈規則〉名稱:也可視為「獸人加魯魯」。【進化時】場上存在我方馴獸師時，將對方2隻Lv.3的數碼寶貝放回手牌。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-073",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/revised/",
+          "source_sha256": "caab1c4918d51b052d6cde19b5e154f607d1bddba2d19e46ff72aa1c4f5badaf"
+        },
+        "reviewed_by": "Independent source review and primary image and published-rule review",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "55ed5003e683c07b529202e96db77707385baf726d629fbc0e4f313cd9b3c992"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「ワーガルルモン」から0\nこのカード/デジモンの名称は「ワーガルルモン」としても扱う。【進化時】自分のテイマーがいるとき、Lv.3の相手のデジモン2体を手札に戻す。",
+      "localization": null
+    },
+    {
+      "number": "P-073",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[Special Digivolution Condition] [Digivolve] 0 from [WereGarurumon]\nThe name of this card/Digimon is also treated as [WereGarurumon].[When Digivolving] If you have a Tamer in play, return 2 of your opponent’s level 3 Digimon to their owners’ hands.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[Special Digivolution Condition] [Digivolve] 0 from [WereGarurumon]\n⟨Rule⟩ Name: Also treated as [WereGarurumon].[When Digivolving] If you have a Tamer in play, return 2 of your opponent’s level 3 Digimon to their owners’ hands.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-073",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/rule/revised/",
+          "source_sha256": "f1ea672632b3ea3f9d8bd8dfa090027119f33c7452bf12a52d6a265a49a2cae5"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[Special Digivolution Condition] [Digivolve] 0 from [WereGarurumon]\nThe name of this card/Digimon is also treated as [WereGarurumon].[When Digivolving] If you have a Tamer in play, return 2 of your opponent’s level 3 Digimon to their owners’ hands.",
+      "localization": null
+    },
+    {
+      "number": "P-073",
+      "language": "ja",
+      "field": "effect",
+      "corpus_text": "[特殊進化] 〔進化〕「ワーガルルモン」から0\nこのカード/デジモンの名称は「ワーガルルモン」としても扱う。【進化時】自分のテイマーがいるとき、Lv.3の相手のデジモン2体を手札に戻す。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[特殊進化] 〔進化〕「ワーガルルモン」から0\n〈ルール〉名称:「ワーガルルモン」としても扱う。【進化時】自分のテイマーがいるとき、Lv.3の相手のデジモン2体を手札に戻す。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-073",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/revised/",
+          "source_sha256": "caab1c4918d51b052d6cde19b5e154f607d1bddba2d19e46ff72aa1c4f5badaf"
+        }
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「ワーガルルモン」から0\nこのカード/デジモンの名称は「ワーガルルモン」としても扱う。【進化時】自分のテイマーがいるとき、Lv.3の相手のデジモン2体を手札に戻す。",
+      "localization": null
+    },
+    {
+      "number": "P-099",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "【登场时】【进化时】将对方的1只数码宝贝《退化1》。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "进化：〈名称中包含“大便兽”的Lv.4〉起3\n【登场时】【进化时】将对方的1只数码宝贝《退化1》。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-099",
+          "language": "zh-Hans",
+          "field": "effect",
+          "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=10000",
+          "source_sha256": "d5cf18676f45bbf6c1b53155f88783ef9b9beda1c30b16abe956fa792509b886"
+        }
+      },
+      "source_language": "zh-Hans",
+      "source_corpus": "【登场时】【进化时】将对方的1只数码宝贝《退化1》。",
+      "localization": null
+    },
+    {
+      "number": "P-120",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "《壁壘》（此數碼寶貝將消滅時，從我方安全區最上面廢除1張卡片，即不會消滅）",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "《壁壘》（此數碼寶貝在戰鬥中將消滅時，從我方安全區最上面廢除1張卡片，即不會消滅）",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-120",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-120",
+          "source_sha256": "88798c22afccd935fab8e353dbfed5da1d2a88e2ede9abf62d040934b1a9ff00"
+        },
+        "reviewed_by": "Independent source review and primary image and published-rule review",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "e5ef1311fe82e805ebb3633671a79ac30bc77c3e0349b6d1caf91ca0cc3c0d6b"
+      },
+      "source_language": "ja",
+      "source_corpus": "≪防壁≫（このデジモンがバトルで消滅するとき、自分のセキュリティを上から1枚破棄することで、消滅しない）",
+      "localization": null
+    },
+    {
+      "number": "P-111",
+      "language": "zh-Hant",
+      "field": "inherited_effect",
+      "corpus_text": "【雙方回合】［每回合1次］其他數碼寶貝攻擊時，從我方手牌中，1張黃色/黑色黒Lv.3的數碼寶貝卡不需耗費消耗值即可登場。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【雙方回合】［每回合1次］其他數碼寶貝攻擊時，從我方手牌中，1張黃色/黑色Lv.3的數碼寶貝卡不需耗費消耗值即可登場。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-111",
+          "language": "ja",
+          "field": "inherited_effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-111",
+          "source_sha256": "1d7a40afe1b9add4f0b1c75b3743d50a89d1bf1bcb874d7481dbb9d28df3f981"
+        },
+        "reviewed_by": "Independent source review and primary image and published-rule review",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "30af54a689e8e751416f1528beb52476a45192f3f656ddd4245549cca85a66aa"
+      },
+      "source_language": "ja",
+      "source_corpus": "【お互いのターン】[ターンに1回]他のデジモンがアタックしたとき、自分の手札から、黄/黒のLv.3のデジモンカード1枚をコストを支払わずに登場できる。",
+      "localization": null
+    },
+    {
+      "number": "P-114",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "[手牌]【反击】《突风进化》（我方的数码宝贝可以不支付费用进化成此卡牌）\n【进化时】【攻击时】可以不支付费用登场1只“超恶魔兽”（数码宝贝·费用14·Lv.6·白·究极体·不明·种族不明·DP3000）的替代卡。\n【双方的回合】[每回合1次]当其它的数码宝贝通过效果登场时，消灭对方1只登场费用不高于3的数码宝贝。我方的场上每存在1只“超恶魔兽”，此效果的登场费用上限+2。\n※此卡不属于名称中包含“恶魔兽”的数码宝贝",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[手牌]【反击】《突风进化》（我方的数码宝贝可以不支付费用进化成此卡牌）\n【进化时】【攻击时】可以不支付费用登场1只“超恶魔兽”（数码宝贝·费用14·Lv.6·白·究极体·不明·种族不明·DP3000）的替代卡。\n【双方的回合】[每回合1次]当其它的数码宝贝通过效果登场时，可以消灭对方1只登场费用不高于3的数码宝贝。我方的场上每存在1只“超恶魔兽”，此效果的登场费用上限+2。\n※此卡不属于名称中包含“恶魔兽”的数码宝贝",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-114",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-114",
+          "source_sha256": "fc527a33e4ffea9b68864e8dfd79f15b0794fa7893a9c4647fb8f40eadcd5e0b"
+        },
+        "reviewed_by": "Independent source review and primary image and published-rule review",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "6e4f607afe35f7ca0385ae6cb6cf269a3913be2fbae4a3e5ecf2e5f7e1222ff4"
+      },
+      "source_language": "ja",
+      "source_corpus": "{手札}【カウンター】≪ブラスト進化≫（自分のデジモンをこのカードにコストを支払わずに進化できる）【進化時】【アタック時】「ディアボロモン」（デジモン・14コスト・Lv.6・白・究極体・不明・種族不明・DP3000）のトークン1体をコストを支払わずに登場できる。【お互いのターン】[ターンに1回]他のデジモンが効果で登場したとき、登場コスト3以下の相手のデジモン1体を消滅できる。自分の「ディアボロモン」1体ごとに、この効果の登場コスト上限+2。\n[特別ルール] ≪オーバーフロー《-4》≫（バトルエリアかカードの下から、それ以外の場所に送られる場合、メモリー-4）",
+      "localization": null
+    },
+    {
+      "number": "P-101",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "This card/Digimon is also treated as having the [Cyborg] trait.[On Play][When Digivolving] By trashing 1 card in your hand, ＜Draw 2＞.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "⟨Rule⟩ Trait: Also treated as having the [Cyborg] type.[On Play][When Digivolving] By trashing 1 card in your hand, ＜Draw 2＞.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-101",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/rule/revised/",
+          "source_sha256": "657423b89fa5c5218a740f37f8a5c6ab822abde14f43812acf2c096f71bcd345"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "This card/Digimon is also treated as having the [Cyborg] trait.[On Play][When Digivolving] By trashing 1 card in your hand, ＜Draw 2＞.",
+      "localization": null
+    },
+    {
+      "number": "P-101",
+      "language": "ja",
+      "field": "effect",
+      "corpus_text": "このカード/デジモンは特徴に「サイボーグ型」を持つものとしても扱う。【登場時】【進化時】自分の手札を1枚破棄することで、≪2ドロー≫。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〈ルール〉特徴:タイプ「サイボーグ型」を持つ。【登場時】【進化時】自分の手札を1枚破棄することで、≪2ドロー≫。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-101",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/revised/",
+          "source_sha256": "7133f492f3234e755a28bf5ba625fa10a5131d2105d995ad81e6977c32921d36"
+        }
+      },
+      "source_language": "ja",
+      "source_corpus": "このカード/デジモンは特徴に「サイボーグ型」を持つものとしても扱う。【登場時】【進化時】自分の手札を1枚破棄することで、≪2ドロー≫。",
+      "localization": null
+    },
+    {
+      "number": "P-101",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "此卡片/數碼寶貝也可視為擁有「生化型」特徴。【登場時】【進化時】廢除我方手牌1張，並《2抽》。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〈規則〉特徵:也可視為擁有「生化型」類型。【登場時】【進化時】廢除我方手牌1張，並《2抽》。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-101",
+          "language": "zh-Hant",
+          "field": "effect",
+          "source_url": "https://hk.digimoncard.com/rule/revised/",
+          "source_sha256": "966cbdab54840a6719c06f9e5130c5d7883b5e151c071a793910215bf77157f4"
+        }
+      },
+      "source_language": "zh-Hant",
+      "source_corpus": "此卡片/數碼寶貝也可視為擁有「生化型」特徴。【登場時】【進化時】廢除我方手牌1張，並《2抽》。",
+      "localization": null
+    },
+    {
+      "number": "P-101",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "此卡牌/数码宝贝也视为拥有“改造型”特征。\n【登场时】【进化时】可丢弃我方的1张手牌，并《抽2张卡》。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〈规则〉特征：也视为拥有“改造型”类型。\n【登场时】【进化时】可丢弃我方的1张手牌，并《抽2张卡》。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-101",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/rule/revised/",
+          "source_sha256": "7133f492f3234e755a28bf5ba625fa10a5131d2105d995ad81e6977c32921d36"
+        },
+        "reviewed_by": "Independent source review and primary image and published-rule review",
+        "reviewed_at": "2026-10-12",
+        "text_sha256": "99b7cf5bf1f4f2b0756cb7e28c3ea89d46c04748790af17fad7bc896d7e2549e"
+      },
+      "source_language": "ja",
+      "source_corpus": "このカード/デジモンは特徴に「サイボーグ型」を持つものとしても扱う。【登場時】【進化時】自分の手札を1枚破棄することで、≪2ドロー≫。",
+      "localization": null
+    },
+    {
+      "number": "P-148",
+      "language": "en",
+      "field": "inherited_effect",
+      "corpus_text": "",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[When Attacking] [Once Per Turn] If this Digimon has the [NSp] trait, ＜Draw 1＞.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-148",
+          "language": "en",
+          "field": "inherited_effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/P-148.png",
+          "source_sha256": "e31b765646cfcb7208f07a63e95acea115b537b7b7d271246bc720a4b1ff5632"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "",
+      "localization": null
+    },
+    {
+      "number": "P-148",
+      "language": "en",
+      "field": "security_effect",
+      "corpus_text": "[When Attacking] [Once Per Turn] If this Digimon has the [NSp] trait, ＜Draw 1＞.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-148",
+          "language": "en",
+          "field": "security_effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/P-148.png",
+          "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[When Attacking] [Once Per Turn] If this Digimon has the [NSp] trait, ＜Draw 1＞.",
+      "localization": null
+    },
+    {
+      "number": "P-149",
+      "language": "en",
+      "field": "inherited_effect",
+      "corpus_text": "",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[When Attacking] [Once Per Turn] If this Digimon is multicolored, by trashing 1 card in your hand, delete 1 of your opponent's level 3 Digimon.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-149",
+          "language": "en",
+          "field": "inherited_effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/P-149.png",
+          "source_sha256": "4985b156221d15967b5f34023b152ebc3c583e12751fb6e2d13c792227677ce6"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "",
+      "localization": null
+    },
+    {
+      "number": "P-149",
+      "language": "en",
+      "field": "security_effect",
+      "corpus_text": "[When Attacking] [Once Per Turn] If this Digimon is multicolored, by trashing 1 card in your hand, delete 1 of your opponent's level 3 Digimon.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-149",
+          "language": "en",
+          "field": "security_effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/P-149.png",
+          "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[When Attacking] [Once Per Turn] If this Digimon is multicolored, by trashing 1 card in your hand, delete 1 of your opponent's level 3 Digimon.",
+      "localization": null
+    },
+    {
+      "number": "P-149",
+      "language": "zh-Hans",
+      "field": "inherited_effect",
+      "corpus_text": "【攻击时】若此数码宝贝为多色，则可丢弃我方的1张手牌，并消灭对方1只Lv.3的数码宝贝。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【攻击时】[每回合1次]若此数码宝贝为多色，则可丢弃我方的1张手牌，并消灭对方1只Lv.3的数码宝贝。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-149",
+          "language": "ja",
+          "field": "inherited_effect",
+          "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-149",
+          "source_sha256": "a0cf3583a63a4ee52ef2ca03e33298c8e1184ad4dd8f7b99b74aed909a00a225"
+        },
+        "reviewed_by": "late author independent of middle card implementation; root primary source review",
+        "reviewed_at": "2026-10-13T08:29:50.693434+00:00",
+        "text_sha256": "b2c4ddef9ae18f945050ac7b4bc52cf85453b8c4ab44dda322515585ce57c96a"
+      },
+      "source_language": "ja",
+      "source_corpus": "【アタック時】[ターンに1回]このデジモンが多色なら、自分の手札1枚を破棄することで、Lv.3の相手のデジモン1体を消滅させる。",
+      "localization": null
+    },
+    {
+      "number": "P-154",
+      "language": "en",
+      "field": "inherited_effect",
+      "corpus_text": "",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "＜Blocker＞ (This Digimon can block in the blocker timing.)",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-154",
+          "language": "en",
+          "field": "inherited_effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/P-154.png",
+          "source_sha256": "02f47834428a529ed8a1aa1971e45f2880a97f778e6a6882e888949619a3a7f3"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "",
+      "localization": null
+    },
+    {
+      "number": "P-154",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[All Turns] When any of your Digimon with [Knightmon] in their texts would leave the battle area by your opponent's effects, by placing this Digimon as any of those Digimon's bottom digivolution card, they don't leave.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[All Turns] When any of your other Digimon with [Knightmon] in their texts would leave the battle area by your opponent's effects, by placing this Digimon as any of those Digimon's bottom digivolution card, they don't leave.",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-154",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-154",
+          "source_sha256": "90e5dca420ddea6b31cf6a806e7b711bce146f35dd432b56ff352f326c82cca4"
+        },
+        "reviewed_by": "Independent source review and primary source review",
+        "reviewed_at": "2026-10-13T08:29:50.693393+00:00",
+        "text_sha256": "2e284b478783bbda2a5c587fee75838fb757ded314b75d61d78e50deb0594668"
+      },
+      "source_language": "ja",
+      "source_corpus": "【お互いのターン】「ナイトモン」の記述がある他の自分のデジモンが相手の効果でバトルエリアを離れるとき、このデジモンをそのデジモンの進化元の下に置くことで、離れない。",
+      "localization": null
+    },
+    {
+      "number": "P-122",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "【登場時】確認我方安全區全數卡片。將其中1張含有黃色/黑色的2色以上卡片加入手牌。若有加入手牌，《復活+1《卡組》》。之後，將我方安全區卡片洗牌。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【登場時】確認我方安全區全數卡片。可將其中1張含有黃色/黑色的2色以上卡片加入手牌。若有加入手牌，《復活+1《卡組》》。之後，將我方安全區卡片洗牌。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-122",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-122",
+          "source_sha256": "0697ef80a90ff2d87454d692f73e70bde1b897f7a098746391fb86b994dd75dd"
+        },
+        "reviewed_by": "independent middle source reviewer; root primary source review",
+        "reviewed_at": "2026-10-13T08:29:50.693395+00:00",
+        "text_sha256": "3a6b93a8545ea34cc6597231d261dafd9987896b811e20882b7845a13cbbb8d5"
+      },
+      "source_language": "ja",
+      "source_corpus": "【登場時】自分のセキュリティを全て確認する。その中の黄/黒を含む2色以上のカード1枚を手札に加えられる。加えたなら、≪リカバリー＋1《デッキ》≫。その後、自分のセキュリティをシャッフルする。",
+      "localization": null
+    },
+    {
+      "number": "P-142",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "〔进化〕“皮那兽”：费用0\n【登场时】将对方1只等级不高于Lv.6的数码宝贝转换为活跃状态。此后，可将此数码宝贝置于我方1只名称中包含“渡鸦兽”的数码宝贝进化源最下方，并可以用该数码宝贝攻击对方数码宝贝。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔进化〕“皮那兽”：费用0\n【登场时】将对方1只等级不高于Lv.6的数码宝贝转换为休息状态。此后，可将此数码宝贝置于我方1只名称中包含“渡鸦兽”的数码宝贝进化源最下方，并可以用该数码宝贝攻击对方数码宝贝。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-142",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-142",
+          "source_sha256": "4e39a8168bee79f4b8440f20ed5a9581dab91632269666b924f6a3be360ed67f"
+        },
+        "reviewed_by": "late author independent of middle card implementation; root primary source review",
+        "reviewed_at": "2026-10-13T08:29:50.693399+00:00",
+        "text_sha256": "faaf3d739d1fe179742e463845248d0c49fd7c1c5f30d24940fb7083ffff6b01"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「ピナモン」:コスト0\n【登場時】Lv.6以下の相手のデジモン1体をレストさせる。その後、このデジモンを名称に「レイヴモン」を含む自分のデジモン1体の進化元の下に置くことで、そのデジモンで相手のデジモンにアタックできる。",
+      "localization": null
+    },
+    {
+      "number": "P-147",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "【攻击时】[每回合1次]可从我方的手牌中，将1张记述有“脉冲兽”的Lv.4卡牌置于此数码宝贝的进化源最下方，并将放置卡牌的1个进化时效果作为此数码宝贝的效果发动。\n【我方的回合】我方的场上存在兽师期间，此数码宝贝的DP+3000。\n<规则>名称：也视为“脉冲兽”",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔进化〕“哔哔兽”：费用0\n【攻击时】[每回合1次]可从我方的手牌中，将1张记述有“脉冲兽”的Lv.4卡牌置于此数码宝贝的进化源最下方，并将放置卡牌的1个进化时效果作为此数码宝贝的效果发动。\n【我方的回合】我方的场上存在驯兽师期间，此数码宝贝的DP+3000。\n<规则>名称：也视为“脉冲兽”",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-147",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-147",
+          "source_sha256": "c54671c5f4a33150e80895bc146767b63ad48bcea623fd5167db77396a5b9db1"
+        },
+        "reviewed_by": "late author independent of middle card implementation; root primary source review",
+        "reviewed_at": "2026-10-13T08:29:50.693429+00:00",
+        "text_sha256": "4bb8948ee33fc88ce0a7b8ecafe59be0b29f8b17adc5499bfa38aa362e223f2e"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「ビビモン」:コスト0\n【アタック時】[ターンに1回]自分の手札から、「パルスモン」の記述があるLv.4のカード1枚をこのデジモンの進化元の下に置くことで、置いたカードの【進化時】効果1つをこのデジモンの効果として発揮する。【自分のターン】自分のテイマーがいる間、このデジモンをDP+3000。〈ルール〉名称:「パルスモン」としても扱う。",
+      "localization": null
+    },
+    {
+      "number": "P-137",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "〔进化〕“V仔兽”：费用2\n《突进》《装甲解除》\n【我方的回合】［每回合1次］当此数码宝贝的攻击对象被变更时，对方将其安防区最上方的1张卡牌加入手牌。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔进化〕“V仔兽”：费用2\n《突进》《装甲解除》\n【我方的回合】［每回合1次］当此数码宝贝的攻击对象被变更时，对方将其安防区最上方的1张卡牌加入手牌。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-137",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-137",
+          "source_sha256": "08bbe8e7997a4a720d49fcdc9a16c6328e2542b3759547feba0edc592589ffd1"
+        },
+        "reviewed_by": "independent middle source reviewer; root primary source review",
+        "reviewed_at": "2026-10-13T08:29:50.693437+00:00",
+        "text_sha256": "d6124dbe6586912b1cb7962faffa62aaccceb0c7b1a75d86ed8882a8758a8eb7"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「ブイモン」:コスト2\n≪アーマー解除≫≪突進≫【自分のターン】[ターンに1回]このデジモンのアタックの対象が変更されたとき、相手は相手のセキュリティを上から1枚手札に加える。",
+      "localization": null
+    },
+    {
+      "number": "P-162",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[Special Digivolution Condition] [Digivolve] Lv.3 w/[DS] trait: Cost 2\n[On Play] [When Digivolving] Until the end of your opponent’s turn, their effects can’t reduce the DP of 1 of your [DS] trait Digimon or affect it with ＜De-Digivolve＞ effects.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[Special Digivolution Condition] [Digivolve] Lv.3 w/[DS] trait: Cost 2\n[On Play] [When Digivolving] Until the end of your opponent’s turn, 1 of your [DS] trait Digimon can't have its DP reduced by your opponent's effects and isn't affected by ＜De-Digivolve＞ effects.",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-162",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-162",
+          "source_sha256": "b8189a50fd25b39846e2f85d43b590fb91812785ba8e22b8885f38dd017b8ad7"
+        },
+        "reviewed_by": "independent middle source reviewer; root primary source review",
+        "reviewed_at": "2026-10-13T08:29:50.693440+00:00",
+        "text_sha256": "124d55af78ff38a021ddaec376ee8570947dd58227498239ee4572b9f9ce986c"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕特徴に「DS」を持つLv.3:コスト2\n【登場時】【進化時】相手のターン終了まで、特徴に「DS」を持つ自分のデジモン1体は相手の効果でDPをマイナスされず、≪退化≫の効果を受けない。",
+      "localization": null
+    },
+    {
+      "number": "P-133",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "【登场时】可以从我方的手牌中，不支付费用登场1张“飞翼兽”。\n【我放的回合】[每回合1次]当我方数码宝贝进化成特征中包含“鸟”的数码宝贝时，可将此驯兽师转换为休息状态，并使内存值+1。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【登场时】可以从我方的手牌中，不支付费用登场1张“飞翼兽”。\n【我方的回合】[每回合1次]当我方数码宝贝进化成特征中包含“鸟”的数码宝贝时，可将此驯兽师转换为休息状态，并使内存值+1。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-133",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-133",
+          "source_sha256": "eb5198a93cc015a0eb5b076631bd6133fd4552cf3d38e0cf0391e45e4b84a6e0"
+        },
+        "reviewed_by": "early source proposal independently verified by root against fresh JA exact current timing",
+        "reviewed_at": "2026-10-13T08:29:50.756996+00:00",
+        "text_sha256": "1c4c32cfe21c17291b6b54de18f6a8134e2ccca3d1435f7ab12786c0e2acb0a5"
+      },
+      "source_language": "ja",
+      "source_corpus": "【登場時】自分の手札から、「プテロモン」1枚をコストを支払わずに登場できる。【自分のターン】[ターンに1回]自分のデジモンが特徴に「鳥」を含むデジモンに進化したとき、このテイマーをレストさせることで、メモリー+1。",
+      "localization": null
+    },
+    {
+      "number": "P-136",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "【登场时】可以从我方的手牌中，不支付费用登场1张“鞋鞋兽”。\n【我放的回合】[每回合1次]当我方数码宝贝进化成拥有“玩偶型”特征的数码宝贝时，可将此驯兽师转换为休息状态，并使内存值+1。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【登场时】可以从我方的手牌中，不支付费用登场1张“鞋鞋兽”。\n【我方的回合】[每回合1次]当我方数码宝贝进化成拥有“玩偶型”特征的数码宝贝时，可将此驯兽师转换为休息状态，并使内存值+1。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-136",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-136",
+          "source_sha256": "ebb7e4ab528049d35de6e4f3739c8070bfd1761c886812f02d5463b0b34388b7"
+        },
+        "reviewed_by": "early source proposal independently verified by root against fresh JA exact current timing",
+        "reviewed_at": "2026-10-13T08:29:50.757105+00:00",
+        "text_sha256": "aae38dbc1dbcfe3e8b9f0ce6f526772e9349e025a9f6162b227ec48ca1dd7dbb"
+      },
+      "source_language": "ja",
+      "source_corpus": "【登場時】自分の手札から、「シューモン」1枚をコストを支払わずに登場できる。【自分のターン】[ターンに1回]自分のデジモンが特徴に「パペット型」を持つデジモンに進化したとき、このテイマーをレストさせることで、メモリー+1。",
+      "localization": null
+    },
+    {
+      "number": "P-186",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "〔進化〕名稱包含「大古拉獸」Lv.5:消耗值3這張卡片登場時，若場上存在DP值13000以上的數碼寶貝，雙方的廢卡區合計每有5張卡片，耗費登場消耗值-2。《速攻》《格擋》【登場時】【進化時】消滅1隻DP值13000以上的數碼寶貝。若以此效果沒有廢除，《復活+1《卡組》》。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔進化〕名稱包含「大古拉獸」Lv.5:消耗值3這張卡片登場時，若場上存在DP值13000以上的數碼寶貝，雙方的廢卡區合計每有5張卡片，耗費登場消耗值-2。《速攻》《格擋》【登場時】【進化時】消滅1隻DP值13000以上的數碼寶貝。若以此效果沒有消滅，《復活+1《卡組》》。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-186",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-186",
+          "source_sha256": "e2ef99a54d04b9e9f03c05e88235854f468b32103781ea79ca77e6db678e2726"
+        },
+        "reviewed_by": "Independent final-value review and primary source and wording verification",
+        "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+        "text_sha256": "3448a8a4edf73f09f21c2b0c7840df7cdb5f65d424af0825ef7f9167f6ef8d30"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕名称に「メガログラウモン」を含むLv.5:コスト3\nこのカードが登場するとき、DP13000以上のデジモンがいるなら、お互いのトラッシュ合計5枚ごとに、支払う登場コスト-2。≪速攻≫≪ブロッカー≫【登場時】【進化時】DP13000以上のデジモン1体を消滅させる。この効果で消滅しなかったなら、≪リカバリー+1《デッキ》≫。",
+      "localization": null
+    },
+    {
+      "number": "P-213",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "〔進化〕「埃癸奧獸」:消耗值3《突進》《解碼《「埃癸奧獸」》》【進化時】若我方安全區卡片在3張以下，此數碼寶貝獲得《速攻》，DP+3000。之後，可使用此數碼寶貝進行攻擊。〈規則〉特徵:擁有「龍人型」類型。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔進化〕「埃癸奧獸」:消耗值3《突進》《解碼《「埃癸奧獸」》》【進化時】若我方安全區卡片在3張以下，在對方回合結束前，此數碼寶貝獲得《速攻》，DP+3000。之後，可使用此數碼寶貝進行攻擊。〈規則〉特徵:擁有「龍人型」類型。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-213",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-213",
+          "source_sha256": "aacc432bff42e4211bdce89941a206cc70782a1185ce557df46886c5ce579bca"
+        },
+        "reviewed_by": "Independent final-value review and primary source and wording verification",
+        "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+        "text_sha256": "48cf20bf3c66ca7eea9c5298c3e17be06d466f6ad048db4d394ff2b93f3c3abf"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「アイギオモン」:コスト3\n≪突進≫≪デコード《「アイギオモン」》≫【進化時】自分のセキュリティが3枚以下なら、相手のターン終了まで、このデジモンは≪速攻≫を得て、DP+3000。その後、このデジモンでアタックできる。〈ルール〉特徴:タイプ「竜人型」を持つ。",
+      "localization": null
+    },
+    {
+      "number": "P-213",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "《安防攻击+1》≪解码《“埃癸奥兽”》≫\n【进化时】若我方持有的安防卡牌不多于3张，则直到对方的回合为止，此数码宝贝获得《速攻》效果，且DP+3000。此后，可以用此数码宝贝进行攻击。\n<规则>特征：拥有类型“龙人型”。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔进化〕“埃癸奥兽”：费用3\n《突进》≪解码《“埃癸奥兽”》≫\n【进化时】若我方持有的安防卡牌不多于3张，则直到对方的回合结束为止，此数码宝贝获得《速攻》效果，且DP+3000。此后，可以用此数码宝贝进行攻击。\n<规则>特征：拥有类型“龙人型”。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "P-213",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-213",
+          "source_sha256": "aacc432bff42e4211bdce89941a206cc70782a1185ce557df46886c5ce579bca"
+        },
+        "reviewed_by": "Independent final-value review and primary source and wording verification",
+        "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+        "text_sha256": "847db25cc3c68d5343034660e345201bc0b856e45b92fbf115d2a547cdcf3cf6"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「アイギオモン」:コスト3\n≪突進≫≪デコード《「アイギオモン」》≫【進化時】自分のセキュリティが3枚以下なら、相手のターン終了まで、このデジモンは≪速攻≫を得て、DP+3000。その後、このデジモンでアタックできる。〈ルール〉特徴:タイプ「竜人型」を持つ。",
+      "localization": null
+    },
+    {
+      "number": "BT26-019",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "〔进化〕拥有“应用兽”特征的Lv.2：费用0\n《分离《特征“七代码”》》（当此数码宝贝因我方效果以外的方式将要离开战斗区时，可丢弃此数码宝贝的1张指定的链接卡牌，并使此数码宝贝不会离开）\n【攻击时】若我方持有的手牌不多于7张，则《抽1张卡》。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔进化〕拥有“应用兽”特征的Lv.2：费用0\n《分离《特征“七代码”》》（当此数码宝贝因我方效果以外的方式将要离开战斗区时，可丢弃此数码宝贝的1张指定的链接卡牌，并使此数码宝贝不会离开）\n【攻击时】若我方持有的手牌不多于7张，则《抽1张卡》。\n[链接DP] DP+3000\n[链接条件] 〈链接〉特征“应用兽”：费用3（从手牌/战斗区中，将此卡牌以横向状态插入战斗区中指定的数码宝贝中）\n[链接中效果] 【链接时】直到对方的回合结束为止，对方的1只数码宝贝/驯兽师无法转换为休息状态。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "BT26-019",
+          "language": "zh-Hans",
+          "field": "effect",
+          "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=BT26-019",
+          "source_sha256": "f4fbe09f55b9e43953ce955d3e6902a4b2b8d800a09114b9505ccea91f4cf4a1"
+        }
+      },
+      "source_language": "zh-Hans",
+      "source_corpus": "〔进化〕拥有“应用兽”特征的Lv.2：费用0\n《分离《特征“七代码”》》（当此数码宝贝因我方效果以外的方式将要离开战斗区时，可丢弃此数码宝贝的1张指定的链接卡牌，并使此数码宝贝不会离开）\n【攻击时】若我方持有的手牌不多于7张，则《抽1张卡》。",
+      "localization": null
+    },
+    {
+      "number": "BT26-037",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "〔APP合體〕「ウェザーモン」＆「ロケットモン」＆「ニュースモン」:消耗值0《格擋》《分離《「七代碼」特徵》》（此數碼寶貝因我方效果以外的原因離開戰鬥區時，廢除1張此數碼寶貝指定的連線卡片，即不會離開）【登場時】【進化時】從此數碼寶貝的進化元中，1張擁有「導航」/「系統」/「七代碼」特徵Lv.3的數碼寶貝卡不需耗費消耗值即可與此數碼寶貝連線。集結-2:擁有「ナビ」/「系統」/「七代碼」特徵Lv.3的數碼寶貝卡\nDP+3000〈連線〉特徵「APP獸」：消耗值3（從手牌/戰鬥區，將這張卡片以橫向插入戰鬥區指定的數碼寶貝）【連線時】可使對方1隻數碼寶貝/馴獸師休息。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "〔APP合體〕「ウェザーモン」＆「ロケットモン」＆「ニュースモン」:消耗值0《格擋》《分離《「七代碼」特徵》》（此數碼寶貝因我方效果以外的原因離開戰鬥區時，廢除1張此數碼寶貝指定的連線卡片，即不會離開）【登場時】【進化時】從此數碼寶貝的進化元中，1張擁有「導航」/「系統」/「七代碼」特徵Lv.3的數碼寶貝卡不需耗費消耗值即可與此數碼寶貝連線。集結-2:擁有「ナビ」/「系統」/「七代碼」特徵Lv.3的數碼寶貝卡\nDP+3000〈連線〉特徵「APP獸」：消耗值3（從手牌/戰鬥區，將這張卡片以橫向插入戰鬥區指定的數碼寶貝）【連線時】可使此數碼寶貝與對方1隻數碼寶貝進行對戰。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "BT26-037",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?category=503040&search=true",
+          "source_sha256": "5c6903531afbe7b8cbbf01fa138ce834f366b2d84755f865171b52afa9d517d5"
+        },
+        "reviewed_by": "Independent final-value review",
+        "reviewed_at": "2026-10-14",
+        "text_sha256": "9a9e05902be48953bc68412389bb0bf0c0543475f96847837085dc3ec6811fba"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔アプ合体〕「ウェザーモン」＆「ロケットモン」＆「ニュースモン」:コスト0\n≪ブロッカー≫≪分離《特徴「セブンコード」》≫（このデジモンが自分の効果以外でバトルエリアを離れるとき、このデジモンの指定のリンクカード1枚を破棄することで、離れない）【登場時】【進化時】このデジモンの進化元から、特徴「ナビ」/「システム」/「セブンコード」を持つLv.3のデジモンカード1枚をこのデジモンにコストを支払わずリンクできる。\n[特殊登場] アセンブリ-2:特徴「ナビ」/「システム」/「セブンコード」を持つLv.3のデジモンカード\n[リンクDP] DP+3000\n[リンク条件] 〈リンク〉特徴「アプモン」:コスト3（手札/バトルエリアから、このカードをバトルエリアの指定のデジモンに横向きで差し込む）\n[リンク中効果] 【リンク時】このデジモンと相手のデジモン1体でバトルできる。",
+      "localization": null
+    },
+    {
+      "number": "EX4-024",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[Special Digivolution Condition] [Digivolve] 0 from [Viximon]\n[On Play] Until the end of your opponent's turn, 2 of your opponent's Digimon with 4000 DP or less can't attack.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[Special Digivolution Condition] [Digivolve] [Viximon]: Cost 0\n[On Play] Until the end of your opponent's turn, 2 of their Digimon with 4000 DP or less can't attack.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "EX4-024",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/cards/?search=true&card_no=EX4-024",
+          "source_sha256": "d5276b106e07cadae7cae1c585ec306edd51ba50c66fd75f72b12338efdb2143"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[Special Digivolution Condition] [Digivolve] 0 from [Viximon]\n[On Play] Until the end of your opponent's turn, 2 of your opponent's Digimon with 4000 DP or less can't attack.",
+      "localization": null
+    },
+    {
+      "number": "EX4-024",
+      "language": "ja",
+      "field": "effect",
+      "corpus_text": "[特殊進化] 〔進化〕「ポコモン」から0\n【登場時】次の相手のターン終了まで、DP4000以下の相手のデジモン2体はアタックできない。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[特殊進化] 〔進化〕「ポコモン」:コスト0\n【登場時】相手のターン終了まで、DP4000以下の相手のデジモン2体はアタックできない。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "EX4-024",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?card_no=EX4-024&search=true",
+          "source_sha256": "987b1c992301db71a41e89d4e063d0e9109870e4acc699979f139086e8fe687f"
+        }
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「ポコモン」から0\n【登場時】次の相手のターン終了まで、DP4000以下の相手のデジモン2体はアタックできない。",
+      "localization": null
+    },
+    {
+      "number": "EX4-024",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "進化:由「小狐獸」為0【登場時】在下一個對方回合結束前，對方2隻DP值4000以下的數碼寶貝無法攻擊。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "進化:由「小狐獸」為0\n【登場時】在對方回合結束前，對方2隻DP值4000以下的數碼寶貝無法攻擊。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "EX4-024",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?card_no=EX4-024&search=true",
+          "source_sha256": "987b1c992301db71a41e89d4e063d0e9109870e4acc699979f139086e8fe687f"
+        },
+        "reviewed_by": "Full review and source-value review",
+        "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+        "text_sha256": "91fd1a3afc1c0cbf3fc858f881cc2166437e74ac3a063bd9f1efce6f023c297b"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「ポコモン」から0\n【登場時】次の相手のターン終了まで、DP4000以下の相手のデジモン2体はアタックできない。",
+      "localization": null
+    },
+    {
+      "number": "EX4-024",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "进化：“波可兽”起0\n【登场时】直到下个对方的回合结束为止，对方2只DP不高于4000的数码宝贝无法攻击。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "进化：“波可兽”起0\n【登场时】直到对方的回合结束为止，对方2只DP不高于4000的数码宝贝无法攻击。",
+      "origin": {
+        "kind": "unofficial_translation",
+        "reference": {
+          "card": "EX4-024",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?card_no=EX4-024&search=true",
+          "source_sha256": "987b1c992301db71a41e89d4e063d0e9109870e4acc699979f139086e8fe687f"
+        },
+        "reviewed_by": "Full review and source-value review",
+        "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+        "text_sha256": "1a03b1de1c59147ae1d3bb7902f994d502586cc57da49bdbd4810ba7bbf9235c"
+      },
+      "source_language": "ja",
+      "source_corpus": "[特殊進化] 〔進化〕「ポコモン」から0\n【登場時】次の相手のターン終了まで、DP4000以下の相手のデジモン2体はアタックできない。",
+      "localization": null
+    },
+    {
+      "number": "P-095",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "While you have a Tamer, you may use this card without meeting its color requirements.[Main] Until the end of your opponent's turn, 1 of your opponent's Digimon gets -6000 DP and that Digimon's [When Digivolving] effects don't activate.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "While you have a Tamer, you may use this card without meeting its color requirements.\n[Main] Until the end of your opponent's turn, 1 of your opponent's Digimon gets -6000 DP and that Digimon's [When Digivolving] effects don't activate.",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-095",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://en.digimoncard.com/cardlist/?search=true&card_no=P-095",
+          "source_sha256": "54d70e7df6033693062c3833ad87533d732e7ff4bae920b6ef1d7b0514be4c4f"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "While you have a Tamer, you may use this card without meeting its color requirements.[Main] Until the end of your opponent's turn, 1 of your opponent's Digimon gets -6000 DP and that Digimon's [When Digivolving] effects don't activate.",
+      "localization": null
+    },
+    {
+      "number": "P-095",
+      "language": "ja",
+      "field": "effect",
+      "corpus_text": "自分のテイマーがいる間、このカードは色条件を無視して使用できる。【メイン】次の相手のターン終了まで、相手のデジモン1体をDP-6000し、そのデジモンの【進化時】効果は発揮しない。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "自分のテイマーがいる間、このカードは色条件を無視できる。\n【メイン】相手のターン終了まで、相手のデジモン1体の【進化時】効果は発揮せず、DP-6000。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-095",
+          "language": "ja",
+          "field": "effect",
+          "source_url": "https://digimoncard.com/cards/?card_no=P-095&search=true",
+          "source_sha256": "691ffd425f065e62f4975f32045bd2a7d8909a20343ddbffa6a072eccd2bdc5f"
+        }
+      },
+      "source_language": "ja",
+      "source_corpus": "自分のテイマーがいる間、このカードは色条件を無視して使用できる。【メイン】次の相手のターン終了まで、相手のデジモン1体をDP-6000し、そのデジモンの【進化時】効果は発揮しない。",
+      "localization": null
+    },
+    {
+      "number": "P-095",
+      "language": "ja",
+      "field": "security_effect",
+      "corpus_text": "【セキュリティ】このターンの間、相手のデジモン1体をDP-6000。その後、このカードを手札に加える。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【セキュリティ】ターン終了まで、相手のデジモン1体をDP-6000。その後、このカードを手札に加える。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-095",
+          "language": "ja",
+          "field": "security_effect",
+          "source_url": "https://digimoncard.com/cards/?card_no=P-095&search=true",
+          "source_sha256": "e472924d630582694749ee5b193e171a5ba9192cf3b1a4dad55062e3038c3ce2"
+        }
+      },
+      "source_language": "ja",
+      "source_corpus": "【セキュリティ】このターンの間、相手のデジモン1体をDP-6000。その後、このカードを手札に加える。",
+      "localization": null
+    },
+    {
+      "number": "P-095",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_text": "場上存在我方馴獸師時，可無視顏色條件使用此張卡片。【主要】在下一個對方回合結束前，對方1隻數碼寶貝的DP值-6000，並且該數碼寶貝不會發揮【進化時】效果。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "場上存在我方馴獸師時，可無視顏色條件使用此張卡片。\n【主要】在對方回合結束前，對方1隻數碼寶貝不會發揮【進化時】效果、DP值-6000。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-095",
+          "language": "zh-Hant",
+          "field": "effect",
+          "source_url": "https://hk.digimoncard.com/cardlist/?search=true&card_no=P-095",
+          "source_sha256": "7976443922045c2a4aad0faff5b805425bd71124597aff80422cffd99b5b840e"
+        }
+      },
+      "source_language": "zh-Hant",
+      "source_corpus": "場上存在我方馴獸師時，可無視顏色條件使用此張卡片。【主要】在下一個對方回合結束前，對方1隻數碼寶貝的DP值-6000，並且該數碼寶貝不會發揮【進化時】效果。",
+      "localization": null
+    },
+    {
+      "number": "P-095",
+      "language": "zh-Hant",
+      "field": "security_effect",
+      "corpus_text": "【安全區】此回合內，對方1隻數碼寶貝的DP值-6000。之後，將這張卡片加入手牌。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【安全區】在回合結束前，對方1隻數碼寶貝的DP值-6000。之後，將這張卡片加入手牌。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-095",
+          "language": "zh-Hant",
+          "field": "security_effect",
+          "source_url": "https://hk.digimoncard.com/cardlist/?search=true&card_no=P-095",
+          "source_sha256": "9ab926f945c1458f08fcc3796e7ef237683035e0c3b85be026692ccc85ac36b0"
+        }
+      },
+      "source_language": "zh-Hant",
+      "source_corpus": "【安全區】此回合內，對方1隻數碼寶貝的DP值-6000。之後，將這張卡片加入手牌。",
+      "localization": null
+    },
+    {
+      "number": "P-095",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_text": "我方场上存在驯兽师的期间，可以无视颜色条件使用此卡牌。\n【主要】直到下个对方的回合结束为止，对方1只数码宝贝的DP-6000，且该数码宝贝的【进化时】效果不发动。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "我方的场上存在驯兽师期间，此卡牌可以无视颜色条件。\n【主要】直到对方的回合结束为止，对方的1只数码宝贝不发动【进化时】效果，且DP-6000。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-095",
+          "language": "zh-Hans",
+          "field": "effect",
+          "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=P-095",
+          "source_sha256": "0f1afadb2cc707ee92512de3f1a5285a8c372afdb6aae1ba0a9cfedc8afe5bc7"
+        }
+      },
+      "source_language": "zh-Hans",
+      "source_corpus": "我方场上存在驯兽师的期间，可以无视颜色条件使用此卡牌。\n【主要】直到下个对方的回合结束为止，对方1只数码宝贝的DP-6000，且该数码宝贝的【进化时】效果不发动。",
+      "localization": null
+    },
+    {
+      "number": "P-095",
+      "language": "zh-Hans",
+      "field": "security_effect",
+      "corpus_text": "【安防】本回合中，对方1只数码宝贝的DP-6000。此后，此卡牌加入手牌。",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "【安防】直到回合结束为止，对方1只数码宝贝的DP-6000。此后，此卡牌加入手牌。",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "P-095",
+          "language": "zh-Hans",
+          "field": "security_effect",
+          "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=P-095",
+          "source_sha256": "9dbd918185fb5d148231af0c3a49762cdc22c4c952b39ae994632151a4194b0a"
+        }
+      },
+      "source_language": "zh-Hans",
+      "source_corpus": "【安防】本回合中，对方1只数码宝贝的DP-6000。此后，此卡牌加入手牌。",
+      "localization": null
+    },
+    {
+      "number": "EX10-023",
+      "language": "en",
+      "field": "effect",
+      "corpus_text": "[Special Digivolution Condition] [Digivolve] While you have [Ryoma Mogami], [Astamon]: Cost 7\n{Hand} [Counter] ＜Blast Digivolve＞ (Your Digimon may digivolve into this card without paying the cost.)[On Play] [When Digivolving] Suspend all other Digimon and Tamers.[When Digivolving] [When Attacking] [Once Per Turn] Delete 1 of your opponent's suspended Digimon.[All Turns] Other than this Digimon, no Digimon or Tamers can unsuspend in the unsuspend phase.",
+      "corpus_prints": {},
+      "official_prints": [],
+      "source_corpus_prints": {},
+      "text": "[Special Digivolution Condition] [Digivolve] While you have [Ryoma Mogami], [Astamon]: Cost 7\n{Hand} [Counter] ＜Blast Digivolve＞ (Your Digimon may digivolve into this card without paying the cost.)[On Play] [When Digivolving] Suspend all other Digimon and Tamers.[When Digivolving] [When Attacking] [Once Per Turn] Delete 1 of your opponent's suspended Digimon.[All Turns] Other than this Digimon, no Digimon or Tamers can unsuspend in the unsuspend phase.\nOverflow (-5) (As this card moves from the field or under a card to an area other than those, lose 5 memory.)",
+      "origin": {
+        "kind": "official_correction",
+        "reference": {
+          "card": "EX10-023",
+          "language": "en",
+          "field": "effect",
+          "source_url": "https://world.digimoncard.com/images/cardlist/card/EX10-023.png?260529",
+          "source_sha256": "a3e8f53ddb25e01b384824140c1013d2e1f893ff48f4ebcc5253e0aee418f830"
+        }
+      },
+      "source_language": "en",
+      "source_corpus": "[Special Digivolution Condition] [Digivolve] While you have [Ryoma Mogami], [Astamon]: Cost 7\n{Hand} [Counter] ＜Blast Digivolve＞ (Your Digimon may digivolve into this card without paying the cost.)[On Play] [When Digivolving] Suspend all other Digimon and Tamers.[When Digivolving] [When Attacking] [Once Per Turn] Delete 1 of your opponent's suspended Digimon.[All Turns] Other than this Digimon, no Digimon or Tamers can unsuspend in the unsuspend phase.",
+      "localization": null
+    }
+  ],
+  "effects": {
+    "BT17-100": {
+      "inherited-registration-3": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "BT17-100",
+            "language": "ja",
+            "field": "inherited_effect",
+            "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT17-100.png",
+            "source_sha256": "bdd736c0b67b69534829dea9ecf6da60013ffd6f8c5dcb8b527a4af7df7467ce"
+          },
+          "reviewed_by": "Independent review",
+          "reviewed_at": "2026-09-27",
+          "text_sha256": "f0b3033c31c98ab07987222642dba0e762394375b2022d95bf78735458298d55"
+        }
+      },
+      "inherited-registration-4": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "BT17-100",
+            "language": "ja",
+            "field": "inherited_effect",
+            "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT17-100.png",
+            "source_sha256": "bdd736c0b67b69534829dea9ecf6da60013ffd6f8c5dcb8b527a4af7df7467ce"
+          },
+          "reviewed_by": "Independent review",
+          "reviewed_at": "2026-09-27",
+          "text_sha256": "f0b3033c31c98ab07987222642dba0e762394375b2022d95bf78735458298d55"
+        }
+      }
+    },
+    "BT23-044": {
+      "main-2": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "BT23-044",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT23-044.png",
+            "source_sha256": "dd6018de207e863ead6b99f208ed1356753543c26fe971762b367543ffa2387f"
+          },
+          "reviewed_by": "Independent review",
+          "reviewed_at": "2026-09-27",
+          "text_sha256": "6cc5d106b1c9d4e84d9af230ce5723072e137b1d37205d6f141b414993d80bce"
+        }
+      },
+      "main-registration-0": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "BT23-044",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT23-044.png",
+            "source_sha256": "dd6018de207e863ead6b99f208ed1356753543c26fe971762b367543ffa2387f"
+          },
+          "reviewed_by": "Independent review",
+          "reviewed_at": "2026-09-27",
+          "text_sha256": "6cc5d106b1c9d4e84d9af230ce5723072e137b1d37205d6f141b414993d80bce"
+        }
+      }
+    },
+    "BT23-067": {
+      "main-2": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "BT23-067",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT23-067.png",
+            "source_sha256": "124b8c53a15565d8a1ea7129bf0276acc71196fd473587f0040dedcf2c40bffc"
+          },
+          "reviewed_by": "Independent review",
+          "reviewed_at": "2026-09-27",
+          "text_sha256": "e853149c6d723774a10a600808e9343f6c2db02b996e500b7231d3546fb5fb9b"
+        }
+      },
+      "main-registration-0": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "BT23-067",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://hk.digimoncard.com/images/cardlist/card/BT23-067.png",
+            "source_sha256": "124b8c53a15565d8a1ea7129bf0276acc71196fd473587f0040dedcf2c40bffc"
+          },
+          "reviewed_by": "Independent review",
+          "reviewed_at": "2026-09-27",
+          "text_sha256": "e853149c6d723774a10a600808e9343f6c2db02b996e500b7231d3546fb5fb9b"
+        }
+      }
+    },
+    "BT25-085": {
+      "main-5": {
+        "zh-Hant": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "BT25-085",
+            "language": "zh-Hant",
+            "field": "effect",
+            "source_url": "https://hk.digimoncard.com/cardlist/?category=507038&search=true",
+            "source_sha256": "e16124deaf4191ccf0d201ba3333403c1592537e579769c0bafe21279d5d3fdc"
+          }
+        }
+      },
+      "main-registration-0": {
+        "zh-Hant": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "BT25-085",
+            "language": "zh-Hant",
+            "field": "effect",
+            "source_url": "https://hk.digimoncard.com/cardlist/?category=507038&search=true",
+            "source_sha256": "e16124deaf4191ccf0d201ba3333403c1592537e579769c0bafe21279d5d3fdc"
+          }
+        }
+      },
+      "main-registration-1": {
+        "zh-Hant": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "BT25-085",
+            "language": "zh-Hant",
+            "field": "effect",
+            "source_url": "https://hk.digimoncard.com/cardlist/?category=507038&search=true",
+            "source_sha256": "e16124deaf4191ccf0d201ba3333403c1592537e579769c0bafe21279d5d3fdc"
+          }
+        }
+      }
+    },
+    "BT7-090": {
+      "security-r2": {
+        "zh-Hans": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "BT7-090",
+            "language": "zh-Hans",
+            "field": "security_effect",
+            "source_url": "https://digimoncard-1258002530.file.myqcloud.com/DTCG/ch_BT7-090.png",
+            "source_sha256": "451ff644f7a8bcc43dd35939ae1a10e44241d3eb2f57e0f2ccb706f784b9115c"
+          }
+        }
+      }
+    },
+    "BT7-091": {
+      "main-r1": {
+        "zh-Hant": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "BT7-091",
+            "language": "zh-Hant",
+            "field": "effect",
+            "source_url": "https://hk.digimoncard.com/cardlist/?search=true&card_no=BT7-091",
+            "source_sha256": "98c0ae1d7ed7ba08ec0dc4615b38792f0242f410f3178c20f13b907eed7c8523"
+          }
+        }
+      }
+    },
+    "EX10-016": {
+      "main-2": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "EX10-016",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://en.digimoncard.com/cardlist/?category=508033&search=true",
+            "source_sha256": "dbc0780860dc8e0c0a4f9f26e4b6a89c7cb26d9bcde54157ecc2be00b6571970"
+          }
+        }
+      },
+      "link-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "EX10-016",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://en.digimoncard.com/cardlist/?category=508033&search=true",
+            "source_sha256": "dbc0780860dc8e0c0a4f9f26e4b6a89c7cb26d9bcde54157ecc2be00b6571970"
+          }
+        }
+      }
+    },
+    "EX10-023": {
+      "main-2": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "EX10-023",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/images/cardlist/card/EX10-023.png?260529",
+            "source_sha256": "a3e8f53ddb25e01b384824140c1013d2e1f893ff48f4ebcc5253e0aee418f830"
+          }
+        }
+      },
+      "main-4": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "EX10-023",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/images/cardlist/card/EX10-023.png?260529",
+            "source_sha256": "a3e8f53ddb25e01b384824140c1013d2e1f893ff48f4ebcc5253e0aee418f830"
+          }
+        }
+      },
+      "main-3": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "EX10-023",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/images/cardlist/card/EX10-023.png?260529",
+            "source_sha256": "a3e8f53ddb25e01b384824140c1013d2e1f893ff48f4ebcc5253e0aee418f830"
+          }
+        }
+      }
+    },
+    "EX3-057": {
+      "main-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "EX3-057",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=EX3-057",
+            "source_sha256": "5992041ab5cd1a8a14ec868f498a5e5c94ed6c6d285a859949ea66b567464edc"
+          },
+          "reviewed_by": "Independent source review",
+          "reviewed_at": "2026-10-05",
+          "text_sha256": "306d8cfca67b6ba452bd978a3f81efc9d38165d25a44ea355bd9c10ed1233c05"
+        }
+      }
+    },
+    "EX4-024": {
+      "main-2": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "EX4-024",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/cards/?search=true&card_no=EX4-024",
+            "source_sha256": "d5276b106e07cadae7cae1c585ec306edd51ba50c66fd75f72b12338efdb2143"
+          }
+        },
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "EX4-024",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?card_no=EX4-024&search=true",
+            "source_sha256": "987b1c992301db71a41e89d4e063d0e9109870e4acc699979f139086e8fe687f"
+          }
+        },
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "EX4-024",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?card_no=EX4-024&search=true",
+            "source_sha256": "987b1c992301db71a41e89d4e063d0e9109870e4acc699979f139086e8fe687f"
+          },
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "91fd1a3afc1c0cbf3fc858f881cc2166437e74ac3a063bd9f1efce6f023c297b"
+        },
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "EX4-024",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?card_no=EX4-024&search=true",
+            "source_sha256": "987b1c992301db71a41e89d4e063d0e9109870e4acc699979f139086e8fe687f"
+          },
+          "reviewed_by": "Full review and source-value review",
+          "reviewed_at": "2026-10-18T04:06:09.383990+00:00",
+          "text_sha256": "1a03b1de1c59147ae1d3bb7902f994d502586cc57da49bdbd4810ba7bbf9235c"
+        }
+      }
+    },
+    "BT12-030": {
+      "main-r0": {
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "BT12-030",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/images/cardlist/card/BT12-030.png?04",
+            "source_sha256": "89b65b3d09c1251db54aa4cf8b68fc0d89f3680128bbdb5c8cb0ca8b0a44a57a"
+          }
+        }
+      },
+      "main-r1": {
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "BT12-030",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/images/cardlist/card/BT12-030.png?04",
+            "source_sha256": "89b65b3d09c1251db54aa4cf8b68fc0d89f3680128bbdb5c8cb0ca8b0a44a57a"
+          }
+        }
+      }
+    },
+    "BT2-104": {
+      "main-r0": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "BT2-104",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=BT2-104",
+            "source_sha256": "5f9dd333b566a09cbf65fe995df991ef68d72127f7bc40b08a024eee092a46e5"
+          },
+          "reviewed_by": "Independent source review",
+          "reviewed_at": "2026-10-05",
+          "text_sha256": "52a765c1746b3f04edf862c03732903469638117032283c31a74cce37c76f239"
+        }
+      },
+      "security-r1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "BT2-104",
+            "language": "ja",
+            "field": "security_effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=BT2-104",
+            "source_sha256": "a011401c633de8e67600b92498c25f02844046c7fe58a1c9012404573e2dd693"
+          },
+          "reviewed_by": "Independent source review",
+          "reviewed_at": "2026-10-05",
+          "text_sha256": "0f178b2d31aae72dd1dd46a9189281081c2b5f32f7244a90a8a399be1c591436"
+        }
+      }
+    },
+    "ST6-04": {
+      "on-play": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "ST6-04",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cardlist/?search=true&card_no=ST6-04",
+            "source_sha256": "a3ffe2ddd0fe8b0ccc28526fdaa61ff3c7f99148ec6b045a4e70216a00daf6b0"
+          },
+          "reviewed_by": "Independent review",
+          "reviewed_at": "2026-09-27",
+          "text_sha256": "d29aa16cf14023a0fd0ad5703cbf266fca1d4c4930410c2fb2c1277bf983df2e"
+        }
+      }
+    },
+    "P-058": {
+      "upper-passive": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-058",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/images/cardlist/card/P-058.png",
+            "source_sha256": "e5dad3b16438dedbd879b4603694833bca3c886ca05db10d8fe7ec1cb7cf5ecb"
+          }
+        },
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-058",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true",
+            "source_sha256": "a0be30dcd33857c14da896070ef7beb81d8de46fda2c1a9f8d673edf0f5f1fed"
+          },
+          "reviewed_by": "census_route_review",
+          "reviewed_at": "2026-10-04",
+          "text_sha256": "20cffac6b8a5b73eacc681beda7e860f83373d9e325a972e3aec54e22d463ad5"
+        }
+      }
+    },
+    "LM-020": {
+      "main-1": {
+        "en": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "LM-020",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+            "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+          },
+          "reviewed_by": "census_route_review",
+          "reviewed_at": "2026-10-04",
+          "text_sha256": "f7a55c89d714d1b4ef860153b832392ad6058e2807ccc10ebf889fb652a2838a"
+        },
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "LM-020",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+            "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+          }
+        },
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "LM-020",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+            "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+          },
+          "reviewed_by": "census_route_review",
+          "reviewed_at": "2026-10-04",
+          "text_sha256": "a16e26b940a36da0e46ccbe34b1065395d9830e186c389fcd4fc98a7c73939bf"
+        },
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "LM-020",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+            "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+          },
+          "reviewed_by": "census_route_review",
+          "reviewed_at": "2026-10-04",
+          "text_sha256": "bba03e7ce42e5ecf691f191fdbfa11e82f48dc84dbe2733538f48203ae35f3dd"
+        }
+      },
+      "main-2": {
+        "en": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "LM-020",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+            "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+          },
+          "reviewed_by": "census_route_review",
+          "reviewed_at": "2026-10-04",
+          "text_sha256": "f7a55c89d714d1b4ef860153b832392ad6058e2807ccc10ebf889fb652a2838a"
+        },
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "LM-020",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+            "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+          }
+        },
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "LM-020",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+            "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+          },
+          "reviewed_by": "census_route_review",
+          "reviewed_at": "2026-10-04",
+          "text_sha256": "a16e26b940a36da0e46ccbe34b1065395d9830e186c389fcd4fc98a7c73939bf"
+        },
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "LM-020",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/?card_no=LM-020",
+            "source_sha256": "728c9ef7095bdcec7c7cfe3aef26dcb13a0cb0537941d2426218d271deeffc27"
+          },
+          "reviewed_by": "census_route_review",
+          "reviewed_at": "2026-10-04",
+          "text_sha256": "bba03e7ce42e5ecf691f191fdbfa11e82f48dc84dbe2733538f48203ae35f3dd"
+        }
+      }
+    },
+    "LM-013": {
+      "main-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "LM-013",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/rule/errata_card/",
+            "source_sha256": "9d8eeb910c4785ff66e9d70d2b5a1c5df785ff501b45cd47850dbfc7c85c14f3"
+          }
+        }
+      },
+      "main-2": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "LM-013",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/rule/errata_card/",
+            "source_sha256": "9d8eeb910c4785ff66e9d70d2b5a1c5df785ff501b45cd47850dbfc7c85c14f3"
+          }
+        }
+      },
+      "main-3": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "LM-013",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/rule/errata_card/",
+            "source_sha256": "9d8eeb910c4785ff66e9d70d2b5a1c5df785ff501b45cd47850dbfc7c85c14f3"
+          }
+        }
+      }
+    },
+    "P-041": {
+      "main-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-041",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-041",
+            "source_sha256": "8aa3bdf577899511b96a410353bf4ff0911512c939c36b64241d4cb67dfd2d15"
+          },
+          "reviewed_by": "Source preparation; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "52d0f4303753b571c905ef4d558e1149eef6915533a467207760a556601a4361"
+        }
+      }
+    },
+    "P-045": {
+      "inherited-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-045",
+            "language": "en",
+            "field": "inherited_effect",
+            "source_url": "https://world.digimoncard.com/rule/errata_card/index.php#P-045",
+            "source_sha256": "8232f0d107025f6776b838d89f38fd035a2ec409b04b577c237be1a9f5798699"
+          }
+        },
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-045",
+            "language": "ja",
+            "field": "inherited_effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-045",
+            "source_sha256": "4c9e7322428f4d109832fed7616defe9ea8c5e06a58f100d31e113e9125186b4"
+          },
+          "reviewed_by": "Source preparation; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "503ce39e57d68c7d382f61201809a71224e8f24ba0faaa94abe279f708d749ca"
+        }
+      }
+    },
+    "P-057": {
+      "inherited-1": {
+        "zh-Hans": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-057",
+            "language": "zh-Hans",
+            "field": "inherited_effect",
+            "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=10000",
+            "source_sha256": "a8da3084714f4da23e0f49a437d7dec1af58e0477f521c77ab68f92b23b154b0"
+          }
+        }
+      }
+    },
+    "P-060": {
+      "inherited-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-060",
+            "language": "en",
+            "field": "inherited_effect",
+            "source_url": "https://world.digimoncard.com/rule/errata_card/index.php#P-060",
+            "source_sha256": "0e44d8fc2c2d7d0c7e2b8929b69a293de287aa2abaa6643fdfd5144ee72a2109"
+          }
+        }
+      }
+    },
+    "P-023": {
+      "main-1": {
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-023",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/images/cardlist/card/P-023.png",
+            "source_sha256": "3e5c711b33c3f9ba86ff5e79ff5d0ec246674e08e38ecfe66b6ce2421082acfa"
+          }
+        }
+      }
+    },
+    "P-024": {
+      "main-1": {
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-024",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/images/cardlist/card/P-024.png",
+            "source_sha256": "248ff7bf1edbec91452d3085e2a1e2dfaf98761a015973776c8f7e289d3ae555"
+          }
+        }
+      }
+    },
+    "P-032": {
+      "inherited-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-032",
+            "language": "ja",
+            "field": "inherited_effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-032",
+            "source_sha256": "199714330b7dab8d83dff38737d83ea8c169d96c30e284f9e571b928045704da"
+          },
+          "reviewed_by": "Source preparation; independent full review pending",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "d810fb874bc9f7130da72611faad13c7586caeaad524c3196fcb269b646fd468"
+        }
+      }
+    },
+    "P-009": {
+      "inherited-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-009",
+            "language": "ja",
+            "field": "inherited_effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true",
+            "source_sha256": "a454fec986b049892c66e920e43a13082b0183c8ba59f5e92e4a7cd2827f493e"
+          },
+          "reviewed_by": "census_route_review",
+          "reviewed_at": "2026-10-04",
+          "text_sha256": "92c01807c3308509b56ae9fedb848b9f2b401c8a77ea8c29d38a818f9290f96d"
+        }
+      }
+    },
+    "P-010": {
+      "main-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-010",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true",
+            "source_sha256": "a35f0348c0261b2a405f3c09c1dde28efa4ad7da167eddd1079a3bcdf58eefff"
+          },
+          "reviewed_by": "census_route_review",
+          "reviewed_at": "2026-10-04",
+          "text_sha256": "c48fe81d066c9e86806847fc52ef1ff87f2f7e5d369acbab2ef198db1ea9c339"
+        }
+      }
+    },
+    "P-099": {
+      "main-1": {
+        "zh-Hans": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-099",
+            "language": "zh-Hans",
+            "field": "effect",
+            "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=10000",
+            "source_sha256": "d5cf18676f45bbf6c1b53155f88783ef9b9beda1c30b16abe956fa792509b886"
+          }
+        }
+      }
+    },
+    "P-101": {
+      "main-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-101",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/rule/revised/",
+            "source_sha256": "657423b89fa5c5218a740f37f8a5c6ab822abde14f43812acf2c096f71bcd345"
+          }
+        },
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-101",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/revised/",
+            "source_sha256": "7133f492f3234e755a28bf5ba625fa10a5131d2105d995ad81e6977c32921d36"
+          }
+        },
+        "zh-Hant": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-101",
+            "language": "zh-Hant",
+            "field": "effect",
+            "source_url": "https://hk.digimoncard.com/rule/revised/",
+            "source_sha256": "966cbdab54840a6719c06f9e5130c5d7883b5e151c071a793910215bf77157f4"
+          }
+        },
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-101",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/revised/",
+            "source_sha256": "7133f492f3234e755a28bf5ba625fa10a5131d2105d995ad81e6977c32921d36"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "99b7cf5bf1f4f2b0756cb7e28c3ea89d46c04748790af17fad7bc896d7e2549e"
+        }
+      }
+    },
+    "P-088": {
+      "main-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-088",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/images/cardlist/card/P-088.png?260529",
+            "source_sha256": "c85aba5dabf28a87c75b47d9b8c774586e3c1292ee74a927a285e9af96ff516d"
+          }
+        }
+      },
+      "main-2": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-088",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/images/cardlist/card/P-088.png?260529",
+            "source_sha256": "c85aba5dabf28a87c75b47d9b8c774586e3c1292ee74a927a285e9af96ff516d"
+          }
+        }
+      }
+    },
+    "P-089": {
+      "main-1": {
+        "en": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-089",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-089",
+            "source_sha256": "9c1f06eca034fec5bd8b1f80c971ce833c9199b0f5631f4cde93c1dcdc80237f"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "bdb7948008a3efd2a734d0d788337212b63a5522bd7beab6423156323a0f818b"
+        },
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-089",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-089",
+            "source_sha256": "9c1f06eca034fec5bd8b1f80c971ce833c9199b0f5631f4cde93c1dcdc80237f"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "df3107096077ab6d95e8682103eb8b930961b34836d75055a859e10f900df943"
+        }
+      },
+      "main-2": {
+        "en": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-089",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-089",
+            "source_sha256": "9c1f06eca034fec5bd8b1f80c971ce833c9199b0f5631f4cde93c1dcdc80237f"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "bdb7948008a3efd2a734d0d788337212b63a5522bd7beab6423156323a0f818b"
+        },
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-089",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-089",
+            "source_sha256": "9c1f06eca034fec5bd8b1f80c971ce833c9199b0f5631f4cde93c1dcdc80237f"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "df3107096077ab6d95e8682103eb8b930961b34836d75055a859e10f900df943"
+        }
+      }
+    },
+    "P-095": {
+      "main-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-095",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://en.digimoncard.com/cardlist/?search=true&card_no=P-095",
+            "source_sha256": "54d70e7df6033693062c3833ad87533d732e7ff4bae920b6ef1d7b0514be4c4f"
+          }
+        },
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-095",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?card_no=P-095&search=true",
+            "source_sha256": "691ffd425f065e62f4975f32045bd2a7d8909a20343ddbffa6a072eccd2bdc5f"
+          }
+        },
+        "zh-Hant": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-095",
+            "language": "zh-Hant",
+            "field": "effect",
+            "source_url": "https://hk.digimoncard.com/cardlist/?search=true&card_no=P-095",
+            "source_sha256": "7976443922045c2a4aad0faff5b805425bd71124597aff80422cffd99b5b840e"
+          }
+        },
+        "zh-Hans": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-095",
+            "language": "zh-Hans",
+            "field": "effect",
+            "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=P-095",
+            "source_sha256": "0f1afadb2cc707ee92512de3f1a5285a8c372afdb6aae1ba0a9cfedc8afe5bc7"
+          }
+        }
+      },
+      "security-1": {
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-095",
+            "language": "ja",
+            "field": "security_effect",
+            "source_url": "https://digimoncard.com/cards/?card_no=P-095&search=true",
+            "source_sha256": "e472924d630582694749ee5b193e171a5ba9192cf3b1a4dad55062e3038c3ce2"
+          }
+        },
+        "zh-Hant": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-095",
+            "language": "zh-Hant",
+            "field": "security_effect",
+            "source_url": "https://hk.digimoncard.com/cardlist/?search=true&card_no=P-095",
+            "source_sha256": "9ab926f945c1458f08fcc3796e7ef237683035e0c3b85be026692ccc85ac36b0"
+          }
+        },
+        "zh-Hans": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-095",
+            "language": "zh-Hans",
+            "field": "security_effect",
+            "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=P-095",
+            "source_sha256": "9dbd918185fb5d148231af0c3a49762cdc22c4c952b39ae994632151a4194b0a"
+          }
+        }
+      }
+    },
+    "P-097": {
+      "inherited-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-097",
+            "language": "en",
+            "field": "inherited_effect",
+            "source_url": "https://world.digimoncard.com/images/cardlist/card/P-097.png?260529",
+            "source_sha256": "d4ad72c8da2c867a045654e2466e11084d057c7aafa779e3ad21076f20e81280"
+          }
+        }
+      }
+    },
+    "P-111": {
+      "inherited-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-111",
+            "language": "ja",
+            "field": "inherited_effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-111",
+            "source_sha256": "1d7a40afe1b9add4f0b1c75b3743d50a89d1bf1bcb874d7481dbb9d28df3f981"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "30af54a689e8e751416f1528beb52476a45192f3f656ddd4245549cca85a66aa"
+        }
+      }
+    },
+    "P-114": {
+      "main-1": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-114",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-114",
+            "source_sha256": "fc527a33e4ffea9b68864e8dfd79f15b0794fa7893a9c4647fb8f40eadcd5e0b"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "6e4f607afe35f7ca0385ae6cb6cf269a3913be2fbae4a3e5ecf2e5f7e1222ff4"
+        }
+      },
+      "main-2": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-114",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-114",
+            "source_sha256": "fc527a33e4ffea9b68864e8dfd79f15b0794fa7893a9c4647fb8f40eadcd5e0b"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "6e4f607afe35f7ca0385ae6cb6cf269a3913be2fbae4a3e5ecf2e5f7e1222ff4"
+        }
+      },
+      "main-3": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-114",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-114",
+            "source_sha256": "fc527a33e4ffea9b68864e8dfd79f15b0794fa7893a9c4647fb8f40eadcd5e0b"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "6e4f607afe35f7ca0385ae6cb6cf269a3913be2fbae4a3e5ecf2e5f7e1222ff4"
+        }
+      }
+    },
+    "P-115": {
+      "main-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-115",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/rule/errata_card/index.php#P-115",
+            "source_sha256": "73757f1e0308f15fdb5374450274cf6397227c6d6045e61e6d652b91b400e9c5"
+          }
+        }
+      }
+    },
+    "P-120": {
+      "main-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-120",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-120",
+            "source_sha256": "88798c22afccd935fab8e353dbfed5da1d2a88e2ede9abf62d040934b1a9ff00"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "e5ef1311fe82e805ebb3633671a79ac30bc77c3e0349b6d1caf91ca0cc3c0d6b"
+        }
+      }
+    },
+    "P-072": {
+      "main-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-072",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/rule/revised/",
+            "source_sha256": "e7b51dbbec8aeab58429a420f761d8329bf57c31c9d510202a459ad9f4e32243"
+          }
+        },
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-072",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/revised/",
+            "source_sha256": "c7838b5405e248390ef72bc09421ce238c089640c1604878deefccfee5835278"
+          }
+        },
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-072",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/revised/",
+            "source_sha256": "c7838b5405e248390ef72bc09421ce238c089640c1604878deefccfee5835278"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "618f28a58977f967d1a1a2e53369d46d7c78bcda1cf3afbd51051203d34e12d2"
+        },
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-072",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/revised/",
+            "source_sha256": "c7838b5405e248390ef72bc09421ce238c089640c1604878deefccfee5835278"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "de9fd125fbc13b1a087306fba7eb83978c2ffe475144c467ea118e541c7cc953"
+        }
+      },
+      "inherited-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-072",
+            "language": "ja",
+            "field": "inherited_effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true",
+            "source_sha256": "8d4589f430b2ff913c42bc58720cd9808f63c0371df632786a14d9e44aac9419"
+          },
+          "reviewed_by": "census_route_review",
+          "reviewed_at": "2026-10-04",
+          "text_sha256": "5aa768921ed8fa696433ae8c656de28a4720ac28e6a8ddd0861983d33a99ce68"
+        }
+      }
+    },
+    "P-073": {
+      "main-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-073",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/rule/revised/",
+            "source_sha256": "f1ea672632b3ea3f9d8bd8dfa090027119f33c7452bf12a52d6a265a49a2cae5"
+          }
+        },
+        "ja": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-073",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/revised/",
+            "source_sha256": "caab1c4918d51b052d6cde19b5e154f607d1bddba2d19e46ff72aa1c4f5badaf"
+          }
+        },
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-073",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/revised/",
+            "source_sha256": "caab1c4918d51b052d6cde19b5e154f607d1bddba2d19e46ff72aa1c4f5badaf"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "55ed5003e683c07b529202e96db77707385baf726d629fbc0e4f313cd9b3c992"
+        },
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-073",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/rule/revised/",
+            "source_sha256": "caab1c4918d51b052d6cde19b5e154f607d1bddba2d19e46ff72aa1c4f5badaf"
+          },
+          "reviewed_by": "Independent source review and primary image and published-rule review",
+          "reviewed_at": "2026-10-12",
+          "text_sha256": "6900910ee35e26d2f962649c77857283926b679245dd00e67ce7e0c61f549970"
+        }
+      }
+    },
+    "P-122": {
+      "main-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-122",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-122",
+            "source_sha256": "0697ef80a90ff2d87454d692f73e70bde1b897f7a098746391fb86b994dd75dd"
+          },
+          "reviewed_by": "independent middle source reviewer; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693395+00:00",
+          "text_sha256": "3a6b93a8545ea34cc6597231d261dafd9987896b811e20882b7845a13cbbb8d5"
+        }
+      }
+    },
+    "P-133": {
+      "main-1": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-133",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-133",
+            "source_sha256": "eb5198a93cc015a0eb5b076631bd6133fd4552cf3d38e0cf0391e45e4b84a6e0"
+          },
+          "reviewed_by": "early source proposal independently verified by root against fresh JA exact current timing",
+          "reviewed_at": "2026-10-13T08:29:50.756996+00:00",
+          "text_sha256": "1c4c32cfe21c17291b6b54de18f6a8134e2ccca3d1435f7ab12786c0e2acb0a5"
+        }
+      },
+      "main-2": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-133",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-133",
+            "source_sha256": "eb5198a93cc015a0eb5b076631bd6133fd4552cf3d38e0cf0391e45e4b84a6e0"
+          },
+          "reviewed_by": "early source proposal independently verified by root against fresh JA exact current timing",
+          "reviewed_at": "2026-10-13T08:29:50.756996+00:00",
+          "text_sha256": "1c4c32cfe21c17291b6b54de18f6a8134e2ccca3d1435f7ab12786c0e2acb0a5"
+        }
+      }
+    },
+    "P-136": {
+      "main-1": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-136",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-136",
+            "source_sha256": "ebb7e4ab528049d35de6e4f3739c8070bfd1761c886812f02d5463b0b34388b7"
+          },
+          "reviewed_by": "early source proposal independently verified by root against fresh JA exact current timing",
+          "reviewed_at": "2026-10-13T08:29:50.757105+00:00",
+          "text_sha256": "aae38dbc1dbcfe3e8b9f0ce6f526772e9349e025a9f6162b227ec48ca1dd7dbb"
+        }
+      },
+      "main-2": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-136",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-136",
+            "source_sha256": "ebb7e4ab528049d35de6e4f3739c8070bfd1761c886812f02d5463b0b34388b7"
+          },
+          "reviewed_by": "early source proposal independently verified by root against fresh JA exact current timing",
+          "reviewed_at": "2026-10-13T08:29:50.757105+00:00",
+          "text_sha256": "aae38dbc1dbcfe3e8b9f0ce6f526772e9349e025a9f6162b227ec48ca1dd7dbb"
+        }
+      }
+    },
+    "P-137": {
+      "main-keywords": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-137",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-137",
+            "source_sha256": "08bbe8e7997a4a720d49fcdc9a16c6328e2542b3759547feba0edc592589ffd1"
+          },
+          "reviewed_by": "independent middle source reviewer; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693437+00:00",
+          "text_sha256": "d6124dbe6586912b1cb7962faffa62aaccceb0c7b1a75d86ed8882a8758a8eb7"
+        }
+      },
+      "main-1": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-137",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-137",
+            "source_sha256": "08bbe8e7997a4a720d49fcdc9a16c6328e2542b3759547feba0edc592589ffd1"
+          },
+          "reviewed_by": "independent middle source reviewer; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693437+00:00",
+          "text_sha256": "d6124dbe6586912b1cb7962faffa62aaccceb0c7b1a75d86ed8882a8758a8eb7"
+        }
+      }
+    },
+    "P-148": {
+      "inherited-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-148",
+            "language": "en",
+            "field": "inherited_effect",
+            "source_url": "https://world.digimoncard.com/images/cardlist/card/P-148.png",
+            "source_sha256": "e31b765646cfcb7208f07a63e95acea115b537b7b7d271246bc720a4b1ff5632"
+          }
+        }
+      }
+    },
+    "P-149": {
+      "inherited-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-149",
+            "language": "en",
+            "field": "inherited_effect",
+            "source_url": "https://world.digimoncard.com/images/cardlist/card/P-149.png",
+            "source_sha256": "4985b156221d15967b5f34023b152ebc3c583e12751fb6e2d13c792227677ce6"
+          }
+        },
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-149",
+            "language": "ja",
+            "field": "inherited_effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-149",
+            "source_sha256": "a0cf3583a63a4ee52ef2ca03e33298c8e1184ad4dd8f7b99b74aed909a00a225"
+          },
+          "reviewed_by": "late author independent of middle card implementation; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693434+00:00",
+          "text_sha256": "b2c4ddef9ae18f945050ac7b4bc52cf85453b8c4ab44dda322515585ce57c96a"
+        }
+      }
+    },
+    "P-142": {
+      "main-1": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-142",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-142",
+            "source_sha256": "4e39a8168bee79f4b8440f20ed5a9581dab91632269666b924f6a3be360ed67f"
+          },
+          "reviewed_by": "late author independent of middle card implementation; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693399+00:00",
+          "text_sha256": "faaf3d739d1fe179742e463845248d0c49fd7c1c5f30d24940fb7083ffff6b01"
+        }
+      }
+    },
+    "P-147": {
+      "main-1": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-147",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-147",
+            "source_sha256": "c54671c5f4a33150e80895bc146767b63ad48bcea623fd5167db77396a5b9db1"
+          },
+          "reviewed_by": "late author independent of middle card implementation; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693429+00:00",
+          "text_sha256": "4bb8948ee33fc88ce0a7b8ecafe59be0b29f8b17adc5499bfa38aa362e223f2e"
+        }
+      },
+      "main-dp": {
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-147",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-147",
+            "source_sha256": "c54671c5f4a33150e80895bc146767b63ad48bcea623fd5167db77396a5b9db1"
+          },
+          "reviewed_by": "late author independent of middle card implementation; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693429+00:00",
+          "text_sha256": "4bb8948ee33fc88ce0a7b8ecafe59be0b29f8b17adc5499bfa38aa362e223f2e"
+        }
+      }
+    },
+    "P-154": {
+      "main-1": {
+        "en": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-154",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-154",
+            "source_sha256": "90e5dca420ddea6b31cf6a806e7b711bce146f35dd432b56ff352f326c82cca4"
+          },
+          "reviewed_by": "Independent source review and primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693393+00:00",
+          "text_sha256": "2e284b478783bbda2a5c587fee75838fb757ded314b75d61d78e50deb0594668"
+        }
+      },
+      "inherited-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-154",
+            "language": "en",
+            "field": "inherited_effect",
+            "source_url": "https://world.digimoncard.com/images/cardlist/card/P-154.png",
+            "source_sha256": "02f47834428a529ed8a1aa1971e45f2880a97f778e6a6882e888949619a3a7f3"
+          }
+        }
+      }
+    },
+    "P-162": {
+      "main-1": {
+        "en": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-162",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?search=true&card_no=P-162",
+            "source_sha256": "b8189a50fd25b39846e2f85d43b590fb91812785ba8e22b8885f38dd017b8ad7"
+          },
+          "reviewed_by": "independent middle source reviewer; root primary source review",
+          "reviewed_at": "2026-10-13T08:29:50.693440+00:00",
+          "text_sha256": "124d55af78ff38a021ddaec376ee8570947dd58227498239ee4572b9f9ce986c"
+        }
+      }
+    },
+    "P-186": {
+      "main-discount": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-186",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-186",
+            "source_sha256": "e2ef99a54d04b9e9f03c05e88235854f468b32103781ea79ca77e6db678e2726"
+          },
+          "reviewed_by": "Independent final-value review and primary source and wording verification",
+          "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+          "text_sha256": "3448a8a4edf73f09f21c2b0c7840df7cdb5f65d424af0825ef7f9167f6ef8d30"
+        }
+      },
+      "keywords": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-186",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-186",
+            "source_sha256": "e2ef99a54d04b9e9f03c05e88235854f468b32103781ea79ca77e6db678e2726"
+          },
+          "reviewed_by": "Independent final-value review and primary source and wording verification",
+          "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+          "text_sha256": "3448a8a4edf73f09f21c2b0c7840df7cdb5f65d424af0825ef7f9167f6ef8d30"
+        }
+      },
+      "main-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-186",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-186",
+            "source_sha256": "e2ef99a54d04b9e9f03c05e88235854f468b32103781ea79ca77e6db678e2726"
+          },
+          "reviewed_by": "Independent final-value review and primary source and wording verification",
+          "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+          "text_sha256": "3448a8a4edf73f09f21c2b0c7840df7cdb5f65d424af0825ef7f9167f6ef8d30"
+        }
+      }
+    },
+    "P-190": {
+      "main-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-190",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/cards/?category=522901&search=true",
+            "source_sha256": "8b36ca604a5538039346d055c8ee1157b956c047ef4ba4b8a9251b6542ceec34"
+          }
+        }
+      },
+      "link-1": {
+        "en": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "P-190",
+            "language": "en",
+            "field": "effect",
+            "source_url": "https://world.digimoncard.com/cards/?category=522901&search=true",
+            "source_sha256": "8b36ca604a5538039346d055c8ee1157b956c047ef4ba4b8a9251b6542ceec34"
+          }
+        }
+      }
+    },
+    "P-213": {
+      "main-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-213",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-213",
+            "source_sha256": "aacc432bff42e4211bdce89941a206cc70782a1185ce557df46886c5ce579bca"
+          },
+          "reviewed_by": "Independent final-value review and primary source and wording verification",
+          "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+          "text_sha256": "48cf20bf3c66ca7eea9c5298c3e17be06d466f6ad048db4d394ff2b93f3c3abf"
+        },
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-213",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-213",
+            "source_sha256": "aacc432bff42e4211bdce89941a206cc70782a1185ce557df46886c5ce579bca"
+          },
+          "reviewed_by": "Independent final-value review and primary source and wording verification",
+          "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+          "text_sha256": "847db25cc3c68d5343034660e345201bc0b856e45b92fbf115d2a547cdcf3cf6"
+        }
+      },
+      "keywords": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-213",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-213",
+            "source_sha256": "aacc432bff42e4211bdce89941a206cc70782a1185ce557df46886c5ce579bca"
+          },
+          "reviewed_by": "Independent final-value review and primary source and wording verification",
+          "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+          "text_sha256": "48cf20bf3c66ca7eea9c5298c3e17be06d466f6ad048db4d394ff2b93f3c3abf"
+        },
+        "zh-Hans": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "P-213",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503901&search=true#P-213",
+            "source_sha256": "aacc432bff42e4211bdce89941a206cc70782a1185ce557df46886c5ce579bca"
+          },
+          "reviewed_by": "Independent final-value review and primary source and wording verification",
+          "reviewed_at": "2026-10-13T16:46:37.073252+00:00",
+          "text_sha256": "847db25cc3c68d5343034660e345201bc0b856e45b92fbf115d2a547cdcf3cf6"
+        }
+      }
+    },
+    "BT26-019": {
+      "keywords": {
+        "zh-Hans": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "BT26-019",
+            "language": "zh-Hans",
+            "field": "effect",
+            "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=BT26-019",
+            "source_sha256": "f4fbe09f55b9e43953ce955d3e6902a4b2b8d800a09114b9505ccea91f4cf4a1"
+          }
+        }
+      },
+      "main-1": {
+        "zh-Hans": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "BT26-019",
+            "language": "zh-Hans",
+            "field": "effect",
+            "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=BT26-019",
+            "source_sha256": "f4fbe09f55b9e43953ce955d3e6902a4b2b8d800a09114b9505ccea91f4cf4a1"
+          }
+        }
+      },
+      "link-1": {
+        "zh-Hans": {
+          "kind": "official_correction",
+          "reference": {
+            "card": "BT26-019",
+            "language": "zh-Hans",
+            "field": "effect",
+            "source_url": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=BT26-019",
+            "source_sha256": "f4fbe09f55b9e43953ce955d3e6902a4b2b8d800a09114b9505ccea91f4cf4a1"
+          }
+        }
+      }
+    },
+    "BT26-037": {
+      "keywords": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "BT26-037",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503040&search=true",
+            "source_sha256": "5c6903531afbe7b8cbbf01fa138ce834f366b2d84755f865171b52afa9d517d5"
+          },
+          "reviewed_by": "Independent final-value review",
+          "reviewed_at": "2026-10-14",
+          "text_sha256": "9a9e05902be48953bc68412389bb0bf0c0543475f96847837085dc3ec6811fba"
+        }
+      },
+      "main-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "BT26-037",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503040&search=true",
+            "source_sha256": "5c6903531afbe7b8cbbf01fa138ce834f366b2d84755f865171b52afa9d517d5"
+          },
+          "reviewed_by": "Independent final-value review",
+          "reviewed_at": "2026-10-14",
+          "text_sha256": "9a9e05902be48953bc68412389bb0bf0c0543475f96847837085dc3ec6811fba"
+        }
+      },
+      "link-1": {
+        "zh-Hant": {
+          "kind": "unofficial_translation",
+          "reference": {
+            "card": "BT26-037",
+            "language": "ja",
+            "field": "effect",
+            "source_url": "https://digimoncard.com/cards/?category=503040&search=true",
+            "source_sha256": "5c6903531afbe7b8cbbf01fa138ce834f366b2d84755f865171b52afa9d517d5"
+          },
+          "reviewed_by": "Independent final-value review",
+          "reviewed_at": "2026-10-14",
+          "text_sha256": "9a9e05902be48953bc68412389bb0bf0c0543475f96847837085dc3ec6811fba"
+        }
+      }
+    }
+  }
+}

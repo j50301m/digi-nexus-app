@@ -1,0 +1,674 @@
+//! EX4-034 Lopmon（ロップモン） — Digimon / Green / Lv.3 / DP 1000 / play cost 3 / Rookie / Data / [Beast].
+//! Digivolve: Green Lv.2: Cost 0.
+//! Effect:
+//!   [On Play] Reveal the top 4 cards of your deck. Add 1 2-color green card and 1 Tamer card with
+//!     [Shu-Chong Wong] in its name among them to your hand. Place the rest at the bottom of your
+//!     deck in any order.
+//! Inherited: [Your Turn] When ＜Alliance＞ suspends one of your Digimon, this Digimon may digivolve
+//!     into a 2-color green Digimon card in your hand for the cost. When this Digimon would
+//!     digivolve by this effect, reduce the cost by 2.
+//! Security: (none)
+//! Q&A:
+//!   Q3480/Q3481 — the reveal-add adds AS MANY as possible: both groups if both are revealed, or
+//!     either alone otherwise (never a free skip when a target is present).
+//!
+//! - digivolve: printed "Green Lv.2 cost 0".
+//!
+//! References: Q1798.
+
+use crate::card_query::catalog::ex4_034 as query;
+use crate::cards::prelude::*;
+
+/// Group heading, quoted from this card's own faces.
+use crate::decision::prompt::catalog::ex4_034::GROUP_TWO_COLOR_GREEN;
+
+/// Group heading, quoted from this card's own faces.
+use crate::decision::prompt::catalog::ex4_034::GROUP_SHU_CHONG_WONG_TAMER;
+
+use crate::decision::prompt::catalog::ex4_034::M1_GATE;
+use crate::decision::prompt::catalog::ex4_034::M1_TARGET;
+use crate::decision::prompt::catalog::ex4_034::REVEAL_PROMPT;
+
+/// Group A candidate: "2-color green card" — [Shu-Chong Wong] Tamers included (the validator's
+/// assignment handles the overlap).
+fn two_color_green_card(d: &impl CardFacts) -> bool {
+    d.printed_colors().contains(&Color::Green) && d.printed_colors().len() == 2
+}
+
+/// Group B candidate: a Tamer with [Shu-Chong Wong] in its name (alias-aware §A7 substring).
+fn shuchong_wong_tamer(d: &impl CardFacts) -> bool {
+    d.is_tamer_card() && d.matches_name(&query::NAME_CONTAINS_1)
+}
+
+/// The hand digivolve target for the M1 inherited box: a 2-color green Digimon card.
+fn two_color_green_digimon(d: &impl CardFacts) -> bool {
+    d.is_digimon_card() && two_color_green_card(d)
+}
+
+fn on_play(ctx: &Ctx) -> RunResult {
+    let p = ctx.controller;
+    Ok(Outcome::reveal(
+        p,
+        4,
+        RevealRemainder::DeckBottom,
+        move |ctx, batch| {
+            let reveal = ctx.revealed(&batch);
+            if reveal.is_empty() {
+                return Ok(Outcome::Nothing);
+            }
+            let group_a: Vec<DeckOffset> = revealed_offsets_where(&reveal, two_color_green_card);
+            let group_b: Vec<DeckOffset> = revealed_offsets_where(&reveal, shuchong_wong_tamer);
+            let mut groups: Vec<RevealGroup> = Vec::new();
+            if !group_a.is_empty() {
+                groups.push(RevealGroup {
+                    label: GroupLabel::Text(GROUP_TWO_COLOR_GREEN.clone()),
+                    eligible: group_a,
+                    min: 1,
+                    max: 1,
+                });
+            }
+            if !group_b.is_empty() {
+                groups.push(RevealGroup {
+                    label: GroupLabel::Text(GROUP_SHU_CHONG_WONG_TAMER.clone()),
+                    eligible: group_b,
+                    min: 1,
+                    max: 1,
+                });
+            }
+            let to_hand_offsets = if groups.is_empty() {
+                Vec::new()
+            } else {
+                ctx.pick_grouped_from_revealed_prompt(&reveal, groups, &REVEAL_PROMPT)?
+            };
+            Ok(Outcome::Sequence(vec![Op::RouteRevealed {
+                batch,
+                routes: vec![RevealRoute::Hand(to_hand_offsets)],
+                rest: RevealRemainder::DeckBottom,
+            }]))
+        },
+    ))
+}
+
+/// Inherited M1 `[Your Turn]` (`When::WhenAllianceSuspends`): identical to EX4-032.
+fn m1_alliance_suspend_digivolve(ctx: &ActivationCtx) -> RunResult {
+    if ctx.game.turn() != ctx.controller {
+        return Ok(Outcome::Nothing); // [Your Turn]
+    }
+    let Event::AllianceSuspended { owner } = ctx.event.clone() else {
+        return Ok(Outcome::Nothing);
+    };
+    if owner != ctx.controller {
+        return Ok(Outcome::Nothing); // "one of YOUR Digimon"
+    }
+    let Some(me) = ctx.self_iid.clone() else {
+        return Ok(Outcome::Nothing);
+    };
+    let p = ctx.controller;
+    let hand_cands: Vec<usize> = normal_hand_digivolution_candidates(
+        ctx,
+        me.clone(),
+        Payment::PrintedCost { discount: 2 },
+        |card| (two_color_green_digimon)(&card),
+    )
+    .into_iter()
+    .map(|(index, _)| index)
+    .collect();
+    if hand_cands.is_empty() {
+        return Ok(Outcome::Nothing);
+    }
+    ctx.activate_selection(&M1_GATE, |ctx| {
+        let opts: Vec<CardId> = hand_cands
+            .iter()
+            .map(|&i| ctx.game.own_hand()[i].clone())
+            .collect();
+        let Some(&pos) = ctx.pick_from_cards_prompt(opts, 1, 1, &M1_TARGET)?.first() else {
+            return Ok(Outcome::Nothing);
+        };
+        let Some(&hand_index) = hand_cands.get(pos) else {
+            return Ok(Outcome::Nothing);
+        };
+        Ok(Outcome::Sequence(vec![Op::EffectDigivolveFromHand {
+            controller: p,
+            target: me,
+            hand_index,
+            payment: Payment::PrintedCost { discount: 2 },
+            requirements: crate::effect_evolution::catalog::ex4_034::RESPECT.mode(),
+            lines: LineScope::StandardActionRoutes,
+            line_cost_cap: None,
+        }]))
+    })
+    .map(|selected| selected.unwrap_or(Outcome::Nothing))
+}
+
+pub static CARD: CardDef = CardDef {
+    number: "EX4-034",
+    name: "ロップモン",
+    card_type: CardType::Digimon,
+    colors: &[Color::Green],
+    attribute: Attribute::Data,
+    form: Form::Rookie,
+    level: CardNumber::new(3),
+    dp: CardNumber::new(1000),
+    play_cost: CardNumber::new(3),
+    digivolve: &[DigivolveReq {
+        colors: &[Color::Green],
+        level: Some(2),
+        cost: 0,
+        ..DigivolveReq::EMPTY
+    }],
+    traits: &[crate::TypeTrait::BEAST],
+    effect_texts: &[
+        EffectText {
+            passive: &[],
+            id: "main-1",
+            registrations: &[0],
+            section: EffectSection::Main,
+            heading: Some(PromptText::new(
+                "[On Play]",
+                "【登場時】",
+                "【登場時】",
+                "【登场时】",
+            )),
+            text: PromptText::new(
+                "[On Play] Reveal the top 4 cards of your deck. Add 1 2-color green card and 1 Tamer card with [Shu-Chong Wong] in its name among them to your hand. Place the rest at the bottom of your deck in any order.",
+                "【登場時】自分のデッキの上から4枚オープンする。その中の緑を含む2色のカードと名称に「李小春」を含むテイマーカード1枚ずつを手札に加える。残りは好きな順番でデッキの下に戻す。",
+                "【登場時】從我方卡組最上面翻開4張卡片。將其中含有綠色的2色卡片和名稱包含「李小春」的馴獸師卡各1張加入手牌。其餘卡片依任意順序放回卡組下面。",
+                "【登场时】翻开我方卡组最上方的4张卡牌。将其中1张包含绿色的2色卡牌和1张名称中包含“李小春”的驯兽师卡牌加入手牌。剩余的卡牌可自选顺序放回到卡组最下方。",
+            ),
+        },
+        EffectText {
+            passive: &[],
+            id: "inherited-1",
+            registrations: &[1],
+            section: EffectSection::Inherited,
+            heading: Some(PromptText::new(
+                "[Your Turn]",
+                "【自分のターン】",
+                "【我方回合】",
+                "【我方的回合】",
+            )),
+            text: PromptText::new(
+                "[Your Turn] When ＜Alliance＞ suspends one of your Digimon, this Digimon may digivolve into a 2-color green Digimon card in your hand for the cost. When this Digimon would digivolve by this effect, reduce the cost by 2.",
+                "【自分のターン】自分のデジモンが≪連携≫の効果でレストしたとき、このデジモンを自分の手札の緑を含む2色のデジモンカードに進化コストを支払って進化できる。この効果で進化するとき、支払う進化コスト-2。",
+                "【我方回合】我方數碼寶貝因《聯手》效果而休息時，此數碼寶貝可以耗費進化消耗值進化成我方手牌中含有綠色的2色數碼寶貝卡。以此效果進化時，耗費進化消耗值-2。",
+                "【我方的回合】当我方数码宝贝因《联协》的效果转换为休息状态时，可以支付进化费用将此数码宝贝进化成手牌中包含绿色的2色数码宝贝卡牌。当通过此效果将要进化时，需支付的进化费用-2。",
+            ),
+        },
+    ],
+    effects: &[
+        Effect::new(
+            When::OnPlay,
+            EffectBox {
+                turn: TurnScope::Unmarked,
+                active_at: EffectLocation::Top,
+                uses_per_turn: 0,
+                condition: None,
+                run: |ctx| on_play(ctx),
+            },
+        ),
+        Effect::new(
+            When::WhenAllianceSuspends,
+            EffectBox {
+                turn: TurnScope::YourTurn,
+                active_at: EffectLocation::Inherited,
+                uses_per_turn: 0,
+                condition: None,
+                run: |ctx| m1_alliance_suspend_digivolve(ctx),
+            },
+        ),
+    ],
+    ..CardDef::EMPTY
+};
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    static GREEN2: CardDef = CardDef {
+        number: "T-G2",
+        name: "ブラックガルゴモン",
+        card_type: CardType::Digimon,
+        colors: &[Color::Green, Color::Black],
+        level: CardNumber::new(4),
+        dp: CardNumber::new(4000),
+        play_cost: CardNumber::new(4),
+        ..CardDef::EMPTY
+    };
+    // A [Shu-Chong Wong] Tamer, green/yellow (2-color green) — steered to group B.
+    static SHUCHONG: CardDef = CardDef {
+        number: "T-SC",
+        name: "李健良＆李小春",
+        card_type: CardType::Tamer,
+        colors: &[Color::Green, Color::Yellow],
+        play_cost: CardNumber::new(4),
+        ..CardDef::EMPTY
+    };
+    static FILL: CardDef = CardDef {
+        number: "T-FILL",
+        name: "Fillmon",
+        card_type: CardType::Digimon,
+        colors: &[Color::Red],
+        level: CardNumber::new(3),
+        dp: CardNumber::new(2000),
+        play_cost: CardNumber::new(2),
+        ..CardDef::EMPTY
+    };
+
+    // [On Play]: top 4 = [green2(top), shuchong, fill, fill] → add both.
+    fn inst(iid: crate::Iid, cards: &[&str]) -> Instance {
+        Instance::new(iid, cards.iter().map(|c| c.to_string()).collect())
+    }
+
+    // The ＜Alliance＞ integration fixture: an Alliance attacker, a plain ally to suspend, the
+    // carrier's Lv.4 top and a 2-color green Lv.5 hand target its printed line accepts.
+    static ALLIANCE_ATK: CardDef = CardDef {
+        number: "T-AATK",
+        name: "Alliancemon",
+        card_type: CardType::Digimon,
+        colors: &[Color::Green],
+        level: CardNumber::new(4),
+        dp: CardNumber::new(4000),
+        play_cost: CardNumber::new(4),
+        properties: &[Property::Alliance],
+        ..CardDef::EMPTY
+    };
+    static PLAIN_ALLY: CardDef = CardDef {
+        number: "T-PALLY",
+        name: "Plainallymon",
+        card_type: CardType::Digimon,
+        colors: &[Color::Green],
+        level: CardNumber::new(3),
+        dp: CardNumber::new(3000),
+        play_cost: CardNumber::new(3),
+        ..CardDef::EMPTY
+    };
+    static HOST4: CardDef = CardDef {
+        number: "T-HOST4",
+        name: "ガルゴモン",
+        card_type: CardType::Digimon,
+        colors: &[Color::Green],
+        level: CardNumber::new(4),
+        dp: CardNumber::new(4000),
+        play_cost: CardNumber::new(4),
+        ..CardDef::EMPTY
+    };
+    static GREEN2_LV5: CardDef = CardDef {
+        number: "T-G2L5",
+        name: "ラピッドモン",
+        card_type: CardType::Digimon,
+        colors: &[Color::Green, Color::Yellow],
+        level: CardNumber::new(5),
+        dp: CardNumber::new(8000),
+        play_cost: CardNumber::new(8),
+        digivolve: &[DigivolveReq {
+            colors: &[Color::Green],
+            level: Some(4),
+            cost: 4,
+            ..DigivolveReq::EMPTY
+        }],
+        ..CardDef::EMPTY
+    };
+    static OPP_SEC: CardDef = CardDef {
+        number: "T-OSEC",
+        name: "Oppsecmon",
+        card_type: CardType::Digimon,
+        colors: &[Color::Blue],
+        level: CardNumber::new(3),
+        dp: CardNumber::new(3000),
+        play_cost: CardNumber::new(3),
+        ..CardDef::EMPTY
+    };
+
+    // Inherited [Your Turn] (effect index 1): ＜Alliance＞ suspending an ally lets the CARRIER
+    // self-digivolve into a 2-color green hand card at the line cost minus 2.
+    #[test]
+    fn inherited_alliance_suspend_lets_host_digivolve_discounted() {
+        let reg = Registry::new(vec![
+            &CARD,
+            &ALLIANCE_ATK,
+            &PLAIN_ALLY,
+            &HOST4,
+            &GREEN2_LV5,
+            &OPP_SEC,
+        ]);
+        let mut g = Game::new();
+        g.turn = 0;
+        g.phase = Phase::Main;
+        g.turn_count = 5;
+        g.memory = 10;
+        g.next_iid = 50;
+        g.players[0].battle.push(inst(1, &["T-AATK"])); // the ＜Alliance＞ attacker
+        g.players[0].battle.push(inst(2, &["T-PALLY"])); // the ally the Alliance suspends
+        g.players[0].battle.push(inst(3, &["EX4-034", "T-HOST4"])); // the carrier wearing the box
+        g.players[0].hand = vec!["T-G2L5".into()];
+        g.players[0].deck = vec!["T-HOST4".into(); 3]; // §8-1-3 digivolve draw
+        g.players[1].security = vec![
+            SecCard::down("T-OSEC".into()),
+            SecCard::down("T-OSEC".into()),
+            SecCard::down("T-OSEC".into()),
+        ];
+        g.players[1].deck = vec!["T-OSEC".into(); 3];
+        let mut e = Engine::new(g, &reg);
+        act_scripted(
+            &mut e,
+            Action::Attack {
+                attacker: 1,
+                target: crate::AttackTargetData::Player,
+            },
+            &[
+                Answer::Iids(vec![2]), // ＜Alliance＞: suspend the plain ally
+                Answer::Optional(Some(Box::new(Answer::Indices(vec![0])))), // the 2-color green hand card
+            ],
+        );
+        let c = e.committed();
+        assert_eq!(
+            c.players[0]
+                .battle
+                .iter()
+                .find(|i| i.iid == 3)
+                .and_then(|i| i.stack_top())
+                .map(String::as_str),
+            Some("T-G2L5"),
+            "the carrier self-digivolved into the 2-color green Digimon"
+        );
+        assert!(
+            c.players[0]
+                .battle
+                .iter()
+                .find(|i| i.iid == 2)
+                .is_some_and(|i| i.suspended),
+            "the ＜Alliance＞ ally was suspended"
+        );
+        assert_eq!(c.memory, 10 - 2, "line cost 4 reduced by 2");
+    }
+
+    #[test]
+    fn on_play_adds_both_groups() {
+        let reg = Registry::new(vec![&CARD, &GREEN2, &SHUCHONG, &FILL]);
+        let mut g = Game::new();
+        g.turn = 0;
+        g.phase = Phase::Main;
+        g.turn_count = 3;
+        g.memory = 6;
+        g.next_iid = 30;
+        g.players[0].hand = vec!["EX4-034".into()];
+        g.players[0].deck = vec![
+            "T-FILL".into(),
+            "T-FILL".into(),
+            "T-SC".into(),
+            "T-G2".into(),
+        ];
+        let mut e = Engine::new(g, &reg);
+        let mut r = e.act(Action::PlayFromHand { player: 0, idx: 0 });
+        let mut guard = 0;
+        while r == StepResult::AwaitDecision && guard < 20 {
+            guard += 1;
+            r = match e.decision().expect("d").kind.selection_kind().clone() {
+                DecisionKind::OrderCards {
+                    constraints,
+                    selected,
+                    ..
+                } => e.answer_choice(Answer::Indices(
+                    constraints
+                        .complete_order(&selected, &selected)
+                        .expect("valid default order"),
+                )),
+                DecisionKind::ChooseGrouped { .. } => e.answer_choice(Answer::Indices(vec![0, 1])),
+                DecisionKind::ChoosePendingEffect { options } => {
+                    e.answer_choice(Answer::Number(options.len() as i32))
+                }
+                _ => e.answer_choice(Answer::Indices(vec![])),
+            };
+        }
+        assert_eq!(r, StepResult::Idle);
+        let c = e.committed();
+        assert!(
+            c.players[0]
+                .hand
+                .iter()
+                .any(|card| card.number() == &"T-G2".to_string()),
+            "the 2-color green card added"
+        );
+        assert!(
+            c.players[0]
+                .hand
+                .iter()
+                .any(|card| card.number() == &"T-SC".to_string()),
+            "the [Shu-Chong Wong] Tamer added"
+        );
+    }
+
+    // Q3480: only the [Shu-Chong Wong] Tamer applicable → it is still added (via group B).
+    #[test]
+    fn on_play_single_applicable_still_added() {
+        let reg = Registry::new(vec![&CARD, &SHUCHONG, &FILL]);
+        let mut g = Game::new();
+        g.turn = 0;
+        g.phase = Phase::Main;
+        g.turn_count = 3;
+        g.memory = 6;
+        g.next_iid = 30;
+        g.players[0].hand = vec!["EX4-034".into()];
+        g.players[0].deck = vec![
+            "T-FILL".into(),
+            "T-FILL".into(),
+            "T-FILL".into(),
+            "T-SC".into(),
+        ];
+        let mut e = Engine::new(g, &reg);
+        let mut r = e.act(Action::PlayFromHand { player: 0, idx: 0 });
+        let mut guard = 0;
+        while r == StepResult::AwaitDecision && guard < 20 {
+            guard += 1;
+            r = match e.decision().expect("d").kind.selection_kind().clone() {
+                DecisionKind::OrderCards {
+                    constraints,
+                    selected,
+                    ..
+                } => e.answer_choice(Answer::Indices(
+                    constraints
+                        .complete_order(&selected, &selected)
+                        .expect("valid default order"),
+                )),
+                DecisionKind::ChooseGrouped { .. } => e.answer_choice(Answer::Indices(vec![0])),
+                DecisionKind::ChoosePendingEffect { options } => {
+                    e.answer_choice(Answer::Number(options.len() as i32))
+                }
+                _ => e.answer_choice(Answer::Indices(vec![])),
+            };
+        }
+        assert_eq!(r, StepResult::Idle);
+        assert!(
+            e.committed().players[0]
+                .hand
+                .iter()
+                .any(|card| card.number() == &"T-SC".to_string())
+        );
+    }
+    // "Add 1 2-color green and 1 [Shu-Chong Wong] Tamer" over one reveal where a card eligible for BOTH slots sits on
+    // TOP of the deck — the position a greedy pick grabs first. With a 2-color green-only card right
+    // behind it the reveal supports a max matching of 2 ("add as many as possible", the
+    // Q1798-family read), so the one-card answer is an under-add the engine must re-ask,
+    // and the two-card answer must land both cards in hand.
+    #[test]
+    fn overlap_reveal_forces_max_matching_adds() {
+        static OV_DUAL: CardDef = CardDef {
+            number: "T-OVDUAL",
+            name: "李小春",
+            card_type: CardType::Tamer,
+            colors: &[Color::Yellow, Color::Green],
+            ..CardDef::EMPTY
+        };
+        static OV_SAFE: CardDef = CardDef {
+            number: "T-OVSAFE",
+            name: "Safemon",
+            card_type: CardType::Digimon,
+            colors: &[Color::Green, Color::Blue],
+            ..CardDef::EMPTY
+        };
+        static OV_FILL: CardDef = CardDef {
+            number: "T-OVFILL",
+            name: "Fillermon",
+            card_type: CardType::Digimon,
+            colors: &[Color::Blue],
+            ..CardDef::EMPTY
+        };
+        let reg = Registry::new(vec![&CARD, &OV_DUAL, &OV_SAFE, &OV_FILL]);
+        let mut g = Game::new();
+        g.turn = 0;
+        g.phase = Phase::Main;
+        g.turn_count = 1;
+        g.memory = 10;
+        g.next_iid = 30;
+        g.players[0].hand = vec!["EX4-034".into()];
+        // offset 0 = deck top = the LAST element: the dual first, the safe card second.
+        g.players[0].deck = vec![
+            "T-OVFILL".into(),
+            "T-OVFILL".into(),
+            "T-OVSAFE".into(),
+            "T-OVDUAL".into(),
+        ];
+        let mut e = Engine::new(g, &reg);
+        let mut r = e.act(Action::PlayFromHand { player: 0, idx: 0 });
+        let mut grouped_asks = 0;
+        let mut guard = 0;
+        while r == StepResult::AwaitDecision && guard < 30 {
+            guard += 1;
+            let kind = e.decision().expect("d").kind.selection_kind().clone();
+            r = match kind {
+                DecisionKind::OrderCards {
+                    constraints,
+                    selected,
+                    ..
+                } => e.answer_choice(Answer::Indices(
+                    constraints
+                        .complete_order(&selected, &selected)
+                        .expect("valid default order"),
+                )),
+                DecisionKind::ChooseGrouped { .. } => {
+                    grouped_asks += 1;
+                    if grouped_asks == 1 {
+                        // The dual alone: both groups "look" satisfied, but the reveal
+                        // supports two adds — this must be rejected.
+                        e.answer_choice(Answer::Indices(vec![0]))
+                    } else {
+                        e.answer_choice(Answer::Indices(vec![0, 1]))
+                    }
+                }
+                DecisionKind::ChoosePendingEffect { options } => {
+                    e.answer_choice(Answer::Number(options.len() as i32))
+                }
+                _ => e.answer_choice(Answer::Indices(vec![])),
+            };
+        }
+        assert!(
+            grouped_asks >= 2,
+            "the one-card under-add must be rejected and re-asked"
+        );
+        let c = e.committed();
+        assert!(
+            c.players[0]
+                .hand
+                .iter()
+                .any(|card| card.number() == &"T-OVDUAL".to_string()),
+            "the dual-eligible card was added"
+        );
+        assert!(
+            c.players[0]
+                .hand
+                .iter()
+                .any(|card| card.number() == &"T-OVSAFE".to_string()),
+            "the second slot's card was added too"
+        );
+        assert!(
+            !c.players[0]
+                .hand
+                .iter()
+                .any(|card| card.number() == &"T-OVFILL".to_string()),
+            "the filler went back to the deck"
+        );
+    }
+    // TWO copies of the dual Tamer (Shu-Chong Wong: 2-color green AND the named Tamer) revealed:
+    // each copy can serve a different slot, so "add as many as possible" (the Q1798-family
+    // read) is a max matching of 2 — one copy per slot. Hand-disjointing the groups (the old
+    // static exclusion) empties the green slot here and under-adds to 1.
+    #[test]
+    fn overlap_two_shared_copies_force_both_adds() {
+        static OV2_DUAL: CardDef = CardDef {
+            number: "T-OV2DUAL",
+            name: "李小春",
+            card_type: CardType::Tamer,
+            colors: &[Color::Green, Color::Yellow],
+            ..CardDef::EMPTY
+        };
+        static OV2_FILL: CardDef = CardDef {
+            number: "T-OV2FILL",
+            name: "Fillermon",
+            card_type: CardType::Digimon,
+            colors: &[Color::Blue],
+            ..CardDef::EMPTY
+        };
+        let reg = Registry::new(vec![&CARD, &OV2_DUAL, &OV2_FILL]);
+        let mut g = Game::new();
+        g.turn = 0;
+        g.phase = Phase::Main;
+        g.turn_count = 1;
+        g.memory = 10;
+        g.next_iid = 30;
+        g.players[0].hand = vec!["EX4-034".into()];
+        // offset 0 = deck top = the LAST element: both dual copies on top.
+        g.players[0].deck = vec![
+            "T-OV2FILL".into(),
+            "T-OV2FILL".into(),
+            "T-OV2DUAL".into(),
+            "T-OV2DUAL".into(),
+        ];
+        let mut e = Engine::new(g, &reg);
+        let mut r = e.act(Action::PlayFromHand { player: 0, idx: 0 });
+        let mut grouped_asks = 0;
+        let mut guard = 0;
+        while r == StepResult::AwaitDecision && guard < 30 {
+            guard += 1;
+            let kind = e.decision().expect("d").kind.selection_kind().clone();
+            r = match kind {
+                DecisionKind::OrderCards {
+                    constraints,
+                    selected,
+                    ..
+                } => e.answer_choice(Answer::Indices(
+                    constraints
+                        .complete_order(&selected, &selected)
+                        .expect("valid default order"),
+                )),
+                DecisionKind::ChooseGrouped { .. } => {
+                    grouped_asks += 1;
+                    if grouped_asks == 1 {
+                        // One copy alone: both slots "look" served, but two adds are
+                        // possible — this must be rejected.
+                        e.answer_choice(Answer::Indices(vec![0]))
+                    } else {
+                        e.answer_choice(Answer::Indices(vec![0, 1]))
+                    }
+                }
+                DecisionKind::ChoosePendingEffect { options } => {
+                    e.answer_choice(Answer::Number(options.len() as i32))
+                }
+                _ => e.answer_choice(Answer::Indices(vec![])),
+            };
+        }
+        assert!(
+            grouped_asks >= 2,
+            "the one-copy under-add must be rejected and re-asked"
+        );
+        let c = e.committed();
+        assert_eq!(
+            c.players[0]
+                .hand
+                .iter()
+                .filter(|x| *x == "T-OV2DUAL")
+                .count(),
+            2,
+            "both dual copies were added (one per slot)"
+        );
+    }
+}

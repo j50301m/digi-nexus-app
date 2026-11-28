@@ -1,0 +1,69 @@
+{
+  "reviewed_by": "Independent source review",
+  "reviewed_at": "2026-10-05",
+  "fields": [
+    {
+      "number": "LM-020",
+      "language": "ja",
+      "field": "effect",
+      "corpus_sha256": "26c434a52abab6ab7f225e2fd673431c6be62f9a1e9ce5c07b7d32ab247cdf30",
+      "prints": {
+        "1": "【進化時】デジモン1体をセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中の1枚をデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンはこのデジモン以外の、宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。"
+      }
+    },
+    {
+      "number": "P-190",
+      "language": "en",
+      "field": "effect",
+      "corpus_sha256": "a0f6a5e8f01b95dcf3e7dddc10693c80229b42d2e0ee989e7c0385ebd254ac71",
+      "prints": {
+        "2": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[On Play] ＜Draw 1＞\n[Link DP] DP+2000\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 1 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Linking] ＜Draw 1＞"
+      }
+    },
+    {
+      "number": "LM-020",
+      "language": "en",
+      "field": "effect",
+      "corpus_sha256": "0515670f69c8d8f0d1d92f8f6e6afc18ceb30dc8fa4faf49b458c96e05b255d4",
+      "prints": {
+        "1": "[When Digivolving] By placing 1 Digimon as the top security card, reveal all of your opponent's security cards, and place 1 card among them on top of the deck. Shuffle the rest and return them to the security stack.[Start of Opponent's Turn] Declare 1 card category. Then, reveal the top card of your opponent's deck. If it's of that category, this Digimon isn't affected by that category's effects, other than this Digimon's effects, for the turn. Return the revealed cards to the top or bottom of your opponent's deck."
+      },
+      "official_prints": [
+        1
+      ]
+    },
+    {
+      "number": "LM-020",
+      "language": "zh-Hans",
+      "field": "effect",
+      "corpus_sha256": "3c675aa4a1fa35f3f03c13e7a6f4fb6805245c33f95611fbe1ef7a2fe7d877a5",
+      "prints": {
+        "1": "【进化时】可将1只数码宝贝置于其安防区最上方，并翻开对方的所有安防卡牌，将其中的1张卡牌置于其卡组最上方。切洗剩余的卡牌并放回其安防区。\n【对方的回合开始时】宣言1种卡牌类别。此后，翻开对方卡组最上方的1张卡牌，若该卡牌为宣言的卡牌类别，则直到回合结束为止，此数码宝贝不受到此数码宝贝以外的宣言的卡牌类别的效果影响。将翻开的卡牌放回到对方卡组的最上方或最下方。"
+      },
+      "official_prints": [
+        1
+      ]
+    },
+    {
+      "number": "BT12-030",
+      "language": "ja",
+      "field": "effect",
+      "corpus_sha256": "459455b290390f282eb8eb2793658e03714c20a9e75015a46c9b0587e0066c6c",
+      "prints": {
+        "1": "[特殊進化] 〔進化〕「パイルドラモン」/「ディノビーモン」:コスト3\n【進化時】このデジモンの進化元に、青のカードがあるなら、このデジモンをアクティブにする。緑のカードがあるなら、相手のデジモン1体をレストさせる。【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに支払う進化コスト-2で進化できる。"
+      }
+    },
+    {
+      "number": "BT25-085",
+      "language": "zh-Hant",
+      "field": "effect",
+      "corpus_sha256": "404809b3b08106e258ebe01cb02a68abe58077114d804f4f0d0f2c09b8ed2dbb",
+      "prints": {
+        "1": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3《格擋》【進化時】【攻擊時】［每回合1次］從我方手牌中或從此數碼寶貝的進化元中，1張擁有「三槍手」/「TS」特徵的行動卡不需耗費消耗值即可使用。【進化時】【攻擊時】【反擊】［每回合1次］從我方數碼寶貝的進化元中或連線卡片中，廢除1張行動卡，並將此數碼寶貝置為活動狀態。\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）",
+        "2": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3《格擋》【進化時】【攻擊時】［每回合1次］從我方手牌中或從此數碼寶貝的進化元中，1張擁有「三槍手」/「TS」特徵的行動卡不需耗費消耗值即可使用。【進化時】【攻擊時】【反擊】［每回合1次］從我方數碼寶貝的進化元中或連線卡片中，廢除1張行動卡，並將此數碼寶貝置為活動狀態。\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）"
+      }
+    }
+  ],
+  "review_status": "reviewed",
+  "fields_sha256": "41c25e7d72ea745c896e41a7ad47db868620f6dbcbcaea9f924d85c57634bd5d"
+}

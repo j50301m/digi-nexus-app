@@ -1,0 +1,14 @@
+{
+  "page": {
+    "totalPage": 1,
+    "list": [
+      {
+        "model": "P-009",
+        "name": "亚古兽",
+        "belongsType": "数码宝贝",
+        "type": "哺乳类型",
+        "parallCard": "1"
+      }
+    ]
+  }
+}

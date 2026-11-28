@@ -1,0 +1,760 @@
+{
+  "deck_a": {
+    "eggs": [
+      "BT24-003",
+      "BT24-003",
+      "BT24-003",
+      "BT24-003"
+    ],
+    "main": [
+      "BT24-014",
+      "BT24-014",
+      "BT24-031",
+      "BT24-031",
+      "BT24-031",
+      "BT24-031",
+      "BT24-034",
+      "BT24-034",
+      "BT24-034",
+      "BT24-034",
+      "BT24-084",
+      "BT24-084",
+      "BT24-084",
+      "BT24-084",
+      "BT24-085",
+      "BT24-085",
+      "BT24-085",
+      "BT24-100",
+      "BT24-100",
+      "BT24-100",
+      "BT24-101",
+      "BT24-101",
+      "BT24-101",
+      "BT24-101",
+      "BT24-102",
+      "BT24-102",
+      "BT25-025",
+      "BT25-025",
+      "BT25-030",
+      "BT25-030",
+      "BT25-030",
+      "BT25-030",
+      "BT25-033",
+      "BT25-033",
+      "BT25-033",
+      "BT25-033",
+      "BT26-029",
+      "BT26-029",
+      "BT26-029",
+      "BT26-029",
+      "BT26-033",
+      "BT26-033",
+      "BT26-033",
+      "BT26-097",
+      "BT26-097",
+      "BT26-103",
+      "BT26-103",
+      "BT26-103",
+      "P-196",
+      "P-196"
+    ]
+  },
+  "deck_b": {
+    "eggs": [
+      "BT12-002",
+      "BT12-002",
+      "BT12-002",
+      "BT12-002"
+    ],
+    "main": [
+      "AD1-011",
+      "AD1-011",
+      "AD1-011",
+      "AD1-024",
+      "AD1-024",
+      "AD1-024",
+      "BT12-021",
+      "BT12-021",
+      "BT12-021",
+      "BT12-021",
+      "BT12-022",
+      "BT12-022",
+      "BT12-022",
+      "BT12-022",
+      "BT12-047",
+      "BT12-047",
+      "BT12-047",
+      "BT12-047",
+      "BT12-050",
+      "BT12-050",
+      "BT12-050",
+      "BT12-050",
+      "BT16-025",
+      "BT16-025",
+      "BT16-025",
+      "BT16-025",
+      "BT16-085",
+      "BT16-085",
+      "BT16-085",
+      "BT16-085",
+      "BT17-097",
+      "BT17-097",
+      "BT21-037",
+      "BT21-037",
+      "BT21-037",
+      "EX13-070",
+      "EX13-070",
+      "EX13-070",
+      "EX13-076",
+      "EX13-076",
+      "EX13-076",
+      "P-117",
+      "P-117",
+      "P-117",
+      "P-117",
+      "P-248",
+      "P-248",
+      "ST9-06",
+      "ST9-06",
+      "ST9-09"
+    ]
+  },
+  "first": 0,
+  "inputs": [
+    {
+      "Resume": {
+        "Bool": true
+      }
+    },
+    {
+      "Resume": {
+        "Bool": false
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 2,
+          "player": 0,
+          "target": 1
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Act": {
+        "PlayFromHand": {
+          "idx": 3,
+          "player": 0
+        }
+      }
+    },
+    {
+      "Resume": {
+        "RoleIndices": [
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Act": {
+        "PlayFromHand": {
+          "idx": 1,
+          "player": 1
+        }
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 2,
+          "player": 1,
+          "target": 3
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Bool": true
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Indices": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Bool": true
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Indices": [
+          0
+        ]
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 3,
+          "player": 0,
+          "target": 1
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Iids": [
+          3
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Iids": [
+          1
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Optional": null
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Indices": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 1,
+          "player": 1,
+          "target": 3
+        }
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 2,
+          "player": 1,
+          "target": 3
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 9,
+          "player": 0,
+          "target": 1
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Resume": {
+        "Iids": [
+          3
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Number": 2
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Resume": {
+        "Iids": [
+          1
+        ]
+      }
+    },
+    {
+      "Act": {
+        "Attack": {
+          "attacker": 1,
+          "target": "Player"
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Bool": true
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 9,
+          "player": 0,
+          "target": 6
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 7,
+          "player": 0,
+          "target": 2
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Bool": true
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Indices": [
+          0
+        ]
+      }
+    },
+    {
+      "Act": {
+        "UseOption": {
+          "hand_idx": 6,
+          "player": 0
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Indices": [
+          2
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Indices": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 6,
+          "player": 1,
+          "target": 5
+        }
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 4,
+          "player": 1,
+          "target": 5
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Act": {
+        "Assembly": {
+          "hand_idx": 5,
+          "player": 1,
+          "trash_indices": []
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Indices": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Iids": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Iids": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Indices": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Iids": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Bool": false
+      }
+    },
+    {
+      "Resume": {
+        "Number": 3
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 9,
+          "player": 0,
+          "target": 6
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 5,
+          "player": 0,
+          "target": 6
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Act": {
+        "ActivateMain": {
+          "iid": 8
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Bool": true
+        }
+      }
+    },
+    {
+      "Act": {
+        "UseOption": {
+          "hand_idx": 5,
+          "player": 0
+        }
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 7,
+          "player": 0,
+          "target": 6
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Resume": {
+        "Indices": [
+          3
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Iids": [
+          9
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Indices": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Resume": {
+        "Bool": true
+      }
+    },
+    {
+      "Resume": {
+        "Number": 2
+      }
+    },
+    {
+      "Resume": {
+        "Iids": [
+          9
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Indices": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Number": 2
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Resume": {
+        "Indices": [
+          0
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Bool": true
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Resume": {
+        "Iids": [
+          11
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Iids": [
+          10
+        ]
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Act": {
+        "Attack": {
+          "attacker": 12,
+          "target": "Player"
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 2
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Resume": {
+        "Iids": [
+          5
+        ]
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "hand_idx": 2,
+          "player": 1,
+          "target": 5
+        }
+      }
+    },
+    {
+      "Act": {
+        "Attack": {
+          "attacker": 5,
+          "target": "Player"
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 2
+      }
+    }
+  ],
+  "manual_breeding_skip": true,
+  "seed": 1793077949800809000
+}

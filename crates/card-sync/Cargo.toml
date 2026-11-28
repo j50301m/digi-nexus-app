@@ -1,0 +1,40 @@
+[package]
+name = "card-sync"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+domain.workspace = true
+restriction.workspace = true # restriction-sync bin regenerates its snapshot
+chrono.workspace = true # restriction-sync effective-date resolution
+config.workspace = true
+repo.workspace = true
+entity.workspace = true # `dump-cards` bin reads card_localizations models
+sea-orm.workspace = true
+tokio.workspace = true
+reqwest.workspace = true
+scraper.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+clap.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+aes.workspace = true
+cbc.workspace = true
+hex.workspace = true
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12"] }
+webpki-roots = "1.0.10"
+
+[dev-dependencies]
+sea-orm.workspace = true
+entity.workspace = true
+tokio.workspace = true
+sha2 = "0.10"
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+h2 = "0.4"
+http = "1"

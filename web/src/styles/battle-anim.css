@@ -1,0 +1,259 @@
+/* Card-movement animations: transient flying "ghost" cards for play / digivolve /
+   draw / deletion / attack. Driven by MoveLayer (consumes ClientEvent + board anchors). A fixed,
+   click-through overlay above the board and below modals; never touches board DOM or dnd. Start/
+   end positions + size come in as runtime CSS vars (--sx/--sy/--dx/--dy/--w/--h/--delay/--dur),
+   the one sanctioned inline-style use (frontend.md). Reduced-motion: MoveLayer spawns no ghosts,
+   and the base-layer guard neutralizes any in-flight one. */
+
+@layer components {
+  .move-layer {
+    @apply pointer-events-none fixed inset-0 z-[45];
+  }
+
+  .move-ghost {
+    @apply absolute left-0 top-0 overflow-hidden rounded-md;
+    width: var(--w);
+    height: var(--h);
+    will-change: transform, opacity;
+    box-shadow: 0 10px 28px -10px rgba(0, 0, 0, 0.65);
+    /* Resting at the source until the animation (fill: both) takes over. */
+    transform: translate(var(--sx), var(--sy));
+    animation-duration: var(--dur);
+    animation-delay: var(--delay);
+    animation-fill-mode: both;
+    animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+
+  /* play / digivolve — card lands on its destination (settles, never leaves a flicker since the
+     real card is identical underneath at the end). */
+  .move-ghost--land {
+    animation-name: mv-land;
+  }
+  /* draw / move-to-hand — card backs arc from the deck into the hand row; the ghost also
+     hosts the 3D reveal turn (`.mg-flip`) for the viewer's own draws. */
+  .move-ghost--draw {
+    animation-name: mv-draw;
+    perspective: 600px;
+  }
+  /* deletion / leave-field / move-to-non-hand — card flies to trash/deck/security, fading out. */
+  .move-ghost--leave {
+    animation-name: mv-leave;
+  }
+  /* attack — the attacker lunges partway toward its target, then snaps back. */
+  .move-ghost--lunge {
+    animation-name: mv-lunge;
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+  }
+  .mg-lunge-card--suspended {
+    @apply absolute;
+    left: 50%;
+    top: 50%;
+    width: var(--h);
+    height: var(--w);
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+
+  @keyframes mv-land {
+    from {
+      transform: translate(var(--sx), var(--sy)) scale(0.82);
+      opacity: 0.35;
+    }
+    60% {
+      opacity: 1;
+    }
+    to {
+      transform: translate(var(--dx), var(--dy)) scale(1);
+      opacity: 1;
+    }
+  }
+  /* A drawn card travels; it does not materialise. It used to start at 70% size and fully
+     transparent, so the player saw a small shape fade in somewhere near the deck, grow on the
+     way, and pop to full size as the real card took over — one movement read as three. Same
+     shape as `mv-leave`: leave at full size, arrive at full size. */
+  @keyframes mv-draw {
+    from {
+      transform: translate(var(--sx), var(--sy));
+      opacity: 1;
+    }
+    to {
+      transform: translate(var(--dx), var(--dy));
+      opacity: 1;
+    }
+  }
+  @keyframes mv-leave {
+    from {
+      transform: translate(var(--sx), var(--sy)) scale(1);
+      opacity: 1;
+    }
+    to {
+      transform: translate(var(--dx), var(--dy)) scale(1);
+      opacity: 1;
+    }
+  }
+  @keyframes mv-lunge {
+    from {
+      transform: translate(var(--sx), var(--sy));
+    }
+    45% {
+      transform: translate(var(--dx), var(--dy));
+    }
+    to {
+      transform: translate(var(--sx), var(--sy));
+    }
+  }
+
+  /* security check — the card turns face-up IN PLACE on the stack, holds a beat, fades.
+     (The outer keyframes own the ghost's lifetime; the 3D turn rides `.mg-flip` inside.) */
+  .move-ghost--flip {
+    animation-name: mv-flip-hold;
+    perspective: 600px;
+  }
+  @keyframes mv-flip-hold {
+    from {
+      transform: translate(var(--sx), var(--sy));
+      opacity: 0;
+    }
+    8% {
+      opacity: 1;
+    }
+    88% {
+      opacity: 1;
+    }
+    to {
+      transform: translate(var(--sx), var(--sy));
+      opacity: 0;
+    }
+  }
+  /* The 3D turn carrier: back-face out at rotateY(180), revealed face out at 360. */
+  .mg-flip {
+    @apply absolute inset-0;
+    transform-style: preserve-3d;
+    animation: mg-turn 420ms both cubic-bezier(0.35, 0, 0.3, 1);
+  }
+  .mg-face,
+  .mg-back {
+    @apply absolute inset-0 overflow-hidden rounded-md;
+    backface-visibility: hidden;
+  }
+  .mg-back {
+    transform: rotateY(180deg);
+  }
+  @keyframes mg-turn {
+    from {
+      transform: rotateY(180deg);
+    }
+    to {
+      transform: rotateY(360deg);
+    }
+  }
+  /* Per-kind turn timing: a draw rises before it reveals; the security flip waits a beat on
+     the stack, then turns and settles instead of popping instantly. */
+  .move-ghost--draw .mg-flip {
+    animation-duration: calc(var(--dur) * 0.72);
+    animation-delay: calc(var(--delay) + 60ms);
+  }
+  .move-ghost--flip .mg-flip {
+    animation-delay: calc(var(--delay) + 140ms);
+  }
+  .move-ghost--draw .mg-flip,
+  .move-ghost--flip .mg-flip {
+    animation-timing-function: cubic-bezier(0.34, 1.2, 0.5, 1);
+  }
+
+  /* hatch — the Digi-Egg EMERGES: it rises + scales up out of the deck while turning face-up,
+     settling with a soft overshoot. No sit-then-flip pause (that read as stiff for a routine,
+     every-turn action); the turn starts immediately and the whole thing feels organic. */
+  .move-ghost--hatch {
+    animation-name: mv-hatch;
+    perspective: 700px;
+  }
+  @keyframes mv-hatch {
+    from {
+      transform: translate(var(--sx), var(--sy)) translateY(10px) scale(0.66);
+      opacity: 0;
+    }
+    13% {
+      opacity: 1;
+    }
+    48% {
+      transform: translate(var(--dx), var(--dy)) translateY(-3px) scale(1.07);
+      opacity: 1;
+    }
+    58% {
+      transform: translate(var(--dx), var(--dy)) translateY(0) scale(1);
+      opacity: 1;
+    }
+    84% {
+      transform: translate(var(--dx), var(--dy)) translateY(0) scale(1);
+      opacity: 1;
+    }
+    to {
+      transform: translate(var(--dx), var(--dy)) translateY(0) scale(1);
+      /* Settle OPAQUE on the breeding slot (like `land`), not fading out: the resting card
+         underneath is hidden (`.egg-pile.is-hatching`) until this ghost is removed, so an
+         opaque hand-off avoids a blank flash where the slot would otherwise show empty. */
+      opacity: 1;
+    }
+  }
+  /* #23: while its hatch ghost is airborne the breeding slot's resting card stays hidden — the
+     ghost IS the reveal, so the face-up card must not sit there under it (that read as two
+     things at once). Revealed the instant the ghost lands and is removed. */
+  .egg-pile.is-hatching {
+    opacity: 0;
+  }
+  /* The turn runs the full emerge (no delay) with a gentle overshoot easing. */
+  .move-ghost--hatch .mg-flip {
+    animation: mg-turn 480ms both cubic-bezier(0.34, 1.32, 0.5, 1);
+    animation-delay: var(--delay);
+  }
+
+  /* deletion — a red pop at the card's spot (the card itself flies out via `leave`). */
+  .move-ghost--burst {
+    animation-name: mv-burst;
+    @apply rounded-lg;
+  }
+  @keyframes mv-burst {
+    from {
+      transform: translate(var(--sx), var(--sy)) scale(0.85);
+      opacity: 0;
+      box-shadow:
+        0 0 0 2px var(--danger),
+        0 0 18px 4px color-mix(in srgb, var(--danger) 65%, transparent);
+    }
+    15% {
+      opacity: 0.9;
+    }
+    to {
+      transform: translate(var(--sx), var(--sy)) scale(1.3);
+      opacity: 0;
+      box-shadow:
+        0 0 0 3px color-mix(in srgb, var(--danger) 40%, transparent),
+        0 0 34px 14px color-mix(in srgb, var(--danger) 25%, transparent);
+    }
+  }
+
+  /* digivolution — an accent ring pulsing on the landing spot as the card settles. */
+  .move-ghost--glow {
+    animation-name: mv-glow;
+    @apply rounded-lg;
+  }
+  @keyframes mv-glow {
+    from {
+      transform: translate(var(--sx), var(--sy)) scale(0.9);
+      opacity: 0;
+      box-shadow:
+        0 0 0 2px var(--accent),
+        0 0 14px 3px color-mix(in srgb, var(--accent) 55%, transparent);
+    }
+    35% {
+      opacity: 1;
+    }
+    to {
+      transform: translate(var(--sx), var(--sy)) scale(1.18);
+      opacity: 0;
+      box-shadow:
+        0 0 0 2px color-mix(in srgb, var(--accent) 45%, transparent),
+        0 0 30px 10px color-mix(in srgb, var(--accent) 30%, transparent);
+    }
+  }
+}

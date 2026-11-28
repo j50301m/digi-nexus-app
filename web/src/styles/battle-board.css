@@ -1,0 +1,1018 @@
+/* Battle board: the assembled layout (battle.html) + card visuals. Mirrored halves
+   (security + support | battle band | deck/trash), opponent hand row on top, flat player hand at
+   the bottom, 3-column centre bar. Ported from web-design/ver2 (BattleBoard.tsx / battleZones.tsx /
+   BoardCard.tsx / card.tsx) — markup structure + CSS only, raw hex → tokens, card backs pure CSS.
+   Card sizes come from responsive board-scope vars on `.stage`; everything is var-driven so the
+   board fits any viewport without clipping. */
+
+@layer components {
+  /* ===== board fit + scope sizing ==========================================================
+     `.board-fit` (the flex:1 region that PlayTable hands the board) is the ONE `board` SIZE
+     container: card / zone sizes read its width (cqw) and height (cqh), and the `@container
+     board (...)` queries at the end of this file read its width (narrow-width reflow). The
+     stage inside lays out at its NATURAL height and is transform-scaled down to fit the box
+     (useStageScale) — the short-viewport path is a uniform scale, never clipping. */
+  .board-fit {
+    container-type: size;
+    container-name: board;
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    /* `safe center` centres a fitting stage but pins an overflowing one to the top, where the
+       top-origin scale brings it fully back into view; overflow-hidden clips only the unscaled
+       LAYOUT box (the visual, scaled content always fits). */
+    display: flex;
+    flex-direction: column;
+    /* flex-start fallback for browsers without `safe` (old WebKit): top-aligned is CORRECT for
+       the overflow/scale case (plain `center` would re-introduce the top clip there) and only
+       costs vertical centring when the stage fits. `safe center` overrides where supported. */
+    justify-content: flex-start;
+    justify-content: safe center;
+    overflow: hidden;
+  }
+  .stage {
+    /* flex:none — the stage is a flex item of `.board-fit` now; default flex-shrink would
+       squash it back to the box height and hide the natural size the fit-scale measures. */
+    flex: none;
+    overflow: hidden;
+    /* Uniform fit-scale (useStageScale): when the natural stage is taller than `.board-fit`,
+       the whole table scales down as one unit — cards, chrome and text keep their proportions. */
+    transform: scale(var(--stage-scale, 1));
+    transform-origin: top center;
+    /* Pin the fractionally-scaled stage onto its own persistent compositor layer: hover
+       lifts / z-index flips inside it otherwise force WebKit to re-rasterize the whole
+       scaled subtree, which reads as a subtle full-board shimmer (wave 2). */
+    will-change: transform;
+    /* NO transition on the fit-scale: a genuine rescale must land INSTANTLY (an
+       imperceptible one-frame flash). A 150ms ease turned every scale change — including
+       the post-cut-in settle — into a VISIBLE zoom animation, which is exactly what the
+       cut-in-zoom report was seeing. The height sources that caused transient rescales
+       (breeding controls, suspension margin, the action list) are neutralized structurally
+       instead. */
+    --card-ar: 5 / 7;
+    /* Sizes track the board-fit box: width-driven (cqw), capped by the box height (cqh) with a
+       px floor for touch targets. Once the floors bite, the stage's natural height exceeds the
+       box and the fit-scale takes over (instead of the old both-edges clip). */
+    --bc-w: clamp(56px, min(9.5cqw, 7cqh), 140px); /* one size for every board card + deck / egg / trash / option / breeding / security */
+    --bc-h: calc(var(--bc-w) * 7 / 5);
+    --card-w: clamp(54px, min(7.6cqw, 9cqh), 112px); /* hand face */
+    --sec-w: var(--bc-w); /* security — same width as a board card */
+    --sec-h: calc(var(--sec-w) * 7 / 5);
+    --sec-off: 6px;
+    --oh-w: clamp(20px, min(2.8cqw, 3cqh), 40px); /* opponent hand back */
+    --oh-h: calc(var(--oh-w) * 7 / 5);
+  }
+  /* The board proper (opponent hand + both halves + centre HUD). Deliberately NOT a container:
+     the stage's height is content-driven now, and a size-contained region would collapse to
+     zero — all `board` queries and cq units resolve against `.board-fit` instead. */
+  .board-region {
+    @apply flex min-h-0 min-w-0 flex-1 flex-col justify-center gap-1 overflow-hidden;
+  }
+
+  /* ===== Reusable HUD card back (deck / security / opponent hand / egg) — pure CSS ===== */
+  .card-back {
+    background-image: url(../../assets/Digimon-Card-Back.webp);
+    background-size: cover;
+    background-position: center;
+    border: 1.5px solid var(--border-strong);
+  }
+
+  /* ===== ON-BOARD DIGIMON ===== */
+  .board-card {
+    @apply relative cursor-pointer rounded-md select-none;
+    -webkit-touch-callout: none;
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+    width: var(--bc-w, 4rem);
+    aspect-ratio: var(--card-ar, 5 / 7);
+    flex: none;
+    transition: transform 0.16s ease, filter 0.16s ease;
+    --bc-accent: var(--you);
+  }
+  .board-card--you {
+    --bc-accent: var(--you);
+  }
+  .board-card--opp {
+    --bc-accent: var(--opp);
+  }
+  .board-card.is-attacker {
+    @apply cursor-grab active:cursor-grabbing;
+  }
+  /* A move ghost owns the card's visible body; opacity preserves its measured anchor and row size. */
+  .board-card.is-presentation-hidden {
+    opacity: 0;
+    pointer-events: none;
+  }
+  /* `:not(:active)`: the hover lift must DROP the instant the pointer presses — dnd-kit
+     measures the card's rect at drag activation, and a still-lifted card bakes the lift into
+     that rect, offsetting the whole drag from the cursor. */
+  .board-card:not(.is-suspended):not(.is-dragging):not(:active):hover {
+    transform: translateY(-4px);
+    z-index: 4;
+  }
+  .board-card.is-suspended {
+    /* Landscape FOOTPRINT; the rotation lives on `.bc-rot` inside. Rotating the droppable
+       element itself broke hit-testing: dnd-kit measures droppables "transform-agnostically"
+       by inverse-applying the element's own transform, and that inverse only understands
+       translate+scale — a rotation matrix (scaleX = matrix.a = 0) yields a rect shifted
+       up-left by the transform-origin, so drops aimed at the visible card missed. A plain
+       w↔h-swapped box needs no transform, so the measured rect IS the visual AABB. It also
+       ends the old scale(0.714) shrink — the turned card keeps full size.
+       Stage-height stability (suspension must never re-fire the fit-scale): the
+       row's height is reserved by `.group-row`'s min-height (--bc-h), which the landscape
+       card (--bc-w tall) stays under; the extra WIDTH is absorbed by useFitRow's overlap
+       fan, which is measured per-child for exactly this mixed-width case. */
+    width: var(--bc-h, calc(var(--bc-w, 4rem) * 7 / 5));
+    aspect-ratio: 7 / 5;
+    align-self: center;
+  }
+  .bc-rot {
+    /* Rotation carrier between the (transform-free) droppable box and the card frame. */
+    @apply absolute inset-0;
+    transition: transform 0.16s ease;
+  }
+  .board-card.is-suspended .bc-rot {
+    /* A full-size upright card, centred in the landscape box and turned on its centre —
+       the rotated card exactly covers the box, so visuals == layout == hit rect. */
+    inset: auto;
+    left: 50%;
+    top: 50%;
+    width: var(--bc-w, 4rem);
+    height: var(--bc-h, calc(var(--bc-w, 4rem) * 7 / 5));
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+  /* While dragging, dnd-kit sets the transform every frame — a CSS transition on it would animate
+     each update and make the card trail the pointer. Drop the transition so it tracks 1:1.
+     `:active` likewise: the press-time un-lift must be INSTANT, or the activation measurement
+     lands mid-transition and keeps part of the lift offset. */
+  .board-card.is-dragging,
+  .hand-slot.is-dragging,
+  .board-card:active,
+  .hand-slot:active {
+    transition: none;
+  }
+  /* The rotation carrier keeps its own transform transition — suppress it under the same
+     drag/press conditions, or a suspension flip landing mid-drag (a bot push) would animate
+     inside the measured draggable. */
+  .board-card.is-dragging .bc-rot,
+  .board-card:active .bc-rot {
+    transition: none;
+  }
+
+  .board-card img,
+  .hand-slot img {
+    -webkit-user-drag: none;
+  }
+
+  .bc-frame {
+    @apply absolute inset-0 overflow-hidden rounded-md border-[1.5px] border-border-strong bg-surface-raised;
+    z-index: 1;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+  }
+  .board-card.is-selected .bc-frame {
+    border-color: var(--bc-accent);
+    box-shadow: 0 0 0 2px var(--bc-accent), 0 0 22px 2px color-mix(in srgb, var(--bc-accent) 55%, transparent);
+  }
+  .board-card.is-target .bc-frame {
+    border-color: var(--danger);
+    box-shadow: 0 0 0 2px var(--danger), 0 0 20px 2px color-mix(in srgb, var(--danger) 55%, transparent);
+  }
+  /* The instance whose effect raised the pending decision — a cyan ring + soft pulse so the
+     player spots which copy is firing (the modal also names its board slot). The base layer caps
+     animation under prefers-reduced-motion, so the ring stays but the pulse stills. */
+  .board-card.is-firing .bc-frame {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px var(--accent), 0 0 22px 3px color-mix(in srgb, var(--accent) 60%, transparent);
+    animation: bc-firing 1.1s ease-in-out infinite;
+  }
+  @keyframes bc-firing {
+    0%,
+    100% {
+      box-shadow: 0 0 0 2px var(--accent), 0 0 16px 2px color-mix(in srgb, var(--accent) 45%, transparent);
+    }
+    50% {
+      box-shadow: 0 0 0 3px var(--accent), 0 0 26px 5px color-mix(in srgb, var(--accent) 72%, transparent);
+    }
+  }
+  .board-card.is-noattack .bc-frame::after {
+    content: "";
+    @apply pointer-events-none absolute;
+    inset: -1.5px;
+    z-index: 2;
+    border-radius: inherit;
+    background: color-mix(in srgb, var(--bg) 68%, transparent);
+  }
+
+  /* object-fit comes from CardImg's `cover` prop; this only places + positions the art. */
+  .bc-art {
+    @apply absolute inset-0 h-full w-full;
+    object-position: 50% 22%;
+  }
+  .bc-scrim {
+    @apply pointer-events-none absolute inset-0;
+    background: linear-gradient(180deg, rgba(6, 10, 18, 0.42) 0%, transparent 22%, transparent 64%, rgba(6, 10, 18, 0.82) 100%);
+  }
+
+  .bc-lv {
+    @apply absolute left-0.5 top-0.5 flex items-baseline gap-px rounded px-1;
+    z-index: 2;
+    background: color-mix(in srgb, var(--bg) 80%, transparent);
+    border: 1px solid color-mix(in srgb, var(--bc-accent) 55%, #fff);
+  }
+  .bc-lv-label {
+    @apply text-[9px] font-extrabold text-fg-muted;
+  }
+  .bc-lv-num {
+    @apply font-mono text-[11px] font-black leading-none text-fg;
+  }
+
+  .bc-dp {
+    @apply absolute inset-x-0.5 bottom-0.5 flex items-baseline justify-center gap-0.5;
+    z-index: 2;
+  }
+  .bc-dp-num {
+    /* tabular-nums: the count-up roll must not jitter the badge width per frame. */
+    @apply font-mono text-[13px] font-black leading-none tabular-nums;
+    letter-spacing: -0.04em;
+    background-image: var(--dp-fill, linear-gradient(90deg, #eaf2ff, #eaf2ff));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.95));
+  }
+  .bc-badge {
+    @apply absolute grid place-items-center rounded-sm px-0.5 font-mono text-[9px] font-extrabold;
+    min-width: 14px;
+    height: 14px;
+  }
+  .bc-badge-evo {
+    @apply right-0.5 top-0.5 bg-accent-fill text-bg;
+    z-index: 3;
+  }
+  /* "Can't do X" restrictions (can't suspend/attack/…): a lock so the player understands
+     why dragging this card does nothing, instead of discovering it by dead drags. */
+  /* LEFT edge: the right column below the link badge is the only place the
+     "can activate" marker fits, and this badge had it. Bottom-left is otherwise empty —
+     `.bc-lv` sits at the TOP-left and `.bc-dp` is below this. */
+  .bc-badge-restrict {
+    @apply bottom-4 left-0.5 flex items-center gap-px bg-warning-fill text-bg;
+    z-index: 3;
+  }
+  .bc-lock-icon {
+    @apply block h-[9px] w-[9px] flex-none;
+  }
+  .bc-badge-link {
+    @apply flex items-center gap-px bg-accent-2-fill text-bg;
+    z-index: 4;
+    right: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 1.5px solid color-mix(in srgb, var(--bg) 55%, var(--accent-2));
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+  }
+  .bc-link-icon {
+    @apply block h-[11px] w-[11px] flex-none;
+  }
+
+  /* ===== HAND-FACE CARD (`.dc-card`) — Lv badge + play-cost / digivolve-cost circles + colour glow. ===== */
+  .dc-card {
+    @apply relative cursor-pointer rounded-lg;
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+    width: var(--card-w, 3.5rem);
+    aspect-ratio: var(--card-ar, 5 / 7);
+    --glow: var(--accent);
+  }
+  .dc-card::after {
+    content: "";
+    @apply pointer-events-none absolute rounded-lg;
+    inset: -3px;
+    padding: 3px;
+    background: linear-gradient(160deg, var(--glow), color-mix(in srgb, var(--glow) 40%, #fff) 50%, var(--glow));
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.18s ease;
+  }
+  .dc-card.is-active::after,
+  .dc-card:hover::after,
+  .dc-card:focus-within::after {
+    opacity: 1;
+    box-shadow: 0 0 22px 2px color-mix(in srgb, var(--glow) 55%, transparent);
+  }
+  .dc-art {
+    @apply absolute inset-0 h-full w-full overflow-hidden rounded-lg;
+    object-position: 50% 20%;
+  }
+  .dc-overlay {
+    @apply pointer-events-none absolute inset-0;
+  }
+  /* Darkening gradient for label legibility — the explicit FLOOR of the overlay (z-0). The cost /
+     Lv / evo badges below set z-[1] so they always render ABOVE it and never get dimmed. */
+  .dc-scrim {
+    @apply absolute inset-0 z-0 rounded-lg;
+    background: linear-gradient(180deg, rgba(6, 10, 18, 0.32) 0%, transparent 28%, transparent 70%, rgba(6, 10, 18, 0.7) 100%);
+  }
+  .dc-lv {
+    @apply absolute z-[1] flex items-baseline gap-px rounded-md px-1.5 py-0.5 text-fg;
+    top: -6px;
+    right: -6px;
+    background: linear-gradient(180deg, color-mix(in srgb, var(--surface-raised) 96%, transparent), color-mix(in srgb, var(--bg) 96%, transparent));
+    border: 1.5px solid color-mix(in srgb, var(--glow) 70%, #fff);
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.55);
+  }
+  .dc-lv-label {
+    @apply text-[8px] font-extrabold opacity-80;
+  }
+  .dc-lv-num {
+    @apply font-mono text-[13px] font-black leading-none;
+  }
+
+  /* ===== HAND COST / DIGIVOLVE-COST CIRCLES (ver2 card face) =====
+     Colour identity comes from the per-card theme vars (`--c1`/`--c2`/`--ink` for the play-cost
+     bubble, `--evo-fill` for the digivolve ring) set on `.dc-card`. The white rims + dark shadows
+     + dark digit bubble are cinematic effect-internals (same stance as `.dc-scrim`/`.dc-lv`), not
+     themeable surface colours; numbers are mono like every other HUD value. */
+  .dc-cost {
+    @apply absolute z-[1] grid place-items-center rounded-full;
+    top: -6px;
+    left: -6px;
+    width: 27px;
+    height: 27px;
+    background: radial-gradient(circle at 34% 28%, var(--c1), var(--c2));
+    color: var(--ink);
+    border: 2px solid rgba(255, 255, 255, 0.95);
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.55), inset 0 2px 3px rgba(255, 255, 255, 0.5), inset 0 -2px 4px rgba(0, 0, 0, 0.32);
+  }
+  .dc-cost-num {
+    @apply font-mono text-[14px] font-black leading-none tabular-nums;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  }
+  /* "This one is reached by TAPPING, not dragging." The legal-play ring means "this card can
+     act"; for a `[Hand][Main]` activation there is no drag target at all, so dragging it does
+     nothing and reports nothing. Bottom-right is the one corner the cost / Lv / digivolve badges
+     leave free. Pulses like `.egg-tap`/`.stack-tap` — one look for "there is something here". */
+  /* z-2, NOT the z-1 the hand card's other badges use: on a board card `.bc-frame` is also z-1
+     and comes later in DOM order, so a tie let the whole card frame — artwork included — paint
+     over the badge. The frame is its own stacking context, so 2 clears all of it. */
+  .dc-tap {
+    @apply absolute z-[2] grid place-items-center rounded-full leading-none text-accent-text;
+    bottom: -5px;
+    right: -5px;
+    width: 20px;
+    height: 20px;
+    background: color-mix(in srgb, var(--bg) 82%, transparent);
+    border: 1.5px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+    animation: egg-tap-pulse 1.6s ease-in-out infinite;
+  }
+  /* Inside a clipping container (`.card-tile` is overflow-hidden so the art crops), the badge has
+     to sit WITHIN the box — the overhang that reads well on a free-standing card loses 4px on
+     two sides here. */
+  .dc-tap--inset {
+    bottom: 3px;
+    right: 3px;
+  }
+  /* A BOARD card cannot use the bottom-right corner: `.bc-dp` owns the whole bottom band and its
+     centred number reaches within ~6px of the edge at the 56px floor, so the badge covered the
+     last digits (measured, not guessed). Every other side is furniture too — `.bc-lv`
+     top-left, `.bc-badge-evo` top-right, `.bc-badge-link` mid-right,
+     `.bc-badge-restrict` just above the DP. Mid-LEFT is the one position free unconditionally.
+     Outside `.bc-rot`, so a suspended card's badge stays put and upright. */
+  .dc-tap--board {
+    bottom: auto;
+    left: auto;
+    top: 50%;
+    right: -7px;
+    /* Below `.bc-badge-link` (same edge, centred on 50%), above `.bc-dp`. 16px, not the 20px a
+       free-standing hand card uses: even with `.bc-badge-restrict` moved to the left edge, the
+       gap between the link badge and the DP readout is only ~16px at the 56px card floor. */
+    transform: translateY(7px);
+    width: 15px;
+    height: 15px;
+  }
+  .dc-evo {
+    @apply absolute z-[1] grid place-items-center;
+    top: 25px;
+    left: -3px;
+  }
+  /* The coloured ring; `--evo-fill` is a single-colour radial or a multi-colour conic (cardColors). */
+  .dc-evo-num {
+    @apply relative grid h-6 w-6 place-items-center rounded-full;
+    background: var(--evo-fill);
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.95), 0 2px 7px rgba(0, 0, 0, 0.55);
+  }
+  .dc-evo-digit {
+    @apply relative z-[1] grid h-4 w-4 place-items-center rounded-full font-mono text-[11px] font-black leading-none tabular-nums text-white;
+    background: radial-gradient(circle at 34% 30%, #2a3346, #0c1320);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.55), 0 0 0 1.5px rgba(255, 255, 255, 0.25);
+  }
+
+  /* ===== SECURITY STACK (stacked card backs) — face-down cards are count only (§13);
+     a FACE-UP card (public, §3-1-3) shows its face via .security-card--faceup ===== */
+  .security {
+    @apply relative;
+    width: var(--sec-w, 2.75rem);
+    /* Height fits the rendered stack: base card + one offset per extra slot. `--sec-slots`
+       (default 5) grows when a face-up card sits below the 5-back cap (SecurityStack). */
+    height: calc(var(--sec-h, 3.85rem) + (var(--sec-slots, 5) - 1) * var(--sec-off, 8px));
+  }
+  .security-card {
+    @apply absolute left-0 rounded-md;
+    top: calc(var(--i) * var(--sec-off, 8px));
+    width: 100%;
+    height: var(--sec-h, 3.85rem);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  }
+  /* A face-up security card: the card face replaces the HUD back; the accent ring marks it
+     as public/active (the title text names it — colour is not the only signal). */
+  .security-card--faceup {
+    @apply overflow-hidden;
+    border: 1.5px solid var(--accent);
+    background: var(--surface);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5),
+      0 0 10px 1px color-mix(in srgb, var(--accent) 45%, transparent);
+  }
+  .security--you .security-card {
+    border-color: color-mix(in srgb, var(--you) 30%, var(--border-strong));
+  }
+  .security--opp .security-card {
+    border-color: color-mix(in srgb, var(--opp) 30%, var(--border-strong));
+    /* The board is mirrored for the opponent, but this pile was not: stacking downward from the
+       top edge on BOTH halves puts the player's own top card nearest the centre line and the
+       opponent's furthest from it. A card leaving their security therefore came off the back of
+       the pile. Grow theirs upward instead, so both piles face the middle of the table — which is
+       also where the anchor (`--i: 0`, the top card) then sits. */
+    top: auto;
+    bottom: calc(var(--i) * var(--sec-off, 8px));
+  }
+  /* Outranks the faction tint above (same 0,2,0 specificity, later in source). */
+  .security .security-card--faceup {
+    border-color: var(--accent);
+  }
+  .security.is-attackable .security-card {
+    border-color: var(--danger);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5), 0 0 0 1.5px var(--danger),
+      0 0 16px 1px color-mix(in srgb, var(--danger) 55%, transparent);
+  }
+  .security-count {
+    @apply absolute left-1/2 grid place-items-center rounded-md px-2 font-mono font-black text-fg;
+    z-index: 5;
+    bottom: calc(var(--sec-h, 3.85rem) / 2);
+    transform: translate(-50%, 50%);
+    font-size: clamp(15px, 2vh, 22px);
+    background: color-mix(in srgb, var(--bg) 72%, transparent);
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+  }
+
+  /* ===== ZONE STACKS (deck / egg / trash) ===== */
+  .zone-stack {
+    @apply relative grid place-items-center rounded-md border-[1.5px] border-border-strong;
+    width: var(--bc-w, 4rem);
+    aspect-ratio: var(--card-ar, 5 / 7);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5), inset 2px -2px 0 rgba(0, 0, 0, 0.3);
+  }
+  .zone-stack--egg {
+    border-color: color-mix(in srgb, var(--accent-2) 50%, var(--border-strong));
+    background-image: url(../../assets/Digi-Egg-Card-Back.webp);
+    background-size: cover;
+    background-position: center;
+  }
+  /* Tap-to-hatch egg deck during the breeding phase. */
+  .zone-stack.is-clickable {
+    @apply cursor-pointer transition-transform;
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+  }
+  .zone-stack.is-clickable:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: 0 9px 20px rgba(0, 0, 0, 0.55), 0 0 16px -2px var(--accent);
+  }
+  .zone-stack.is-clickable:disabled {
+    @apply cursor-default opacity-50;
+  }
+  /* "There is something to do in this pile" — the hatch prompt on the egg deck, and the
+     `{Trash}[Main]` prompt on the trash. One look for one meaning. */
+  .egg-tap,
+  .stack-tap {
+    @apply absolute bottom-1 text-[10px] font-extrabold uppercase tracking-wider text-accent-text;
+    animation: egg-tap-pulse 1.6s ease-in-out infinite;
+  }
+  /* The pile badge is the SAME glyph as a hand card's `.dc-tap`, not a word: "there is a tap
+     action here, open it". A phrase does not fit — English "Can activate" is 26px wider than the
+     64px pile and would either wrap or collide with the deck beside it — and no short English
+     word is both accurate and non-imperative (the egg's "Hatch" works because the tap really
+     does hatch; this tap only opens a list). The words live in the button's accessible name. */
+  .stack-tap {
+    @apply grid place-items-center rounded-full normal-case leading-none tracking-normal text-accent-text;
+    bottom: -5px;
+    right: -5px;
+    width: 20px;
+    height: 20px;
+    background: color-mix(in srgb, var(--bg) 82%, transparent);
+    border: 1.5px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  }
+  @keyframes egg-tap-pulse {
+    0%,
+    100% {
+      opacity: 0.35;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+  .zone-stack--trash {
+    border-color: color-mix(in srgb, var(--danger) 50%, var(--border-strong));
+  }
+  .zone-stack-count {
+    @apply rounded-md px-2 font-mono font-black text-fg;
+    font-size: clamp(14px, 1.8vh, 20px);
+    background: color-mix(in srgb, var(--bg) 62%, transparent);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+  }
+
+  /* ===== OPPONENT HAND ROW (top of board) ===== */
+  /* Centred to mirror `.player-hand`, and so this row's centre — what the "hand:opp" board
+     anchor reports — actually sits on the card backs, which is where a draw ghost must land. */
+  .opp-hand-row {
+    @apply flex min-w-0 items-center justify-center overflow-hidden;
+    min-width: var(--oh-w);
+    min-height: var(--oh-h);
+  }
+  .board-topline {
+    @apply flex flex-none items-center justify-center gap-2 overflow-hidden;
+    height: max(40px, calc(var(--oh-h) + 4px));
+  }
+  .declared-cards {
+    @apply flex min-w-0 items-center gap-2 overflow-x-auto text-sm;
+    max-width: 50%;
+    height: 40px;
+  }
+  .opp-hand {
+    @apply flex flex-row-reverse items-start justify-start gap-1.5 pt-1;
+  }
+  .opp-hand-card {
+    @apply flex-none rounded-md;
+    width: var(--oh-w, 2.25rem);
+    aspect-ratio: var(--card-ar, 5 / 7);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+  }
+
+  /* ===== HALF (a player's board area) — security+support | battle band | deck/trash ===== */
+  .half {
+    @apply grid items-center gap-4 rounded-xl border border-transparent px-3 py-1;
+    grid-template-columns: auto 1fr auto;
+  }
+  .half.is-turn {
+    border-color: color-mix(in srgb, var(--you) 45%, transparent);
+    box-shadow: inset 0 0 30px -10px color-mix(in srgb, var(--you) 50%, transparent);
+  }
+  .half--opp.is-turn {
+    border-color: color-mix(in srgb, var(--opp) 45%, transparent);
+    box-shadow: inset 0 0 30px -10px color-mix(in srgb, var(--opp) 50%, transparent);
+  }
+  .col {
+    @apply flex min-w-0;
+  }
+  .col--left {
+    @apply flex-row items-start gap-3;
+  }
+  .col--centre {
+    @apply min-w-0 flex-col;
+  }
+  .col--right {
+    @apply flex-col items-end justify-center gap-3;
+  }
+  .sec-col {
+    @apply flex flex-col items-center gap-2;
+  }
+
+  /* left support stack: Option·Delay over Egg Deck + Breeding */
+  .left-stack {
+    @apply flex flex-col items-stretch gap-2;
+    width: calc(var(--bc-w, 4rem) * 2 + 31px);
+  }
+  .option-zone,
+  .egg-zone {
+    @apply rounded-lg border border-border-strong px-2.5 py-1.5;
+    background: color-mix(in srgb, var(--bg) 32%, transparent);
+  }
+  .option-zone {
+    @apply relative flex flex-col gap-1;
+  }
+  /* Like .option-zone: a left-aligned label header (Breeding) sitting over a row of piles. */
+  .egg-zone {
+    @apply flex flex-col gap-1;
+  }
+  /* The piles row: egg deck + breeding card, bottom-aligned so they share a baseline. */
+  .egg-row {
+    @apply flex flex-row items-end gap-2.5;
+  }
+  .egg-pile {
+    @apply flex flex-col items-center gap-1;
+    width: var(--bc-w, 4rem);
+  }
+
+  /* ===== ZONE ROW (deck / trash) ===== */
+  .zone-row {
+    @apply flex flex-col items-end gap-1.5;
+  }
+
+  /* ===== BATTLE BAND: Digimon (top) over Tamer (bottom) ===== */
+  .battle-band {
+    @apply relative flex flex-col items-center gap-1.5 rounded-xl border border-border px-3;
+    /* No --bc-w override: Digimon / Tamer use the stage --bc-w, same size as the support zones.
+       No vertical padding either: each group--corner carries its own py-1.5 (matching .option-zone),
+       so the BATTLE / TAMER labels line up with the left-stack's DELAY label instead of sitting
+       lower by the band's own padding. */
+    background: color-mix(in srgb, var(--bg) 35%, transparent);
+  }
+  .band-bottom {
+    @apply relative flex items-start justify-center gap-4 self-stretch border-t border-border pt-2;
+  }
+  .band-bottom > .group {
+    @apply min-w-0 flex-1;
+  }
+
+  .group {
+    @apply flex flex-col items-center gap-1.5;
+  }
+  .group--corner {
+    /* Same box model as .option-zone (transparent border + matching padding/gap + an in-flow label
+       header over the group-row), so the Digimon / Tamer slot is exactly as tall as the Delay zone.
+       Transparent border keeps the height parity (border-box) without drawing a second frame. */
+    @apply relative items-stretch gap-1 self-stretch rounded-lg border border-transparent px-2.5 py-1.5;
+  }
+  .group-label {
+    @apply whitespace-nowrap text-[10px] font-bold uppercase tracking-wider text-fg-muted;
+  }
+  .group-label--corner {
+    /* In-flow header (was an absolute corner overlay) — same placement as .option-zone's label. */
+    @apply pointer-events-none m-0;
+  }
+  .arrival-layout {
+    @apply invisible pointer-events-none absolute inset-0 flex flex-col justify-end;
+    padding: inherit;
+  }
+  .group-row {
+    @apply flex flex-wrap items-start justify-center gap-3;
+    /* Reserve a card's 5:7 height from --bc-w so an empty row matches a populated one. */
+    min-height: calc(var(--bc-w, 4rem) * 7 / 5);
+  }
+  /* When a lane's cards overflow its width, `useFitRow` adds `is-overlap` and a negative `--lap`
+     margin: the row stops wrapping and fans the cards into one line, each later card pulled left
+     over the previous one (overlap from the RIGHT, so every card's top-left Lv badge stays visible).
+     Replaces the plain flex-wrap fallback that left tall multi-row lanes clipping off-board. */
+  /* gap-0: the `--lap` pitch from useFitRow is computed gap-free, so the row's own gap must be 0
+     in overlap mode — otherwise each card sits 12px (the gap-3 default) further right and the lane
+     overflows by (n-1)*12px (clipped by `.stage`, but the last cards get cut). */
+  /* Shared by the board zones (`.group-row`) and the player's hand (`.player-hand`): `useFitRow`
+     toggles `is-overlap` + sets `--lap` so a crowded row fans into one overlapping line. */
+  .group-row.is-overlap,
+  .player-hand.is-overlap {
+    @apply flex-nowrap gap-0;
+  }
+  .group-row.is-overlap > * + *,
+  .player-hand.is-overlap > * + * {
+    margin-left: var(--lap, 0px);
+  }
+  /* play/move drop hint: the whole Digimon area lights up */
+  .group.is-playzone {
+    border-radius: 14px;
+    outline: 2px dashed var(--accent);
+    outline-offset: -2px;
+    background: color-mix(in srgb, var(--accent) 9%, transparent);
+    box-shadow: inset 0 0 26px 2px color-mix(in srgb, var(--accent) 22%, transparent);
+  }
+  .slot-empty {
+    @apply flex-none rounded-md;
+    width: var(--bc-w, 4rem);
+    /* aspect-ratio (not a baked height) keeps the empty slot at card 5:7. */
+    aspect-ratio: var(--card-ar, 5 / 7);
+    border: 1.5px dashed var(--border-strong);
+    background: repeating-linear-gradient(45deg, color-mix(in srgb, var(--border) 18%, transparent) 0 8px, transparent 8px 16px);
+  }
+
+  /* ===== OPPONENT MIRROR: flip the opp half so it faces the centre (cards stay upright) ===== */
+  .half--opp .battle-band {
+    flex-direction: column-reverse;
+  }
+  .half--opp .left-stack {
+    flex-direction: column-reverse;
+  }
+  .half--opp .band-bottom {
+    @apply border-b border-t-0 pb-2 pt-0;
+  }
+  .half--opp .col--right {
+    order: -1;
+    align-items: flex-start;
+  }
+  .half--opp .col--left {
+    order: 1;
+    flex-direction: row-reverse;
+    align-items: flex-end;
+  }
+  .half--opp .sec-col {
+    flex-direction: column-reverse;
+  }
+
+  /* ===== CENTRE BAR (hud-status · memory · controls) =====
+     ONE row at every width. The three blocks need 864px in zh-Hant with one button and 1157px in
+     English with two, so a breakpoint can only ever guess; `useBarFitScale` measures instead and
+     zooms the row down when it does not fit. The box keeps its full width and its border — only
+     the content inside is scaled, and the box's height follows it (set by the hook), so a zoomed
+     bar costs less vertical space rather than leaving dead space behind.
+     Equal side tracks keep the gauge at the board centre even when either side's controls change
+     width; the hook pins `__fit` to a width derived from the WIDER side so that still holds once
+     the row is no longer stretched by the board. */
+  .centre-bar {
+    @apply flex items-center justify-center overflow-hidden rounded-lg border border-border-strong px-3 py-1.5;
+    background: linear-gradient(180deg, color-mix(in srgb, var(--surface-raised) 70%, transparent), color-mix(in srgb, var(--surface) 70%, transparent));
+  }
+  .centre-bar__fit {
+    @apply grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-x-3;
+    /* flex:none — as a flex item this would otherwise be SHRUNK back to the bar's width, and the
+       "natural width" the hook measures would just be the box it is trying to escape. */
+    flex: none;
+    /* `width` and `--bar-scale` are written by useBarFitScale; both default to the unscaled row. */
+    width: 100%;
+    transform: scale(var(--bar-scale, 1));
+    /* No transition: the scale changes on resize, and easing it reads as the bar breathing. */
+    transform-origin: center center;
+  }
+  .hud-status {
+    @apply flex flex-row flex-wrap items-center justify-start gap-x-1.5 gap-y-1;
+  }
+  .hud-status-row {
+    @apply flex items-center gap-1.5 whitespace-nowrap rounded-md border border-transparent px-2 py-1;
+    transition: background 0.18s, border-color 0.18s;
+  }
+  /* Name stays high-contrast text-fg. Whose-turn is conveyed without relying on hue: the active
+     row gets a coloured bg + border glow AND the inactive row drops to opacity-70 (see below). */
+  .hud-side-name {
+    @apply text-[13px] font-bold text-fg;
+  }
+  .hud-dot {
+    @apply h-2 w-2 flex-none rounded-full bg-border-strong;
+  }
+  .hud-status-row--opp.is-active--opp .hud-dot {
+    background: var(--opp);
+    box-shadow: 0 0 8px 1px color-mix(in srgb, var(--opp) 70%, transparent);
+  }
+  .hud-status-row--you.is-active--you .hud-dot {
+    background: var(--you);
+    box-shadow: 0 0 8px 1px color-mix(in srgb, var(--you) 70%, transparent);
+  }
+  .hud-hand {
+    @apply font-mono text-xs text-fg-muted;
+  }
+  .hud-status-row.is-active--opp {
+    background: color-mix(in srgb, var(--opp) 14%, transparent);
+    border-color: color-mix(in srgb, var(--opp) 55%, transparent);
+    box-shadow: 0 0 14px -3px color-mix(in srgb, var(--opp) 60%, transparent);
+  }
+  .hud-status-row.is-active--you {
+    background: color-mix(in srgb, var(--you) 14%, transparent);
+    border-color: color-mix(in srgb, var(--you) 55%, transparent);
+    box-shadow: 0 0 14px -3px color-mix(in srgb, var(--you) 60%, transparent);
+  }
+  .hud-status-row:not(.is-active--opp):not(.is-active--you) {
+    @apply opacity-70;
+  }
+  .phase-label {
+    @apply flex items-baseline gap-1.5 whitespace-nowrap text-[13px] font-bold tracking-wide;
+  }
+  .phase-name {
+    @apply text-fg;
+  }
+  .phase-turn {
+    @apply text-[11px] font-semibold tabular-nums text-fg-muted;
+  }
+  .centre-controls {
+    /* Gameplay state may add the replay skip button beside End turn. Keep desktop HUD controls
+       on one line: a transient wrap changes the stage height and makes the memory gauge jump. */
+    @apply flex flex-nowrap items-center justify-end gap-2;
+  }
+  .hud-btn {
+    @apply whitespace-nowrap rounded-md border border-border-strong bg-transparent px-3.5 py-2 text-[13px] font-semibold text-fg-muted;
+    @apply transition-colors hover:bg-surface-raised hover:text-fg;
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+  }
+  .hud-btn--accent {
+    @apply border-accent bg-accent font-bold text-bg hover:bg-accent-strong hover:text-bg;
+  }
+  /* "This is your only move" attention beat (skip breeding with nothing else to do):
+     a scale bounce + strong glow — transform only, so the centre bar never reflows. */
+  .hud-btn--pulse {
+    animation: hud-btn-attention 1.1s ease-in-out infinite;
+  }
+  @keyframes hud-btn-attention {
+    0%,
+    100% {
+      transform: scale(1);
+      box-shadow: 0 0 0 0 transparent;
+    }
+    50% {
+      transform: scale(1.1);
+      box-shadow: 0 0 18px 4px color-mix(in srgb, var(--accent) 75%, transparent);
+    }
+  }
+
+  /* "Still working" note (modal + centre bar) while a step is in flight. Fades in only
+     after 0.4s so fast round-trips never flash it. */
+  .resolving-note {
+    @apply flex min-w-0 items-center gap-1.5 text-xs font-semibold text-fg-muted;
+    /* One line, always: the centre bar must never grow a second row (put the
+       longer online status hints here) — squeeze ellipsizes instead of wrapping. */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    opacity: 0;
+    animation: resolving-note-in 0.2s ease 0.4s forwards;
+  }
+  @keyframes resolving-note-in {
+    to {
+      opacity: 1;
+    }
+  }
+  /* ===== PLAYER HAND (flat row, hover lift) ===== */
+  .player-hand {
+    /* flex-none: the hand keeps its full natural height as the last `.stage` child — the elastic
+       `.board-region` above shrinks instead, so the hand is never clipped by `.stage`'s overflow. */
+    @apply flex flex-none items-end justify-center pt-1.5;
+    gap: clamp(8px, 1vw, 16px);
+  }
+  .hand-slot {
+    @apply relative select-none;
+    -webkit-touch-callout: none;
+    /* The hover lift rides the standalone `translate` axis so it can keep its easing without
+       ever touching `transform` — that axis belongs to dnd-kit (sort displacement / drag), and
+       a transition on it would re-animate the inline-transform CLEAR at drag end (the released
+       card sliding in from its old slot). Splitting the axes restores the pre-sortable eased
+       lift AND the instant sortable placement at once. */
+    transition: translate 0.18s ease;
+    transform-origin: bottom center;
+    touch-action: none;
+  }
+  /* Only neighbouring cards animate while sortable is actively making room. Once the pointer is
+     released, the moved card must render at its final slot without replaying a left-to-right
+     transform from its old position. */
+  .hand-slot.is-sorting:not(.is-dragging) {
+    transition: transform 0.18s ease;
+  }
+  /* The official DragOverlay owns the one visible drag body. Keep the sortable source in-flow as
+     its placeholder so neighbours can slide into position without showing a duplicate card. */
+  .hand-slot.is-dragging {
+    opacity: 0;
+  }
+  .hand-drag-overlay {
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    transition: none;
+  }
+  /* `.is-lifted`, NOT `:hover` — :hover re-matches with zero mouse movement when a sort drop
+     lands the card under the stationary cursor, so the released card bounced up the instant it
+     settled. The lift class arms only on a real mouseenter (HandFan state).
+     `:not(:active)` — see .board-card: the lift must vanish on press so dnd-kit's activation
+     measurement sees the resting rect, or the whole drag rides 14px off the cursor.
+     `:not(.is-dropped)` — a card being handed off to the board is not hoverable furniture, and
+     this rule's specificity beat the pin's: the released card wore the hover lift instead of
+     its drop offset, since the pointer was still over it at the instant of release. */
+  .hand-slot.is-lifted:not(.is-dragging):not(.is-dropped):not(:active) {
+    translate: 0 -14px;
+    z-index: 20;
+  }
+  /* Clean-reveal draw (#2): a just-drawn card is invisible while its draw ghost flies in — the
+     ghost IS the reveal, so the real face-up card must not sit in the slot under it. It settles
+     opaque on the slot then hands off (no opacity transition here, so the swap is seamless). */
+  .hand-slot.is-drawing {
+    opacity: 0;
+    pointer-events: none;
+  }
+  /* Released over a legal target: the card sits ON that target from pointerup until the play
+     resolves. Without this dnd-kit clears its drag transform on pointerup and the card snaps back
+     into the hand for the action's ~100ms round trip, so a drop read as "nothing happened, then
+     it flew away by itself". Lifted above the board so it reads as a card in hand-off, and inert
+     so it can't be grabbed again mid-flight. */
+  .hand-slot.is-dropped {
+    transform: translate3d(var(--pin-x, 0), var(--pin-y, 0), 0);
+    /* NO transition: the pin must be AT the release point on the very first frame — animated,
+       the card crept toward it and then vanished, so the hold read as no hold at all. The hold
+       lasts the action's WHOLE round trip (a bot drive runs inside the same request, so a
+       hard/expert turn holds for seconds, not milliseconds). */
+    transition: none;
+    z-index: 40;
+    pointer-events: none;
+  }
+  /* One action at a time: while a submitted action is in flight, a card the engine still lists
+     as legal cannot be lifted. Without this it kept `cursor-grab` AND `active:cursor-grabbing`,
+     so pressing it showed the "you've grabbed it" cursor and then nothing moved — the strongest
+     possible false affordance, and against a hard/expert bot the wait is seconds, not a blink.
+     The legal-play highlight (`.is-active`) deliberately STAYS: the card is still playable, just
+     not this instant. `:not(.is-dropped)` — the pinned card is the animation's subject and is
+     already inert, so it must not dim with the rest.
+     The hand slot's grab cursor is a Tailwind UTILITY (utilities outrank the components layer
+     whatever the specificity), so HandFan swaps it in the markup instead; a board card's comes
+     from `.board-card.is-attacker` in THIS layer, so the extra class is enough to win here. */
+  .hand-slot.is-busy:not(.is-dropped):not(.is-drawing):not(.is-dragging),
+  .board-card.is-attacker.is-busy:not(.is-presentation-hidden) {
+    opacity: 0.6;
+  }
+  .board-card.is-attacker.is-busy,
+  .board-card.is-attacker.is-busy:active {
+    cursor: default;
+  }
+
+  /* The expanded fallback-action list keeps ONE height whatever the action count: the
+     count swings 0→N exactly when a turn/cut-in lands, and a fluid content height re-fired
+     the whole-table fit-scale (wave 5). Overflowing actions scroll inside. */
+  .fallback-body {
+    @apply flex flex-wrap content-start gap-2 overflow-y-auto;
+    height: 84px;
+  }
+  /* The panel is PORTALLED to <body> and positioned against the bar's measured box.
+     Opening it must cost the stage no height — in the flow it grew the stage ~92px while the
+     fit-scale (which only watches the board box) stayed put, pushing the whole panel, scrollbar
+     included, off the bottom of the viewport. Fixed + out of flow, the board never moves.
+     `max-height` lets a long list grow up to a readable cap and then scroll inside. */
+  .fallback-panel {
+    @apply rounded-md border border-border-strong bg-surface p-2 shadow-lg;
+    position: fixed;
+    left: var(--fb-left, 0);
+    bottom: var(--fb-bottom, 0);
+    width: var(--fb-width, auto);
+    max-width: calc(100vw - 16px);
+    /* Above the board and its pinned drag cards (z 40), below the cut-in cinematic (z 58). */
+    z-index: 50;
+  }
+  .fallback-panel .fallback-body {
+    height: auto;
+    max-height: min(40vh, 320px);
+  }
+  .fallback-panel:focus-visible {
+    @apply ring-2 ring-accent;
+  }
+  /* Stands in for the disclosure triangle a native <summary> drew for free. */
+  .fallback-caret {
+    width: 0;
+    height: 0;
+    border-top: 4px solid transparent;
+    border-bottom: 4px solid transparent;
+    border-left: 5px solid currentColor;
+    transition: transform 150ms ease;
+  }
+  .fallback-caret.is-open {
+    transform: rotate(90deg);
+  }
+
+  /* ===== RESPONSIVE (all `board` queries resolve against the ONE container, `.board-fit`;
+     `.board-region` is no longer a container — see its comment above) ========================
+     Card sizes track both board axes. These queries tighten gaps and wrap the hand on narrow
+     boards while the centre HUD fits its row and the cards keep their aspect ratio. */
+  @container board (max-width: 1024px) {
+    /* The bar no longer stacks here — `useBarFitScale` keeps it one row by zooming it. What is
+       left is the vertical tightening the narrow board still wants. */
+    .centre-bar {
+      padding-top: 0.25rem;
+      padding-bottom: 0.25rem;
+    }
+    .col--left {
+      gap: 0.5rem;
+    }
+    .memory {
+      gap: 0.5rem;
+    }
+  }
+
+  @container board (max-width: 560px) {
+    .memory-readout {
+      min-width: 44px;
+    }
+    /* The hand wraps instead of overflowing once cards no longer fit on one row. */
+    .player-hand {
+      flex-wrap: wrap;
+      gap: clamp(4px, 1.5cqw, 12px);
+      padding-top: 0;
+    }
+    /* Tighter half so the three columns still fit a phone-width board. */
+    .half {
+      gap: 0.5rem;
+      padding: 0.375rem 0.5rem;
+    }
+    .egg-zone {
+      gap: 0.5rem;
+      padding: 0.375rem 0.5rem;
+    }
+    .option-zone {
+      padding: 0.25rem 0.5rem;
+    }
+  }
+
+  @container board (max-width: 400px) {
+    .memory {
+      gap: 0.375rem;
+    }
+  }
+}

@@ -1,0 +1,29 @@
+# Local collaboration and generated files
+/.scratch/
+.agents/
+.codex/
+.claude/
+.cursor/
+AGENTS.md
+CLAUDE.md
+.github/copilot-instructions.md
+.DS_Store
+__pycache__/
+node_modules/
+/web/dist/
+/target/
+/gate-*.log
+/gate-*.exit
+
+# Local configuration and runtime data
+.env
+.env.*
+!.env.example
+/.aws/
+/storage/*
+!/storage/cards.jsonl
+.account-erasures/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfplan.json

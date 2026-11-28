@@ -1,0 +1,62 @@
+name: Project CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  pull-request:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - run: |
+          git diff --check HEAD^1 HEAD
+          python3 scripts/check-docs.py
+          cargo fmt --all --check
+
+  accepted-build:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      VITE_API_URL: ${{ vars.DIGINEXUS_API_URL || '' }}
+      VITE_DONATE_URL: https://ko-fi.com/j50301m
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Determine checks for the push
+        id: scope
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          scope=$(python3 scripts/check-scope.py --ci --base "$PUSH_BEFORE")
+          echo "scope=$scope" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        if: steps.scope.outputs.scope != 'docs'
+        with:
+          node-version: '22.21.1'
+          package-manager-cache: false
+      - name: Install locked dependencies
+        if: steps.scope.outputs.scope != 'docs'
+        run: npm ci --prefix web
+      - name: Run quick checks
+        env:
+          CHECK_SCOPE: ${{ steps.scope.outputs.scope }}
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          case "$CHECK_SCOPE" in
+            docs|frontend) ./scripts/check.sh --scope "$CHECK_SCOPE" --base "$PUSH_BEFORE" ;;
+            quick) ./scripts/check.sh --ci-quick ;;
+            *) echo "::error::Unknown CI check scope."; exit 1 ;;
+          esac

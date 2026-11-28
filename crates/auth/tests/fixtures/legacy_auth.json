@@ -1,0 +1,37 @@
+{
+  "display_name": "舊會員 Legacy",
+  "email": "legacy-621@fixture.invalid",
+  "exp": 4102444800,
+  "expired_reset": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDA2MjEiLCJleHAiOjB9.zfEnDspNhxc8RS4znREow1QBmzZDI4XsGZVixozvjXw",
+  "expired_session": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDA2MjEiLCJuYW1lIjoi6IiK5pyD5ZOhIExlZ2FjeSIsImV4cCI6MH0.n5X_rtuZZwUa_1Ab3bRkxJ11_RFNpHwwa4BEV1YvcSY",
+  "missing_exp_session": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoi6IiK5pyD5ZOhIExlZ2FjeSIsInN1YiI6IjAwMDAwMDAwLTAwMDAtNDAwMC04MDAwLTAwMDAwMDAwMDYyMSJ9.9SzwIhL_cQNiqqZZSEgaka5LZX4KQREsEJh1T-RCH1Y",
+  "passwords": [
+    {
+      "label": "old application default",
+      "password": "legacy-password-621",
+      "phc": "$argon2id$v=19$m=19456,t=2,p=1$QnvQkyjSKzqME0E5uISqOg$Gr4ydwfNh+em+PV/5Nig/KwHkP1eJgB70D+CGsjQLZw"
+    },
+    {
+      "label": "argon2id custom params",
+      "password": "八個繁體中文字密碼",
+      "phc": "$argon2id$v=19$m=1024,t=2,p=2$cHVibGljLW9sZC1zYWx0IQ$HFYEcWnM6fTzapl1Gg//HQ"
+    },
+    {
+      "label": "argon2i version19",
+      "password": "legacy-i-password",
+      "phc": "$argon2i$v=19$m=1024,t=2,p=1$cHVibGljLW9sZC1zYWx0IQ$wgbgN83eGxrZkU8hN9DvnTGrj9m4GLdX/rDUXcIkJhU"
+    },
+    {
+      "label": "argon2d version16",
+      "password": "legacy-d-password",
+      "phc": "$argon2d$v=16$m=1024,t=1,p=1$cHVibGljLW9sZC1zYWx0IQ$X/bVqQqu7rhjCLrzAZCHiDNffYwKuiJspXWFpCKRv8M"
+    }
+  ],
+  "reset_password": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDA2MjEiLCJleHAiOjQxMDI0NDQ4MDB9.Db_imL9T5Yo_jmF1ddoYikoMNHr-2nvTgLibkOMZYLs",
+  "secret": "public-compatibility-fixture-secret-621",
+  "session": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDA2MjEiLCJuYW1lIjoi6IiK5pyD5ZOhIExlZ2FjeSIsImV4cCI6NDEwMjQ0NDgwMH0.RkQ86nbIV0EPbpc1ewserKIVuTgonx4LVyc_Z1F4WAs",
+  "short_secret_session": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDA2MjEiLCJuYW1lIjoi6IiK5pyD5ZOhIExlZ2FjeSIsImV4cCI6NDEwMjQ0NDgwMH0.G4qQNisDr88oGKx7AkoaCHR8Ir9bIyBvTJgwFO9czRg",
+  "user_id": "00000000-0000-4000-8000-000000000621",
+  "verify_email": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDA2MjEiLCJleHAiOjQxMDI0NDQ4MDB9.WmYtd0tA1Tmw7HHVKujExCjPHScJZLnvxs8oQ3HIvvI",
+  "wrong_algorithm_session": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzM4NCJ9.eyJleHAiOjQxMDI0NDQ4MDAsIm5hbWUiOiLoiIrmnIPlk6EgTGVnYWN5Iiwic3ViIjoiMDAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwNjIxIn0.qRlWNLrARK76G6u93uR634pcWL-KblTm1AKMNU5H8Xo1dCWJoiLX8Ym0HmZGREZZ"
+}

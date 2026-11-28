@@ -1,0 +1,221 @@
+{
+  "origin": {
+    "deck_a": "DCGUVVNAIudggSBAwOLnYIEiAEOAxEBAwMDEgMCAQIPAwEBAYudggWDARkBAwUDA4udggaEAx0BAgQBEAQCBhmBARQMUmVwb3J0ZWQgbG9hZA",
+    "deck_b": "DCGURFNAIudgQKBAwKKjQGCAgsCDYudgQKEAxUBAwEDGQEDA4udgQaCAxkBAxwDi52BB4EBEQaLnYIBgQIVAo6hgQOCAhYEAgYZggMVBwETCJydCUIBBgADUmVwb3J0ZWQgbG9hZA",
+    "first": 1,
+    "seed": 17747138802678769696,
+    "manual_breeding_skip": true,
+    "playground": false
+  },
+  "inputs": [
+    {
+      "Resume": {
+        "Bool": true
+      }
+    },
+    {
+      "Resume": {
+        "Bool": true
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "player": 1,
+          "hand_idx": 0,
+          "target": 1
+        }
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "player": 1,
+          "hand_idx": 0,
+          "target": 1
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "player": 0,
+          "hand_idx": 4,
+          "target": 2
+        }
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "player": 0,
+          "hand_idx": 2,
+          "target": 2
+        }
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "player": 0,
+          "hand_idx": 0,
+          "target": 2
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Act": {
+        "Attack": {
+          "attacker": 1,
+          "target": "Player"
+        }
+      }
+    },
+    {
+      "Act": {
+        "PlayFromHand": {
+          "player": 1,
+          "idx": 0
+        }
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "player": 1,
+          "hand_idx": 1,
+          "target": 3
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Act": {
+        "Attack": {
+          "attacker": 2,
+          "target": "Player"
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Bool": true
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Indices": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Number": 0
+      }
+    },
+    {
+      "Resume": {
+        "Indices": []
+      }
+    },
+    {
+      "Resume": {
+        "Number": 1
+      }
+    },
+    {
+      "Act": {
+        "Attack": {
+          "attacker": 1,
+          "target": "Player"
+        }
+      }
+    },
+    {
+      "Act": {
+        "Attack": {
+          "attacker": 3,
+          "target": "Player"
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Indices": []
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "player": 1,
+          "hand_idx": 0,
+          "target": 4
+        }
+      }
+    },
+    {
+      "Act": {
+        "Digivolve": {
+          "player": 1,
+          "hand_idx": 0,
+          "target": 4
+        }
+      }
+    },
+    {
+      "Resume": {
+        "Optional": {
+          "Indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    }
+  ],
+  "counterexample": {
+    "input_index": 28,
+    "player": 1,
+    "declared_card": "BT16-025",
+    "public_hand_count": 9,
+    "selectable_hand_count": 8
+  }
+}

@@ -1,0 +1,328 @@
+/* ── chrome primitives ─────────────────────────────────────────────
+   The Digital World HUD identity for every non-battle surface: panels with
+   real elevation, inputs that only glow when focused, segmented controls,
+   and page/section headings with the HUD accent tick. Battle-specific frames
+   stay in battle-*.css — these are the shared chrome building blocks. */
+@layer components {
+  /* Page heading: accent tick + tight tracking. The tick is decoration, so it
+     rides a pseudo-element — no markup text involved. */
+  .page-title {
+    @apply flex items-center gap-2.5 text-xl font-bold tracking-tight;
+  }
+  .page-title::before {
+    content: "";
+    @apply h-5 w-1 flex-none rounded-full bg-accent;
+    box-shadow: 0 0 8px color-mix(in srgb, var(--accent) 60%, transparent);
+  }
+  /* Section heading: same language, one step down. */
+  .section-title {
+    @apply flex items-center gap-2 font-semibold;
+  }
+  .section-title::before {
+    content: "";
+    @apply h-3.5 w-1 flex-none rounded-full bg-accent;
+    box-shadow: 0 0 6px color-mix(in srgb, var(--accent) 60%, transparent);
+  }
+
+  /* Text input. Replaces the misused always-on `.focus-ring` on inputs: sunken
+     at rest, accent border + soft glow only WHILE focused (:focus, not
+     focus-visible — a text caret means you're editing, the glow is the state). */
+  .field {
+    @apply w-full rounded-md border border-border-strong bg-bg/50 px-3 py-2 text-sm text-fg;
+    @apply outline-none transition-[border-color,box-shadow] duration-150 placeholder:text-fg-subtle;
+    box-shadow: inset 0 1px 3px rgb(0 0 0 / 0.25);
+  }
+  .field:focus {
+    border-color: var(--accent);
+    box-shadow:
+      inset 0 1px 3px rgb(0 0 0 / 0.25),
+      0 0 0 1px var(--accent),
+      0 0 14px -4px color-mix(in srgb, var(--accent) 80%, transparent);
+  }
+  .field:disabled {
+    @apply opacity-50;
+  }
+  [data-theme="light"] .field {
+    background: var(--surface);
+    box-shadow: inset 0 1px 2px rgb(15 23 34 / 0.08);
+  }
+  [data-theme="light"] .field:focus {
+    box-shadow:
+      inset 0 1px 2px rgb(15 23 34 / 0.08),
+      0 0 0 1px var(--accent),
+      0 0 12px -4px color-mix(in srgb, var(--accent) 60%, transparent);
+  }
+
+  /* Segmented control (language picker, login/register tabs): one contained
+     rail, active option = raised tile + accent underline (never colour alone). */
+  .seg {
+    @apply flex gap-1 rounded-md border border-border bg-bg/40 p-1;
+  }
+  [data-theme="light"] .seg {
+    background: var(--surface-raised);
+  }
+  .seg__btn {
+    @apply relative min-h-10 flex-1 rounded px-2 py-1.5 text-sm font-medium text-fg-muted transition-colors;
+    @apply outline-none hover:text-fg focus-visible:ring-2 focus-visible:ring-accent;
+  }
+  .seg__btn.is-active {
+    @apply bg-surface-raised font-semibold text-fg;
+    box-shadow:
+      inset 0 0 0 1px var(--border-strong),
+      inset 0 1px 0 rgb(255 255 255 / 0.05);
+  }
+  [data-theme="light"] .seg__btn.is-active {
+    background: var(--surface);
+  }
+  .seg__btn.is-active::after {
+    content: "";
+    @apply absolute inset-x-2 bottom-1 h-0.5 rounded-full bg-accent;
+    box-shadow: 0 0 6px color-mix(in srgb, var(--accent) 70%, transparent);
+  }
+
+  /* Console: the hero panel (modals, dropdown, key banners). Top sheen +
+     depth + a whisper of accent glow, cyan corner ticks — the "HUD window". */
+  .console {
+    @apply relative rounded-lg border border-border-strong bg-surface;
+    background-image: linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--surface-raised) 70%, transparent),
+      transparent 40%
+    );
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.04),
+      0 16px 40px -16px rgb(0 0 0 / 0.55),
+      0 0 32px -10px color-mix(in srgb, var(--accent) 20%, transparent);
+  }
+  /* HUD corner brackets. Geometry matters: the bracket sits 1px OUTSIDE the
+     panel edge (over its 1px border) and carries the SAME radius as the panel
+     (rounded-lg), so its arc is concentric with the corner it traces — a
+     smaller radius reads as a mismatched sticker (user feedback, checkpoint). */
+  .console::before,
+  .console::after {
+    content: "";
+    @apply pointer-events-none absolute z-10 h-3.5 w-3.5;
+    /* Follows a border-colour override when the consumer sets --console-tick
+       (e.g. a warning-bordered gate) — cyan brackets on an amber panel clash. */
+    border-color: var(--console-tick, var(--accent));
+  }
+  .console::before {
+    @apply -left-px -top-px rounded-tl-lg border-l-2 border-t-2;
+  }
+  .console::after {
+    @apply -bottom-px -right-px rounded-br-lg border-b-2 border-r-2;
+  }
+  [data-theme="light"] .console {
+    background-image: none;
+    box-shadow:
+      0 12px 32px -16px rgb(15 23 34 / 0.25),
+      0 2px 8px -4px rgb(15 23 34 / 0.12);
+  }
+
+  /* Modal backdrop: darker + blurred so the dialog reads as THE surface. */
+  .modal-scrim {
+    @apply bg-bg/80;
+    backdrop-filter: blur(4px);
+  }
+
+  /* Navigation card (hub entries and friends): quiet at rest, lifts with an
+     accent sweep + glow on hover — the affordance IS the motion, arrow included. */
+  .nav-card {
+    @apply relative flex flex-col gap-1.5 overflow-hidden rounded-lg border border-border bg-surface p-4;
+    @apply transition-[transform,border-color,background-color,box-shadow] duration-200;
+    background-image: linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--surface-raised) 50%, transparent),
+      transparent 45%
+    );
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.03);
+  }
+  .nav-card::after {
+    content: "";
+    @apply absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 bg-accent transition-transform duration-200;
+  }
+  .nav-card:hover {
+    @apply -translate-y-0.5 border-border-strong bg-surface-raised;
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.05),
+      0 8px 24px -12px rgb(0 0 0 / 0.6),
+      0 0 20px -8px color-mix(in srgb, var(--accent) 35%, transparent);
+  }
+  .nav-card:hover::after {
+    @apply scale-x-100;
+  }
+  [data-theme="light"] .nav-card {
+    background-image: none;
+  }
+  [data-theme="light"] .nav-card:hover {
+    box-shadow:
+      0 8px 20px -12px rgb(15 23 34 / 0.3),
+      0 0 16px -8px color-mix(in srgb, var(--accent) 30%, transparent);
+  }
+  .nav-card__arrow {
+    @apply text-fg-subtle transition-[transform,color] duration-200;
+  }
+  .nav-card:hover .nav-card__arrow {
+    @apply translate-x-0.5 text-accent-text;
+  }
+  /* The "match in progress" banner: same card language, permanently armed. */
+  .nav-card--resume {
+    border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.04),
+      0 0 24px -10px color-mix(in srgb, var(--accent) 45%, transparent);
+  }
+
+  /* Empty-state placeholder: clearly "nothing here yet", not a broken panel. */
+  .empty-state {
+    @apply rounded-lg border border-dashed border-border-strong bg-surface/50 p-8 text-center text-sm text-fg-muted;
+  }
+
+  .announcement-copy {
+    @apply space-y-3 break-words;
+  }
+  .announcement-copy :is(h3, h4, h5, h6) {
+    @apply mt-4 font-semibold;
+  }
+  .announcement-copy :is(ul, ol) {
+    @apply ps-6;
+  }
+  .announcement-copy ul {
+    @apply list-disc;
+  }
+  .announcement-copy ol {
+    @apply list-decimal;
+  }
+  .announcement-copy a {
+    @apply text-accent-text underline;
+  }
+  .announcement-copy :is(pre, blockquote) {
+    @apply overflow-x-auto rounded border border-border bg-surface-raised p-3;
+  }
+  .announcement-copy img {
+    @apply h-auto max-w-full rounded;
+  }
+  .announcement-copy table {
+    @apply w-full border-collapse text-start;
+  }
+  .announcement-copy :is(th, td) {
+    @apply border border-border px-3 py-2 text-start;
+  }
+
+  /* Header bar: a hairline of accent under the surface border grounds the
+     chrome on every page without shouting. */
+  .app-header {
+    @apply border-b border-border bg-surface;
+    box-shadow: 0 1px 0 color-mix(in srgb, var(--accent) 10%, transparent);
+  }
+  .app-header__inner {
+    @apply relative mx-auto grid max-w-7xl items-center gap-x-4 gap-y-2 px-4 py-3;
+    grid-template-columns: minmax(4rem, 1fr) minmax(0, auto);
+    grid-template-areas: "brand actions" "nav nav";
+  }
+  .app-header__brand {
+    @apply min-w-0;
+    grid-area: brand;
+  }
+  .app-header__nav {
+    @apply flex flex-wrap items-center gap-3;
+    grid-area: nav;
+  }
+  .app-header__nav a {
+    @apply inline-flex min-h-10 min-w-10 items-center;
+  }
+  .app-header__actions {
+    @apply flex min-w-0 max-w-full items-center justify-self-end gap-2;
+    grid-area: actions;
+  }
+  .app-header__account-entry {
+    @apply flex min-w-0 flex-wrap items-center justify-end gap-2;
+  }
+  .app-header__name {
+    max-width: min(8rem, 20vw);
+  }
+  .header-popover-anchor {
+    @apply relative;
+  }
+  .header-popover {
+    @apply absolute right-0 top-full mt-2 overflow-y-auto;
+    max-height: var(--popover-height, calc(100dvh - 6rem));
+  }
+  .site-status-current[data-state="up"] {
+    @apply text-accent-2-text;
+  }
+  .site-status-current[data-state="down"] {
+    @apply text-danger-text;
+  }
+  .site-status-current[data-state="unknown"] {
+    @apply text-fg-muted;
+  }
+  .site-status-timeline {
+    @apply mt-2 flex h-4 overflow-hidden rounded border border-border;
+  }
+  .site-status-timeline > span {
+    @apply min-w-0 flex-1;
+  }
+  .site-status-timeline [data-state="load"] {
+    background-color: color-mix(in oklch, var(--danger) var(--server-load), var(--accent-2));
+  }
+  :is(.site-status-timeline, .site-status-legend) [data-state="offline"] {
+    @apply bg-fg-muted/55;
+  }
+  .site-status-legend [data-state="missing"] {
+    @apply border border-dashed border-fg-muted;
+  }
+  .site-status-legend {
+    @apply mt-2 flex flex-wrap items-center gap-x-3 gap-y-1;
+  }
+  .site-status-legend > li {
+    @apply flex items-center gap-1.5;
+  }
+  .site-status-legend > li > span {
+    @apply h-2.5 w-2.5 rounded-sm;
+  }
+  .site-status-legend > li > .site-status-gradient {
+    @apply w-12;
+    background: linear-gradient(in oklch to right, var(--accent-2), var(--danger));
+  }
+  .site-status-counts {
+    @apply grid grid-cols-2 gap-2 sm:grid-cols-4;
+  }
+  .site-status-counts > div {
+    @apply min-w-0 rounded-md border border-border bg-surface-raised p-2 text-left;
+  }
+  .site-status-map {
+    @apply block w-full rounded-md border border-border bg-surface-raised p-1;
+  }
+  .site-status-map path {
+    @apply fill-fg-muted/35 stroke-surface-raised;
+    stroke-width: 0.6;
+  }
+  .site-status-map path[data-intensity="mid"] {
+    @apply fill-accent/65;
+  }
+  .site-status-map path[data-intensity="high"] {
+    @apply fill-accent;
+  }
+  .site-status-origins {
+    @apply mt-2 grid gap-1 text-fg-muted;
+  }
+  @media (width < 48rem) {
+    .header-popover-anchor {
+      position: static;
+    }
+    .header-popover {
+      right: 1rem;
+      max-width: calc(100% - 2rem);
+    }
+  }
+  @media (width >= 48rem) {
+    .app-header__inner {
+      grid-template-columns: auto auto minmax(0, 1fr);
+      grid-template-areas: "brand nav actions";
+    }
+    .app-header__name {
+      max-width: 8rem;
+    }
+  }
+}

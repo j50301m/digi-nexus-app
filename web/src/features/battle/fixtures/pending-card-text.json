@@ -1,0 +1,875 @@
+{
+  "en": {
+    "match_id": "865ab24e54214fae9ca90bd87162b0d6",
+    "to_act": 0,
+    "view": {
+      "viewer": 0,
+      "turn": 0,
+      "phase": "Main",
+      "memory": 7,
+      "turn_count": 1,
+      "winner": null,
+      "players": [
+        {
+          "is_viewer": true,
+          "trash": [
+            "ST6-15"
+          ],
+          "battle": [
+            {
+              "iid": 1,
+              "suspended": false,
+              "played_this_turn": true,
+              "stack": {
+                "Visible": {
+                  "stack": [
+                    {
+                      "card": "ST6-04",
+                      "face_down": false
+                    }
+                  ]
+                }
+              },
+              "links": {
+                "Visible": []
+              },
+              "effective_dp": 2000,
+              "modifiers": []
+            }
+          ],
+          "breeding": [],
+          "hand": {
+            "Owned": []
+          },
+          "deck_count": 30,
+          "egg_deck_count": 0,
+          "security_count": 0,
+          "security_faceup": [],
+          "hidden_count": 0
+        },
+        {
+          "is_viewer": false,
+          "trash": [],
+          "battle": [],
+          "breeding": [],
+          "hand": {
+            "Hidden": {
+              "count": 0
+            }
+          },
+          "deck_count": 30,
+          "egg_deck_count": 0,
+          "security_count": 0,
+          "security_faceup": [],
+          "hidden_count": 0
+        }
+      ]
+    },
+    "board_seq": 2,
+    "board_base_seq": 0,
+    "board_deltas": [
+      {
+        "seq": 1,
+        "base_seq": 2,
+        "events_len": 2,
+        "kind": "Settled",
+        "patch": {
+          "obj": {}
+        },
+        "board_hash": "b3ec4394e1abe1da"
+      }
+    ],
+    "decision": {
+      "chooser": 0,
+      "kind": {
+        "Optional": {
+          "selection": {
+            "ChooseCards": {
+              "options": [
+                "ST6-15"
+              ],
+              "min": 1,
+              "max": 1,
+              "allow_none": false
+            }
+          }
+        }
+      },
+      "prompt": {
+        "processing_label": {
+          "en": "Return 1 purple Option card with a memory cost of 1 or 7 from your trash to your hand?",
+          "ja": "トラッシュからコスト1か7の紫のオプションカードを1枚手札に戻す？",
+          "zh_hant": "將廢卡區中 1 張費用 1 或 7 的紫色行動卡加回手牌？",
+          "zh_hans": "将废弃区中 1 张费用 1 或 7 的紫色选项卡牌加回手牌？"
+        },
+        "effect_ref": {
+          "card": "ST6-04",
+          "id": "on-play"
+        },
+        "source": "ST6-04",
+        "timing": "OnPlay",
+        "intent": "MayActivate",
+        "label": {
+          "en": "Choose 1 purple Option card (cost 1 or 7) from your trash to return to your hand",
+          "ja": "手札に戻す紫のオプション（コスト1か7）を1枚選ぶ",
+          "zh_hant": "選擇廢卡區中 1 張費用 1 或 7 的紫色行動卡加回手牌",
+          "zh_hans": "选择废弃区中 1 张费用 1 或 7 的紫色选项卡牌加回手牌"
+        },
+        "source_iid": 1
+      }
+    },
+    "pending_chooser": 0,
+    "pending_attack": false,
+    "pending_intent": "MayActivate",
+    "legal_actions": [],
+    "winner": null,
+    "cards": {
+      "ST6-15": {
+        "text_language": "en",
+        "effect_texts": {
+          "security-1": {
+            "heading": "[Security]",
+            "text": "[Security] Delete 1 of your opponent's level 4 or lower Digimon."
+          },
+          "main-1": {
+            "heading": "[Main]",
+            "text": "[Main] You may delete 1 of your Digimon to delete 1 of your opponent's level 4 or lower Digimon."
+          }
+        },
+        "name": "Death Claw",
+        "image_path": "cards/en/ST6-15.png",
+        "level": null,
+        "dp": null,
+        "colors": [
+          "purple"
+        ],
+        "card_type": "option",
+        "play_cost": 1,
+        "effect": "[Main] You may delete 1 of your Digimon to delete 1 of your opponent's level 4 or lower Digimon.",
+        "security_effect": "[Security] Delete 1 of your opponent's level 4 or lower Digimon."
+      },
+      "ST6-04": {
+        "text_language": "en",
+        "effect_texts": {
+          "on-play": {
+            "heading": "[On Play]",
+            "text": "[On Play] You may return 1 purple Option card with a memory cost of 1 or 7 from your trash to your hand."
+          }
+        },
+        "name": "Dracmon",
+        "image_path": "cards/en/ST6-04.png",
+        "level": 3,
+        "dp": 2000,
+        "colors": [
+          "purple"
+        ],
+        "card_type": "digimon",
+        "attribute": "Virus",
+        "form": "Rookie",
+        "digi_types": [
+          "Undead"
+        ],
+        "play_cost": 3,
+        "digivolve_cost": 0,
+        "effect": "[On Play] You may return 1 purple Option card with a memory cost of 1 or 7 from your trash to your hand."
+      }
+    },
+    "events": [
+      {
+        "MemoryChanged": {
+          "to": 7
+        }
+      },
+      {
+        "Played": {
+          "player": 0,
+          "card": {
+            "iid": 1,
+            "card": "ST6-04"
+          }
+        }
+      }
+    ],
+    "in_flight_events": [
+      {
+        "MemoryChanged": {
+          "to": 7
+        }
+      },
+      {
+        "Played": {
+          "player": 0,
+          "card": {
+            "iid": 1,
+            "card": "ST6-04"
+          }
+        }
+      }
+    ],
+    "in_flight_from": 0,
+    "steps_committed": 0,
+    "opening_committed": true
+  },
+  "ja": {
+    "match_id": "a046c9595e0248679b6a8f484f698c93",
+    "to_act": 0,
+    "view": {
+      "viewer": 0,
+      "turn": 0,
+      "phase": "Main",
+      "memory": 7,
+      "turn_count": 1,
+      "winner": null,
+      "players": [
+        {
+          "is_viewer": true,
+          "trash": [
+            "ST6-15"
+          ],
+          "battle": [
+            {
+              "iid": 1,
+              "suspended": false,
+              "played_this_turn": true,
+              "stack": {
+                "Visible": {
+                  "stack": [
+                    {
+                      "card": "ST6-04",
+                      "face_down": false
+                    }
+                  ]
+                }
+              },
+              "links": {
+                "Visible": []
+              },
+              "effective_dp": 2000,
+              "modifiers": []
+            }
+          ],
+          "breeding": [],
+          "hand": {
+            "Owned": []
+          },
+          "deck_count": 30,
+          "egg_deck_count": 0,
+          "security_count": 0,
+          "security_faceup": [],
+          "hidden_count": 0
+        },
+        {
+          "is_viewer": false,
+          "trash": [],
+          "battle": [],
+          "breeding": [],
+          "hand": {
+            "Hidden": {
+              "count": 0
+            }
+          },
+          "deck_count": 30,
+          "egg_deck_count": 0,
+          "security_count": 0,
+          "security_faceup": [],
+          "hidden_count": 0
+        }
+      ]
+    },
+    "board_seq": 2,
+    "board_base_seq": 0,
+    "board_deltas": [
+      {
+        "seq": 1,
+        "base_seq": 2,
+        "events_len": 2,
+        "kind": "Settled",
+        "patch": {
+          "obj": {}
+        },
+        "board_hash": "b3ec4394e1abe1da"
+      }
+    ],
+    "decision": {
+      "chooser": 0,
+      "kind": {
+        "Optional": {
+          "selection": {
+            "ChooseCards": {
+              "options": [
+                "ST6-15"
+              ],
+              "min": 1,
+              "max": 1,
+              "allow_none": false
+            }
+          }
+        }
+      },
+      "prompt": {
+        "processing_label": {
+          "en": "Return 1 purple Option card with a memory cost of 1 or 7 from your trash to your hand?",
+          "ja": "トラッシュからコスト1か7の紫のオプションカードを1枚手札に戻す？",
+          "zh_hant": "將廢卡區中 1 張費用 1 或 7 的紫色行動卡加回手牌？",
+          "zh_hans": "将废弃区中 1 张费用 1 或 7 的紫色选项卡牌加回手牌？"
+        },
+        "effect_ref": {
+          "card": "ST6-04",
+          "id": "on-play"
+        },
+        "source": "ST6-04",
+        "timing": "OnPlay",
+        "intent": "MayActivate",
+        "label": {
+          "en": "Choose 1 purple Option card (cost 1 or 7) from your trash to return to your hand",
+          "ja": "手札に戻す紫のオプション（コスト1か7）を1枚選ぶ",
+          "zh_hant": "選擇廢卡區中 1 張費用 1 或 7 的紫色行動卡加回手牌",
+          "zh_hans": "选择废弃区中 1 张费用 1 或 7 的紫色选项卡牌加回手牌"
+        },
+        "source_iid": 1
+      }
+    },
+    "pending_chooser": 0,
+    "pending_attack": false,
+    "pending_intent": "MayActivate",
+    "legal_actions": [],
+    "winner": null,
+    "cards": {
+      "ST6-15": {
+        "text_language": "ja",
+        "effect_texts": {
+          "main-1": {
+            "heading": "【メイン】",
+            "text": "【メイン】自分のデジモン1体を消滅させることで、Lv.4以下の相手のデジモン1体を消滅させる。"
+          },
+          "security-1": {
+            "heading": "【セキュリティ】",
+            "text": "【セキュリティ】Lv.4以下の相手のデジモン1体を消滅させる。"
+          }
+        },
+        "name": "デスクロウ",
+        "image_path": "cards/ja/ST6-15.png",
+        "level": null,
+        "dp": null,
+        "colors": [
+          "purple"
+        ],
+        "card_type": "option",
+        "play_cost": 1,
+        "effect": "【メイン】自分のデジモン1体を消滅させることで、Lv.4以下の相手のデジモン1体を消滅させる。",
+        "security_effect": "【セキュリティ】Lv.4以下の相手のデジモン1体を消滅させる。"
+      },
+      "ST6-04": {
+        "text_language": "ja",
+        "effect_texts": {
+          "on-play": {
+            "heading": "【登場時】",
+            "text": "【登場時】自分のトラッシュから、紫の使用コスト1か7のオプションカード1枚を手札に戻せる。"
+          }
+        },
+        "name": "ドラクモン",
+        "image_path": "cards/ja/ST6-04.png",
+        "level": 3,
+        "dp": 2000,
+        "colors": [
+          "purple"
+        ],
+        "card_type": "digimon",
+        "attribute": "Virus",
+        "form": "Rookie",
+        "digi_types": [
+          "アンデッド型"
+        ],
+        "play_cost": 3,
+        "digivolve_cost": 0,
+        "effect": "【登場時】自分のトラッシュから、紫の使用コスト1か7のオプションカード1枚を手札に戻せる。"
+      }
+    },
+    "events": [
+      {
+        "MemoryChanged": {
+          "to": 7
+        }
+      },
+      {
+        "Played": {
+          "player": 0,
+          "card": {
+            "iid": 1,
+            "card": "ST6-04"
+          }
+        }
+      }
+    ],
+    "in_flight_events": [
+      {
+        "MemoryChanged": {
+          "to": 7
+        }
+      },
+      {
+        "Played": {
+          "player": 0,
+          "card": {
+            "iid": 1,
+            "card": "ST6-04"
+          }
+        }
+      }
+    ],
+    "in_flight_from": 0,
+    "steps_committed": 0,
+    "opening_committed": true
+  },
+  "zh-Hans": {
+    "match_id": "00ebaf9461df4049a15986493e129814",
+    "to_act": 0,
+    "view": {
+      "viewer": 0,
+      "turn": 0,
+      "phase": "Main",
+      "memory": 7,
+      "turn_count": 1,
+      "winner": null,
+      "players": [
+        {
+          "is_viewer": true,
+          "trash": [
+            "ST6-15"
+          ],
+          "battle": [
+            {
+              "iid": 1,
+              "suspended": false,
+              "played_this_turn": true,
+              "stack": {
+                "Visible": {
+                  "stack": [
+                    {
+                      "card": "ST6-04",
+                      "face_down": false
+                    }
+                  ]
+                }
+              },
+              "links": {
+                "Visible": []
+              },
+              "effective_dp": 2000,
+              "modifiers": []
+            }
+          ],
+          "breeding": [],
+          "hand": {
+            "Owned": []
+          },
+          "deck_count": 30,
+          "egg_deck_count": 0,
+          "security_count": 0,
+          "security_faceup": [],
+          "hidden_count": 0
+        },
+        {
+          "is_viewer": false,
+          "trash": [],
+          "battle": [],
+          "breeding": [],
+          "hand": {
+            "Hidden": {
+              "count": 0
+            }
+          },
+          "deck_count": 30,
+          "egg_deck_count": 0,
+          "security_count": 0,
+          "security_faceup": [],
+          "hidden_count": 0
+        }
+      ]
+    },
+    "board_seq": 2,
+    "board_base_seq": 0,
+    "board_deltas": [
+      {
+        "seq": 1,
+        "base_seq": 2,
+        "events_len": 2,
+        "kind": "Settled",
+        "patch": {
+          "obj": {}
+        },
+        "board_hash": "b3ec4394e1abe1da"
+      }
+    ],
+    "decision": {
+      "chooser": 0,
+      "kind": {
+        "Optional": {
+          "selection": {
+            "ChooseCards": {
+              "options": [
+                "ST6-15"
+              ],
+              "min": 1,
+              "max": 1,
+              "allow_none": false
+            }
+          }
+        }
+      },
+      "prompt": {
+        "processing_label": {
+          "en": "Return 1 purple Option card with a memory cost of 1 or 7 from your trash to your hand?",
+          "ja": "トラッシュからコスト1か7の紫のオプションカードを1枚手札に戻す？",
+          "zh_hant": "將廢卡區中 1 張費用 1 或 7 的紫色行動卡加回手牌？",
+          "zh_hans": "将废弃区中 1 张费用 1 或 7 的紫色选项卡牌加回手牌？"
+        },
+        "effect_ref": {
+          "card": "ST6-04",
+          "id": "on-play"
+        },
+        "source": "ST6-04",
+        "timing": "OnPlay",
+        "intent": "MayActivate",
+        "label": {
+          "en": "Choose 1 purple Option card (cost 1 or 7) from your trash to return to your hand",
+          "ja": "手札に戻す紫のオプション（コスト1か7）を1枚選ぶ",
+          "zh_hant": "選擇廢卡區中 1 張費用 1 或 7 的紫色行動卡加回手牌",
+          "zh_hans": "选择废弃区中 1 张费用 1 或 7 的紫色选项卡牌加回手牌"
+        },
+        "source_iid": 1
+      }
+    },
+    "pending_chooser": 0,
+    "pending_attack": false,
+    "pending_intent": "MayActivate",
+    "legal_actions": [],
+    "winner": null,
+    "cards": {
+      "ST6-15": {
+        "text_language": "zh-Hans",
+        "effect_texts": {
+          "security-1": {
+            "heading": "【安防】",
+            "text": "【安防】消灭对方1只等级不高于Lv.4的数码宝贝。"
+          },
+          "main-1": {
+            "heading": "【主要】",
+            "text": "【主要】可消灭我方的1只数码宝贝，并消灭对方1只等级不高于Lv.4的数码宝贝。"
+          }
+        },
+        "name": "死亡之爪",
+        "image_path": "cards/zh-Hans/stc6-15_D%E6%BA%90.png",
+        "level": null,
+        "dp": null,
+        "colors": [
+          "purple"
+        ],
+        "card_type": "option",
+        "play_cost": 1,
+        "effect": "【主要】可消灭我方的1只数码宝贝，并消灭对方1只等级不高于Lv.4的数码宝贝。",
+        "security_effect": "【安防】消灭对方1只等级不高于Lv.4的数码宝贝。"
+      },
+      "ST6-04": {
+        "text_language": "zh-Hans",
+        "effect_texts": {
+          "on-play": {
+            "heading": "【登场时】",
+            "text": "【登场时】可以从我方的废弃区中，将1张费用为1或7的紫色选项卡牌放回到手牌中。"
+          }
+        },
+        "name": "德拉库兽",
+        "image_path": "cards/zh-Hans/stc6-04_D%E6%BA%90.png",
+        "level": 3,
+        "dp": 2000,
+        "colors": [
+          "purple"
+        ],
+        "card_type": "digimon",
+        "attribute": "Virus",
+        "form": "Rookie",
+        "digi_types": [
+          "不死型"
+        ],
+        "play_cost": 3,
+        "digivolve_cost": 0,
+        "effect": "【登场时】可以从我方的废弃区中，将1张费用为1或7的紫色选项卡牌放回到手牌中。"
+      }
+    },
+    "events": [
+      {
+        "MemoryChanged": {
+          "to": 7
+        }
+      },
+      {
+        "Played": {
+          "player": 0,
+          "card": {
+            "iid": 1,
+            "card": "ST6-04"
+          }
+        }
+      }
+    ],
+    "in_flight_events": [
+      {
+        "MemoryChanged": {
+          "to": 7
+        }
+      },
+      {
+        "Played": {
+          "player": 0,
+          "card": {
+            "iid": 1,
+            "card": "ST6-04"
+          }
+        }
+      }
+    ],
+    "in_flight_from": 0,
+    "steps_committed": 0,
+    "opening_committed": true
+  },
+  "zh-Hant": {
+    "match_id": "9d20835973ef47d0a396b665cb89469a",
+    "to_act": 0,
+    "view": {
+      "viewer": 0,
+      "turn": 0,
+      "phase": "Main",
+      "memory": 7,
+      "turn_count": 1,
+      "winner": null,
+      "players": [
+        {
+          "is_viewer": true,
+          "trash": [
+            "ST6-15"
+          ],
+          "battle": [
+            {
+              "iid": 1,
+              "suspended": false,
+              "played_this_turn": true,
+              "stack": {
+                "Visible": {
+                  "stack": [
+                    {
+                      "card": "ST6-04",
+                      "face_down": false
+                    }
+                  ]
+                }
+              },
+              "links": {
+                "Visible": []
+              },
+              "effective_dp": 2000,
+              "modifiers": []
+            }
+          ],
+          "breeding": [],
+          "hand": {
+            "Owned": []
+          },
+          "deck_count": 30,
+          "egg_deck_count": 0,
+          "security_count": 0,
+          "security_faceup": [],
+          "hidden_count": 0
+        },
+        {
+          "is_viewer": false,
+          "trash": [],
+          "battle": [],
+          "breeding": [],
+          "hand": {
+            "Hidden": {
+              "count": 0
+            }
+          },
+          "deck_count": 30,
+          "egg_deck_count": 0,
+          "security_count": 0,
+          "security_faceup": [],
+          "hidden_count": 0
+        }
+      ]
+    },
+    "board_seq": 2,
+    "board_base_seq": 0,
+    "board_deltas": [
+      {
+        "seq": 1,
+        "base_seq": 2,
+        "events_len": 2,
+        "kind": "Settled",
+        "patch": {
+          "obj": {}
+        },
+        "board_hash": "b3ec4394e1abe1da"
+      }
+    ],
+    "decision": {
+      "chooser": 0,
+      "kind": {
+        "Optional": {
+          "selection": {
+            "ChooseCards": {
+              "options": [
+                "ST6-15"
+              ],
+              "min": 1,
+              "max": 1,
+              "allow_none": false
+            }
+          }
+        }
+      },
+      "prompt": {
+        "processing_label": {
+          "en": "Return 1 purple Option card with a memory cost of 1 or 7 from your trash to your hand?",
+          "ja": "トラッシュからコスト1か7の紫のオプションカードを1枚手札に戻す？",
+          "zh_hant": "將廢卡區中 1 張費用 1 或 7 的紫色行動卡加回手牌？",
+          "zh_hans": "将废弃区中 1 张费用 1 或 7 的紫色选项卡牌加回手牌？"
+        },
+        "effect_ref": {
+          "card": "ST6-04",
+          "id": "on-play"
+        },
+        "source": "ST6-04",
+        "timing": "OnPlay",
+        "intent": "MayActivate",
+        "label": {
+          "en": "Choose 1 purple Option card (cost 1 or 7) from your trash to return to your hand",
+          "ja": "手札に戻す紫のオプション（コスト1か7）を1枚選ぶ",
+          "zh_hant": "選擇廢卡區中 1 張費用 1 或 7 的紫色行動卡加回手牌",
+          "zh_hans": "选择废弃区中 1 张费用 1 或 7 的紫色选项卡牌加回手牌"
+        },
+        "source_iid": 1
+      }
+    },
+    "pending_chooser": 0,
+    "pending_attack": false,
+    "pending_intent": "MayActivate",
+    "legal_actions": [],
+    "winner": null,
+    "cards": {
+      "ST6-04": {
+        "text_origins": {
+          "effect": {
+            "kind": "unofficial_translation",
+            "reference": {
+              "card": "ST6-04",
+              "language": "ja",
+              "field": "effect",
+              "source_url": "https://digimoncard.com/cardlist/?search=true&card_no=ST6-04",
+              "source_sha256": "a3ffe2ddd0fe8b0ccc28526fdaa61ff3c7f99148ec6b045a4e70216a00daf6b0"
+            },
+            "reviewed_by": "Independent review",
+            "reviewed_at": "2026-09-27",
+            "text_sha256": "d29aa16cf14023a0fd0ad5703cbf266fca1d4c4930410c2fb2c1277bf983df2e"
+          }
+        },
+        "text_language": "zh-Hant",
+        "effect_texts": {
+          "on-play": {
+            "origin": {
+              "kind": "unofficial_translation",
+              "reference": {
+                "card": "ST6-04",
+                "language": "ja",
+                "field": "effect",
+                "source_url": "https://digimoncard.com/cardlist/?search=true&card_no=ST6-04",
+                "source_sha256": "a3ffe2ddd0fe8b0ccc28526fdaa61ff3c7f99148ec6b045a4e70216a00daf6b0"
+              },
+              "reviewed_by": "Independent review",
+              "reviewed_at": "2026-09-27",
+              "text_sha256": "d29aa16cf14023a0fd0ad5703cbf266fca1d4c4930410c2fb2c1277bf983df2e"
+            },
+            "heading": "【登場時】",
+            "text": "【登場時】可以從我方廢卡區中，將1張使用消耗值為1或7的紫色行動卡放回手牌。"
+          }
+        },
+        "name": "德古獸",
+        "image_path": "cards/zh-Hant/ST6-04.png",
+        "level": 3,
+        "dp": 2000,
+        "colors": [
+          "purple"
+        ],
+        "card_type": "digimon",
+        "attribute": "Virus",
+        "form": "Rookie",
+        "digi_types": [
+          "不死型"
+        ],
+        "play_cost": 3,
+        "digivolve_cost": 0,
+        "effect": "【登場時】可以從我方廢卡區中，將1張使用消耗值為1或7的紫色行動卡放回手牌。",
+        "inherited_effect": "-"
+      },
+      "ST6-15": {
+        "text_language": "zh-Hant",
+        "effect_texts": {
+          "security-1": {
+            "heading": "【安全區】",
+            "text": "【安全區】消滅對方1隻Lv.4以下的數碼寶貝。"
+          },
+          "main-1": {
+            "heading": "【主要】",
+            "text": "【主要】消滅我方1隻數碼寶貝，並消滅對方1隻Lv.4以下的數碼寶貝。"
+          }
+        },
+        "name": "死亡之爪",
+        "image_path": "cards/zh-Hant/ST6-15.png",
+        "level": null,
+        "dp": null,
+        "colors": [
+          "purple"
+        ],
+        "card_type": "option",
+        "play_cost": 1,
+        "effect": "【主要】消滅我方1隻數碼寶貝，並消滅對方1隻Lv.4以下的數碼寶貝。",
+        "security_effect": "【安全區】消滅對方1隻Lv.4以下的數碼寶貝。"
+      }
+    },
+    "events": [
+      {
+        "MemoryChanged": {
+          "to": 7
+        }
+      },
+      {
+        "Played": {
+          "player": 0,
+          "card": {
+            "iid": 1,
+            "card": "ST6-04"
+          }
+        }
+      }
+    ],
+    "in_flight_events": [
+      {
+        "MemoryChanged": {
+          "to": 7
+        }
+      },
+      {
+        "Played": {
+          "player": 0,
+          "card": {
+            "iid": 1,
+            "card": "ST6-04"
+          }
+        }
+      }
+    ],
+    "in_flight_from": 0,
+    "steps_committed": 0,
+    "opening_committed": true
+  }
+}

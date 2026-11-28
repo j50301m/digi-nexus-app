@@ -1,0 +1,29 @@
+/* Card detail: hover/touch magnifier loupe + click-to-enlarge lightbox.
+   The loupe's zoomed background image and cursor position are runtime values handed in as
+   CSS vars (--loupe-img / --loupe-x / --loupe-y); the static visual rules live here (Tailwind
+   can't express a var-driven background-position). Colours stay on semantic tokens. */
+@layer components {
+  .zoom-box {
+    @apply relative aspect-[5/7] w-full cursor-zoom-in overflow-hidden rounded-lg bg-surface-raised;
+  }
+  /* Magnifier overlay: the same art, zoomed 2.5×, panned to the cursor. */
+  .zoom-loupe {
+    @apply pointer-events-none absolute inset-0 bg-no-repeat;
+    background-image: var(--loupe-img);
+    background-size: 250%;
+    background-position: var(--loupe-x, 50%) var(--loupe-y, 50%);
+  }
+  .zoom-hint {
+    @apply pointer-events-none absolute bottom-1 right-1 rounded bg-bg/80 px-1 text-xs leading-5 text-fg;
+  }
+
+  /* Lightbox: full-screen enlarged art, stacked above the detail modal. */
+  .lightbox {
+    @apply fixed inset-0 z-[60] flex items-center justify-center bg-bg/85 p-4;
+  }
+  .lightbox__close {
+    @apply absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full text-lg;
+    @apply bg-surface-raised text-fg-muted transition-colors hover:bg-border-strong hover:text-fg;
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+  }
+}

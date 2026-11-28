@@ -1,0 +1,58 @@
+name: Bug report
+description: Report a problem with cards, decks or matches.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe what you saw in the language that is clearest for you.
+        Remove private information from screenshots, logs and links.
+        For a possible security vulnerability, read SECURITY.md and use the repository's private reporting route.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the problem you observed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How did it happen?
+      description: List the steps you remember. Tell us if it happened only once.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome on Windows, Safari on iPhone, or anything you know.
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Match mode
+      options:
+        - Online
+        - AI
+        - Local
+        - Replay
+        - Not a match problem
+        - Not sure
+  - type: input
+    id: cards
+    attributes:
+      label: Card numbers, if relevant
+      placeholder: BT24-101
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Additional evidence, if available
+      description: |
+        Screenshots and redacted logs are optional. Share a replay link only if both
+        players' hidden cards are suitable for a public report. Remove credentials
+        and other private information.

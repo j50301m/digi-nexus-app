@@ -1,0 +1,26 @@
+<svg viewBox="0 0 760 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="200" fill="#0a0e14"></rect>
+  <g transform="translate(100,100) scale(1.05) translate(-64,-64)">
+  <g fill="none" stroke="#22d3ee" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 30 L98 64 L64 98 L30 64 Z" stroke="#22d3ee" stroke-width="2" opacity="0.35"></path>
+    <path d="M64 42 L86 64 L64 86 L42 64 Z" stroke-width="5.5"></path>
+    <g stroke-width="4.5">
+      <path d="M74 54 L88 40"></path>
+      <path d="M54 54 L40 40"></path>
+      <path d="M74 74 L88 88"></path>
+      <path d="M54 74 L40 88"></path>
+    </g>
+  </g>
+  <g fill="#22d3ee">
+    <path d="M31 24 L38 31 L31 38 L24 31 Z"></path>
+    <path d="M97 90 L104 97 L97 104 L90 97 Z"></path>
+    <path d="M31 90 L38 97 L31 104 L24 97 Z"></path>
+  </g>
+  <path d="M97 24 L104 31 L97 38 L90 31 Z" fill="#f87171"></path>
+  <path d="M64 55 L73 64 L64 73 L55 64 Z" fill="#34d399"></path>
+  </g>
+  <text x="196" y="112" font-family="&#39;JetBrains Mono&#39;, ui-monospace, Menlo, monospace" font-weight="700" font-size="58" letter-spacing="0.5">
+    <tspan fill="#e6edf3">Digı</tspan><tspan fill="#22d3ee">Ne</tspan><tspan fill="#f87171">x</tspan><tspan fill="#22d3ee">us</tspan>
+  </text>
+  <rect x="315.1" y="63.8" width="8.4" height="8.4" fill="#34d399"></rect>
+</svg>

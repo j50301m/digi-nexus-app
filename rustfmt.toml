@@ -1,0 +1,4 @@
+# Pin the style guide edition ahead of the crate edition bump: the 2024 reformat
+# lands once, here, instead of a second whole-tree churn when Cargo.toml moves to
+# edition 2024 (rustfmt defaults style_edition to the crate edition).
+style_edition = "2024"

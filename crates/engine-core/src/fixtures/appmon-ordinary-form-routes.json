@@ -1,0 +1,396 @@
+{
+  "source": "Official Japanese card pages; read 2026-10-04. Raw circle text retained independently of production definitions.",
+  "rules_url": "https://digimoncard.com/rule/pdf/general_rule.pdf",
+  "rules_sections": [
+    "2-3-5-1",
+    "2-3-2-1"
+  ],
+  "cards": [
+    {
+      "card": "AD1-005",
+      "url": "https://digimoncard.com/cards/?category=503037&search=true",
+      "ordinary1": "赤 Lv.5から4",
+      "ordinary2": "全 極から4",
+      "grade": "極",
+      "cost": 4
+    },
+    {
+      "card": "BT21-018",
+      "url": "https://digimoncard.com/cards/?category=503030&search=true",
+      "ordinary1": "赤緑 Lv.3から3",
+      "ordinary2": "全 並から3",
+      "grade": "並",
+      "cost": 3
+    },
+    {
+      "card": "BT21-023",
+      "url": "https://digimoncard.com/cards/?category=503030&search=true",
+      "ordinary1": "赤黄 Lv.4から4",
+      "ordinary2": "全 超から4",
+      "grade": "超",
+      "cost": 4
+    },
+    {
+      "card": "BT21-043",
+      "url": "https://digimoncard.com/cards/?category=503030&search=true",
+      "ordinary1": "黄 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT21-059",
+      "url": "https://digimoncard.com/cards/?category=503030&search=true",
+      "ordinary1": "黒 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT21-070",
+      "url": "https://digimoncard.com/cards/?category=503030&search=true",
+      "ordinary1": "紫 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT21-071",
+      "url": "https://digimoncard.com/cards/?category=503030&search=true",
+      "ordinary1": "紫 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT21-073",
+      "url": "https://digimoncard.com/cards/?category=503030&search=true",
+      "ordinary1": "紫黒 Lv.4から4",
+      "ordinary2": "全 超から4",
+      "grade": "超",
+      "cost": 4
+    },
+    {
+      "card": "BT21-074",
+      "url": "https://digimoncard.com/cards/?category=503030&search=true",
+      "ordinary1": "紫黒 Lv.4から4",
+      "ordinary2": "全 超から4",
+      "grade": "超",
+      "cost": 4
+    },
+    {
+      "card": "BT21-101",
+      "url": "https://digimoncard.com/cards/?category=503030&search=true",
+      "ordinary1": "赤 Lv.5から5",
+      "ordinary2": "全 極から5",
+      "grade": "極",
+      "cost": 5
+    },
+    {
+      "card": "BT22-009",
+      "url": "https://digimoncard.com/cards/?category=503032&search=true",
+      "ordinary1": "赤 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT22-033",
+      "url": "https://digimoncard.com/cards/?category=503032&search=true",
+      "ordinary1": "黄青 Lv.3から3",
+      "ordinary2": "全 並から3",
+      "grade": "並",
+      "cost": 3
+    },
+    {
+      "card": "BT22-035",
+      "url": "https://digimoncard.com/cards/?category=503032&search=true",
+      "ordinary1": "黄黒 Lv.4から4",
+      "ordinary2": "全 超から4",
+      "grade": "超",
+      "cost": 4
+    },
+    {
+      "card": "BT22-039",
+      "url": "https://digimoncard.com/cards/?category=503032&search=true",
+      "ordinary1": "黄 Lv.5から4",
+      "ordinary2": "全 極から4",
+      "grade": "極",
+      "cost": 4
+    },
+    {
+      "card": "BT22-050",
+      "url": "https://digimoncard.com/cards/?category=503032&search=true",
+      "ordinary1": "緑 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT22-058",
+      "url": "https://digimoncard.com/cards/?category=503032&search=true",
+      "ordinary1": "黒 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT22-075",
+      "url": "https://digimoncard.com/cards/?category=503032&search=true",
+      "ordinary1": "紫緑 Lv.4から4",
+      "ordinary2": "全 超から4",
+      "grade": "超",
+      "cost": 4
+    },
+    {
+      "card": "BT23-009",
+      "url": "https://digimoncard.com/cards/?category=503034&search=true",
+      "ordinary1": "赤 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT23-021",
+      "url": "https://digimoncard.com/cards/?category=503034&search=true",
+      "ordinary1": "青緑 Lv.3から3",
+      "ordinary2": "全 並から3",
+      "grade": "並",
+      "cost": 3
+    },
+    {
+      "card": "BT23-022",
+      "url": "https://digimoncard.com/cards/?category=503034&search=true",
+      "ordinary1": "青赤 Lv.4から4",
+      "ordinary2": "全 超から4",
+      "grade": "超",
+      "cost": 4
+    },
+    {
+      "card": "BT23-024",
+      "url": "https://digimoncard.com/cards/?category=503034&search=true",
+      "ordinary1": "青 Lv.5から4",
+      "ordinary2": "全 極から4",
+      "grade": "極",
+      "cost": 4
+    },
+    {
+      "card": "BT23-028",
+      "url": "https://digimoncard.com/cards/?category=503034&search=true",
+      "ordinary1": "黄 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT23-033",
+      "url": "https://digimoncard.com/cards/?category=503034&search=true",
+      "ordinary1": "黄黒 Lv.4から4",
+      "ordinary2": "全 超から4",
+      "grade": "超",
+      "cost": 4
+    },
+    {
+      "card": "BT23-052",
+      "url": "https://digimoncard.com/cards/?category=503034&search=true",
+      "ordinary1": "黒 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT24-036",
+      "url": "https://digimoncard.com/cards/?category=503035&search=true",
+      "ordinary1": "黄 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT24-038",
+      "url": "https://digimoncard.com/cards/?category=503035&search=true",
+      "ordinary1": "黄緑 Lv.4から4",
+      "ordinary2": "全 超から4",
+      "grade": "超",
+      "cost": 4
+    },
+    {
+      "card": "BT24-056",
+      "url": "https://digimoncard.com/cards/?category=503035&search=true",
+      "ordinary1": "黒 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT24-057",
+      "url": "https://digimoncard.com/cards/?category=503035&search=true",
+      "ordinary1": "黒 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT24-071",
+      "url": "https://digimoncard.com/cards/?category=503035&search=true",
+      "ordinary1": "紫赤 Lv.3から3",
+      "ordinary2": "全 並から3",
+      "grade": "並",
+      "cost": 3
+    },
+    {
+      "card": "BT24-077",
+      "url": "https://digimoncard.com/cards/?category=503035&search=true",
+      "ordinary1": "紫赤 Lv.4から4",
+      "ordinary2": "全 超から4",
+      "grade": "超",
+      "cost": 4
+    },
+    {
+      "card": "BT24-079",
+      "url": "https://digimoncard.com/cards/?category=503035&search=true",
+      "ordinary1": "紫 Lv.5から4",
+      "ordinary2": "全 極から4",
+      "grade": "極",
+      "cost": 4
+    },
+    {
+      "card": "BT25-036",
+      "url": "https://digimoncard.com/cards/?category=503038&search=true",
+      "ordinary1": "黄 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT25-052",
+      "url": "https://digimoncard.com/cards/?category=503038&search=true",
+      "ordinary1": "緑赤 Lv.3から3",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT25-056",
+      "url": "https://digimoncard.com/cards/?category=503038&search=true",
+      "ordinary1": "緑黄 Lv.4から4",
+      "ordinary2": "全 超から3",
+      "grade": "超",
+      "cost": 3
+    },
+    {
+      "card": "BT25-060",
+      "url": "https://digimoncard.com/cards/?category=503038&search=true",
+      "ordinary1": "緑 Lv.5から4",
+      "ordinary2": "全 極から4",
+      "grade": "極",
+      "cost": 4
+    },
+    {
+      "card": "BT25-070",
+      "url": "https://digimoncard.com/cards/?category=503038&search=true",
+      "ordinary1": "黒紫 Lv.3から3",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "BT25-072",
+      "url": "https://digimoncard.com/cards/?category=503038&search=true",
+      "ordinary1": "黒紫 Lv.4から4",
+      "ordinary2": "全 超から3",
+      "grade": "超",
+      "cost": 3
+    },
+    {
+      "card": "BT26-028",
+      "url": "https://digimoncard.com/cards/?category=503040&search=true",
+      "ordinary1": "黄 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2,
+      "official_popup_sha256": "f82d47a2e3fc4708505a204a7e653527b6c48639587265a043481786d78b4a61"
+    },
+    {
+      "card": "BT26-037",
+      "url": "https://digimoncard.com/cards/?category=503040&search=true",
+      "ordinary1": "緑 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2,
+      "official_popup_sha256": "b69b8741178270342da49eb1dcaf658c895bf9607ead7b5ffde998a4abb2529a"
+    },
+    {
+      "card": "EX10-014",
+      "url": "https://digimoncard.com/cards/?category=503033&search=true",
+      "ordinary1": "黄 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "EX10-017",
+      "url": "https://digimoncard.com/cards/?category=503033&search=true",
+      "ordinary1": "緑紫 Lv.3から3",
+      "ordinary2": "全 並から3",
+      "grade": "並",
+      "cost": 3
+    },
+    {
+      "card": "EX10-019",
+      "url": "https://digimoncard.com/cards/?category=503033&search=true",
+      "ordinary1": "緑紫 Lv.4から4",
+      "ordinary2": "全 超から4",
+      "grade": "超",
+      "cost": 4
+    },
+    {
+      "card": "EX10-029",
+      "url": "https://digimoncard.com/cards/?category=503033&search=true",
+      "ordinary1": "黒 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "EX10-030",
+      "url": "https://digimoncard.com/cards/?category=503033&search=true",
+      "ordinary1": "黒黄 Lv.4から4",
+      "ordinary2": "全 超から4",
+      "grade": "超",
+      "cost": 4
+    },
+    {
+      "card": "EX10-043",
+      "url": "https://digimoncard.com/cards/?category=503033&search=true",
+      "ordinary1": "紫 Lv.3から2",
+      "ordinary2": "全 並から2",
+      "grade": "並",
+      "cost": 2
+    },
+    {
+      "card": "EX10-073",
+      "url": "https://digimoncard.com/cards/?category=503033&search=true",
+      "ordinary1": "黒 Lv.5から5",
+      "ordinary2": "全 極から5",
+      "grade": "極",
+      "cost": 5
+    },
+    {
+      "card": "ST22-12",
+      "url": "https://digimoncard.com/cards/?category=503122&search=true",
+      "ordinary1": "赤青 Lv.3から3",
+      "ordinary2": "全 並から3",
+      "grade": "並",
+      "cost": 3
+    },
+    {
+      "card": "BT26-086",
+      "url": "https://digimoncard.com/cards/?category=503040&search=true",
+      "ordinary1": "全 神から4",
+      "grade": "神",
+      "cost": 4,
+      "source_note": "Japanese official printed face independently inspected; all colours God form at cost4. HK URL supplies Japanese print, not a Traditional Chinese print."
+    }
+  ]
+}

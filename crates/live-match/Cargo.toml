@@ -1,0 +1,29 @@
+[package]
+name = "live-match"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+engine-core.workspace = true
+deck-codec.workspace = true
+restriction.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+async-trait.workspace = true
+redis.workspace = true
+uuid = { workspace = true, features = ["serde"] }
+tokio.workspace = true
+tracing.workspace = true
+sha2 = "0.10"
+futures-util.workspace = true
+
+[features]
+# The abandoned-step card fixtures (`test_cards`), for the crates that drive a real fault through
+# their own delivery layer. Test-only: no normal build turns it on.
+test-fixtures = []
+
+[dev-dependencies]
+match-ai.workspace = true

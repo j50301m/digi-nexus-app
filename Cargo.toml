@@ -1,0 +1,116 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/domain",
+    "crates/entity",
+    "crates/migration",
+    "crates/config",
+    "crates/repo",
+    "crates/card-sync",
+    "crates/search",
+    "crates/deck-codec",
+    "crates/restriction",
+    "crates/auth",
+    "crates/engine-core",
+    "crates/live-match",
+    "crates/match-ai",
+    "crates/api",
+]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+rust-version = "1.94"
+
+[workspace.dependencies]
+# internal
+domain = { path = "crates/domain" }
+entity = { path = "crates/entity" }
+migration = { path = "crates/migration" }
+config = { path = "crates/config" }
+repo = { path = "crates/repo" }
+search = { path = "crates/search" }
+deck-codec = { path = "crates/deck-codec" }
+restriction = { path = "crates/restriction" }
+auth = { path = "crates/auth" }
+engine-core = { path = "crates/engine-core" }
+live-match = { path = "crates/live-match" }
+match-ai = { path = "crates/match-ai" }
+
+cfgloader_rs = "1.0"
+async-trait = "0.1"
+base64 = "0.22"
+
+# http server (api crate); "ws" = the live-play WebSocket endpoint
+axum = { version = "0.8", features = ["ws"] }
+futures-util = "0.3"
+tower-http = { version = "0.6", features = ["fs", "cors", "trace"] }
+
+# orm / db
+sea-orm = { version = "2.0.4", features = [
+    "sqlx-postgres",
+    "runtime-tokio-rustls",
+    "macros",
+    "with-json",
+    "with-uuid",
+    "with-chrono",
+] }
+sea-orm-migration = { version = "2.0.4", features = [
+    "sqlx-postgres",
+    "runtime-tokio-rustls",
+] }
+
+# async
+tokio = { version = "1.53.3", features = ["full"] }
+
+# live-match store: Redis-backed match state
+redis = { version = "1.7.1", features = ["tokio-comp", "connection-manager", "script"] }
+uuid = { version = "1", features = ["v4"] }
+chrono = "0.4"
+
+# http + html
+reqwest = { version = "0.13.5", default-features = false, features = [
+    "rustls-no-provider",
+    "http2",
+    "gzip",
+] }
+scraper = "0.27.0"
+
+# serde
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# crawler utils
+regex = "1"
+clap = { version = "4", features = ["derive", "env"] }
+anyhow = "1"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+# Observability — the OTel crates below MUST move in lockstep (the ecosystem's
+# compatibility matrix): opentelemetry/-sdk/-otlp/-appender-tracing 0.33 <-> tracing-opentelemetry 0.34.
+opentelemetry = "0.33.1"
+opentelemetry_sdk = { version = "0.33.1", features = ["rt-tokio"] }
+opentelemetry-otlp = { version = "0.33.1", default-features = false, features = ["grpc-tonic", "trace", "metrics", "logs"] }
+opentelemetry-appender-tracing = "0.33.1"
+tracing-opentelemetry = "0.34.0"
+
+# cupid anti-bot (AES-CBC)
+aes = "0.9.3"
+cbc = "0.2.1"
+hex = "0.4"
+
+# Debug info is the dominant object-file cost here: engine-core alone is 3,973 card files in a
+# single crate, and `cargo clippy --all-targets` then `cargo test --workspace` walk the workspace
+# twice. `line-tables-only` keeps what this project actually reads out of a build — the line
+# numbers in a panic backtrace, which the "engine must never panic" rule depends on — and drops
+# the variable/type tables no one here steps through. Dependencies get none at all: nobody
+# debugs into axum or sea-orm from this repo.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.test]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = 0

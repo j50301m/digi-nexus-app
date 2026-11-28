@@ -1,0 +1,231 @@
+{
+  "source": "synthetic compatibility data; not official card text",
+  "cards": [
+    {
+      "card_number": "EX12-009",
+      "colors": [
+        "red",
+        "blue"
+      ],
+      "card_type": "digimon",
+      "level": 4,
+      "dp": 5000,
+      "play_cost": 4,
+      "attribute": "data",
+      "form": "champion",
+      "prints": [
+        {
+          "language": "zh-Hant",
+          "parallel_id": 0,
+          "name": "共享火焰龍",
+          "rarity": "SR",
+          "effect": "測試效果",
+          "inherited_effect": null,
+          "security_effect": null,
+          "digi_types": [
+            "Fixture"
+          ],
+          "image_path": "test/zh-Hant-0.webp",
+          "source_url": null
+        },
+        {
+          "language": "en",
+          "parallel_id": 0,
+          "name": "Shared flame Dragon",
+          "rarity": "SR",
+          "effect": "Fixture effect",
+          "inherited_effect": null,
+          "security_effect": null,
+          "digi_types": [
+            "Fixture"
+          ],
+          "image_path": "test/en-0.webp",
+          "source_url": null
+        },
+        {
+          "language": "en",
+          "parallel_id": 1,
+          "name": "Alt flame Dragon",
+          "rarity": "SEC",
+          "effect": null,
+          "inherited_effect": null,
+          "security_effect": null,
+          "digi_types": [
+            "Fixture"
+          ],
+          "image_path": "test/en-1.webp",
+          "source_url": null
+        },
+        {
+          "language": "ja",
+          "parallel_id": 0,
+          "name": "共有の竜",
+          "rarity": "SR",
+          "effect": null,
+          "inherited_effect": null,
+          "security_effect": null,
+          "digi_types": [
+            "Fixture"
+          ],
+          "image_path": "test/ja-0.webp",
+          "source_url": null
+        },
+        {
+          "language": "zh-Hans",
+          "parallel_id": 0,
+          "name": "共享火焰龙",
+          "rarity": "SR",
+          "effect": null,
+          "inherited_effect": null,
+          "security_effect": null,
+          "digi_types": [
+            "Fixture"
+          ],
+          "image_path": "test/zh-Hans-0.webp",
+          "source_url": null
+        }
+      ]
+    },
+    {
+      "card_number": "BT1-010",
+      "colors": [
+        "red"
+      ],
+      "card_type": "digimon",
+      "level": 3,
+      "dp": 2000,
+      "play_cost": 2,
+      "attribute": "vaccine",
+      "form": "rookie",
+      "prints": [
+        {
+          "language": "en",
+          "parallel_id": 0,
+          "name": "Shared flame Cub",
+          "rarity": "R",
+          "effect": null,
+          "inherited_effect": null,
+          "security_effect": null,
+          "digi_types": [
+            "Fixture"
+          ],
+          "image_path": "test/en-0.webp",
+          "source_url": null
+        }
+      ]
+    },
+    {
+      "card_number": "ST1-07",
+      "colors": [
+        "blue"
+      ],
+      "card_type": "option",
+      "level": null,
+      "dp": null,
+      "play_cost": 5,
+      "attribute": null,
+      "form": null,
+      "prints": [
+        {
+          "language": "zh-Hant",
+          "parallel_id": 0,
+          "name": "Control wave",
+          "rarity": "C",
+          "effect": null,
+          "inherited_effect": null,
+          "security_effect": null,
+          "digi_types": [
+            "Fixture"
+          ],
+          "image_path": "test/zh-Hant-0.webp",
+          "source_url": null
+        }
+      ]
+    },
+    {
+      "card_number": "BT1-999",
+      "colors": [
+        "green"
+      ],
+      "card_type": "tamer",
+      "level": null,
+      "dp": null,
+      "play_cost": 3,
+      "attribute": null,
+      "form": null,
+      "prints": [
+        {
+          "language": "en",
+          "parallel_id": 0,
+          "name": "Coach Support",
+          "rarity": "R",
+          "effect": null,
+          "inherited_effect": null,
+          "security_effect": null,
+          "digi_types": [
+            "Fixture"
+          ],
+          "image_path": "test/en-0.webp",
+          "source_url": null
+        }
+      ]
+    },
+    {
+      "card_number": "EX12-010",
+      "colors": [
+        "red",
+        "green"
+      ],
+      "card_type": "digimon",
+      "level": 5,
+      "dp": 6000,
+      "play_cost": 6,
+      "attribute": "virus",
+      "form": "ultimate",
+      "prints": [
+        {
+          "language": "en",
+          "parallel_id": 0,
+          "name": "Shared Dragon",
+          "rarity": "SEC",
+          "effect": null,
+          "inherited_effect": null,
+          "security_effect": null,
+          "digi_types": [
+            "Fixture"
+          ],
+          "image_path": "test/en-0.webp",
+          "source_url": null
+        }
+      ]
+    },
+    {
+      "card_number": "ST1-01",
+      "colors": [
+        "blue"
+      ],
+      "card_type": "digi-egg",
+      "level": 2,
+      "dp": null,
+      "play_cost": null,
+      "attribute": "free",
+      "form": "in-training",
+      "prints": [
+        {
+          "language": "en",
+          "parallel_id": 0,
+          "name": "Seed",
+          "rarity": "U",
+          "effect": null,
+          "inherited_effect": null,
+          "security_effect": null,
+          "digi_types": [
+            "Fixture"
+          ],
+          "image_path": "test/en-0.webp",
+          "source_url": null
+        }
+      ]
+    }
+  ]
+}

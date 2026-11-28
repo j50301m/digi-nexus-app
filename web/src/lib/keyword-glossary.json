@@ -1,0 +1,922 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "Blocker",
+      "kind": "keyword",
+      "names": { "en": "Blocker", "ja": "ブロッカー", "zh-Hant": "格擋", "zh-Hans": "阻挡者" },
+      "desc": {
+        "en": { "text": "At blocker timing, by suspending this Digimon, it becomes the attack target.\nThe attack target switches to the Digimon that used <Blocker> and the attacking Digimon does battle with the blocking Digimon instead of the original target.\n<Blocker> is an effect that can be performed during the block timing. <Blocker> is not an effect that triggers/activates.", "source": "glossary-pdf" },
+        "ja": { "text": "このデジモンはブロックタイミングでブロックできる\nアタックの対象を、≪ブロッカー≫を使用したデジモンに変更させ、本来の攻撃対象の代わりにアタックしたデジモンとバトルを行います。≪ブロッカー≫は誘発・発揮する効果ではなく、≪ブロッカー≫を持っているデジモンは「ブロックタイミングにブロックを行える」という効果になりました。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "此數碼寶貝在格擋時間可以進行格擋\n將攻擊的對象變更為使用《格擋》的數碼寶貝，代替原本的攻擊對象和攻擊的數碼寶貝進行對戰。《格擋》並非觸發發揮的效果，而是持有《格擋》的數碼寶貝「在格擋時間可以進行格擋」的效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当对方的数码宝贝进行攻击时，可将处于活跃状态的此数码宝贝转换为休息状态，并将对方的攻击目标转换为此数码宝贝）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "SecurityAttack",
+      "kind": "keyword",
+      "names": { "en": "Security Attack", "ja": "セキュリティアタック", "zh-Hant": "安全區攻擊", "zh-Hans": "安防攻击" },
+      "aliases": {
+        "en": ["Security Attack +1", "Security Attack -1", "Security A. +1", "Security A. -1", "Security A.", "S Attack -1"],
+        "ja": ["セキュリティアタック+1", "セキュリティアタック-1", "Sアタック+1", "Sアタック-1", "Sアタック", "セキリィティアタック+1"],
+        "zh-Hant": ["安全區攻擊+1", "安全區攻擊-1", "S攻擊+1", "S攻擊-1", "S攻擊"],
+        "zh-Hans": ["安防攻击+1", "安防攻击-1"]
+      },
+      "desc": {
+        "en": { "text": "This Digimon checks x additional security card(s).\nEffect that increases the number of security cards checked by x when attacking the opposing player.\nWhen checking multiple security cards due to this effect, do not flip all security cards over at once. Instead, flip them over one at a time and don’t move on to the next one until everything has resolved.\nIf the attacking Digimon is defeated in battle or returned to the player’s hand, the attack ends.", "source": "glossary-pdf" },
+        "ja": { "text": "このデジモンがチェックするセキュリティの枚数+x\n相手プレイヤーをアタックしたときに、セキュリティをチェックする枚数をx枚増やす効果です。この効果で2枚以上セキュリティをチェックする場合、まとめてめくらずに、1枚ずつ解決を行ってください。チェックの途中でアタックしたデジモンが消滅したり、手札に戻るなどした場合、アタックはそこで終了します。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "此數碼寶貝進行確認安全區的張數+x\n攻擊對方玩家時，確認安全區卡片張數增加x張的效果。以此效果確認2張以上的安全區卡片時，不是同時翻開卡片，而是逐一解決。進行攻擊的數碼寶貝在確認過程中消滅、或返回手牌的話，則攻擊到此結束。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（此数码宝贝判定安防卡牌的张数+1）", "source": "reminder" }
+      },
+      "notes": "The -x form reduces the number of checks (glossary has a separate <Security Attack -x> entry). Card faces abbreviate as Security A. / Sアタック / S攻擊."
+    },
+    {
+      "id": "Recovery",
+      "kind": "keyword",
+      "names": { "en": "Recovery +1 (Deck)", "ja": "リカバリー+1《デッキ》", "zh-Hant": "復活+1《卡組》", "zh-Hans": "恢复+1〈卡组〉" },
+      "desc": {
+        "en": { "text": "Place the top x card(s) of your deck on top of your security stack.\nEffect that has you to place x cards from your deck on top of your security stack without looking at them.\nWith this effect, you can replenish your security stack.\nThere is no limit to how many cards can be in your security stack.", "source": "glossary-pdf" },
+        "ja": { "text": "自分のデッキの上からカードをx枚セキュリティの上に置く\nデッキの上からカードの内容を見ずに、ｘ枚を自分のセキュリティの上に置く効果です。この効果で、自分のセキュリティの枚数を回復することができます。セキュリティの枚数に上限はありません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "從我方卡組最上面取x張卡片放在安全區上\n不看卡片的內容，從卡組最上面取x張卡片放在安全區上的效果。以此效果可以恢復我方安全區的卡片張數。安全區的卡片張數沒有上限。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（将我方卡组最上方的1张卡牌置于安防区最上方）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Piercing",
+      "kind": "keyword",
+      "names": { "en": "Piercing", "ja": "貫通", "zh-Hant": "貫通", "zh-Hans": "贯通" },
+      "desc": {
+        "en": { "text": "When this Digimon attacks and deletes an opponent's Digimon and survives the battle, it performs any security checks it normally would.\nThis effect allows a Digimon to check an opponent’s security cards after a battle if your Digimon defeats the opposing Digimon and survives.\nThis effect also works if an attack is blocked, however it does not activate for battles with Security Digimon. Security checks resulting from <Piercing> are performed after all effects resulting from the battle have been resolved.", "source": "glossary-pdf" },
+        "ja": { "text": "このデジモンがアタックしたバトルで相手のデジモンだけを消滅させたとき、このデジモンはセキュリティをチェックする\nアタックしたとき、相手のデジモンとバトルして相手のデジモンだけを消滅させたら、続けて相手のセキュリティをチェックできる効果です。ブロックされたときにも有効です。ただし、セキュリティデジモンとのバトルでは発揮しません。≪貫通≫によるセキュリティのチェックは、バトルによって発生した効果をすべて解決してから行います。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "此數碼寶貝進行攻擊的對戰階段只消滅對方數碼寶貝時，此數碼寶貝將進行確認安全區\n在攻擊時，和對方的數碼寶貝對戰，並只有對方的數碼寶貝消滅的話，可以接著確認對方安全區的效果。即使被格擋也仍然有效。但是，和安全區數碼寶貝對戰不會發揮此效果。因《貫通》而確認安全區的效果，會在解決所有因對戰而產生的效果之後才進行。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当此数码宝贝进行攻击的战斗中仅有对方的数码宝贝被消灭时，此数码宝贝将判定安防卡牌）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Draw",
+      "kind": "keyword",
+      "names": { "en": "Draw", "ja": "ドロー", "zh-Hant": "抽", "zh-Hans": "抽张卡" },
+      "desc": {
+        "en": { "text": "Draw x card(s) from your deck.\nThis effect allows you to add a number of cards to your hand from your deck. There is no limit to how many cards you can have in your hand.", "source": "glossary-pdf" },
+        "ja": { "text": "自分のデッキからカードをｘ枚引く\nデッキからx枚引いて手札に加える効果です。手札の枚数に上限はありません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "從我方的卡組中抽取x張卡片\n從卡組抽取x張卡片加入手牌的效果。手牌的卡片張數沒有上限。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（从我方的卡组上方抽取1张卡牌）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Jamming",
+      "kind": "keyword",
+      "names": { "en": "Jamming", "ja": "ジャミング", "zh-Hant": "干擾", "zh-Hans": "干扰" },
+      "desc": {
+        "en": { "text": "This Digimon can't be deleted in battles against Security Digimon.\nDigimon with this effect will not be deleted if they lose a battle with the opponent’s Security Digimon. If the Digimon has a Security Attack + effect that allows for an additional security card to be checked, that check can still be performed.", "source": "glossary-pdf" },
+        "ja": { "text": "このデジモンはセキュリティデジモンとのバトルでは消滅しない\nこの効果を持つデジモンは、相手のセキュリティデジモンとのバトルで敗北しても消滅しません。さらに≪セキュリティアタック+≫の効果で追加でセキュリティをチェックできる場合、続けてチェックを行えます。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "此數碼寶貝與安全區數碼寶貝對戰不會消滅\n持有此效果的數碼寶貝，即使和對方的安全區數碼寶貝對戰戰敗也不會消滅。再追加《安全區攻擊+》的效果可以確認安全區的話，可以持續進行確認。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（此数码宝贝在与安防数码宝贝的战斗中不会被消灭）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Digisorption",
+      "kind": "keyword",
+      "names": { "en": "Digisorption", "ja": "吸収進化", "zh-Hant": "吸收進化", "zh-Hans": "吸收进化" },
+      "aliases": {
+        "en": ["Digisorption -1"],
+        "ja": ["吸収進化-1"],
+        "zh-Hant": ["吸收進化-1"],
+        "zh-Hans": ["吸收进化-1"]
+      },
+      "desc": {
+        "en": { "text": "When one of your Digimon digivolves into this card from your hand, you may suspend 1 of your Digimon to reduce the memory cost of the digivolution by x.\nWhen digivolving into a card in your hand with this effect, you may suspend 1 of your Digimon to reduce the digivolve cost by the number specified in the effect.\nHowever, the digivolve cost can’t be reduced to less than zero.", "source": "glossary-pdf" },
+        "ja": { "text": "自分のデジモンが手札のこのカードに進化するとき、自分のデジモン1体をレストさせることで、支払う進化コストを-xする\n手札にある、この効果を持つデジモンカードに進化するとき、自分のデジモン1体をレストさせることで、効果で指定された数だけ進化コストの支払いを少なくできる効果です。ただし、進化コストは0より少なくはなりません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "將我方的數碼寶貝進化為手牌中這張卡片時，使我方1隻數碼寶貝休息，並耗費進化消耗值-x\n進化成手牌中持有此效果的數碼寶貝時，使我方1隻數碼寶貝休息，可以減少耗費效果指定數值的進化消耗值的效果。但是，進化消耗值不會少於0。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当我方数码宝贝将要进化成手牌中的此卡牌时，可将我方的1只数码宝贝转换为休息状态，并使需支付的进化费用-2）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Reboot",
+      "kind": "keyword",
+      "names": { "en": "Reboot", "ja": "再起動", "zh-Hant": "再起動", "zh-Hans": "重启" },
+      "desc": {
+        "en": { "text": "Unsuspend this Digimon during your opponent's unsuspend phase.\nDigimon with this effect are unsuspended during not only your unsuspend phase, but your opponent’s unsuspend phase as well.", "source": "glossary-pdf" },
+        "ja": { "text": "相手のアクティブフェイズに、このデジモンをアクティブにする\nこの効果を持つデジモンは、自分のターンのアクティブフェイズだけでなく、相手のターンのアクティブフェイズでもアクティブになります。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "在對方的活動階段，此數碼寶貝置為活動狀態\n持有此效果的數碼寶貝，不只在我方回合的活動階段，在對方回合的活動階段也處於活動狀態。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（在对方的激活阶段中，将此数码宝贝转换为活跃状态）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "DeDigivolve",
+      "kind": "keyword",
+      "names": { "en": "De-Digivolve", "ja": "退化", "zh-Hant": "退化", "zh-Hans": "退化" },
+      "desc": {
+        "en": { "text": "Trash up to x cards from the top of one of your opponent's Digimon. If it has no digivolution cards, or becomes a level 3 Digimon, you can't trash any more cards.\nTrash the number of cards specified from your opponent’s Digimon that was targeted by the effect, starting from the top. This reduces the level of the target Digimon. However, Digimon can’t be deleted or removed from play with this effect. Once a Digimon has lost all of its digivolution cards or has been reduced to level 3, you can’t trash any more cards with this effect.", "source": "glossary-pdf" },
+        "ja": { "text": "相手のデジモンに重ねられたカードを、上からx枚まで破棄する。進化元がなくなるか、Lv.3のデジモンになったらそれ以上破棄できない\nこの効果の対象となった相手のデジモンを、一番上のカードから指定された枚数だけ、破棄します。これによって対象となったデジモンはLv.が減少することになります。ただし、この効果ではデジモンを消滅させたり取り除くことができません。進化元がない状態になったデジモン、またはLv.3まで下がってしまったデジモンは、≪退化≫によってそれ以上カードを破棄させられることはありません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "從最上面開始廢除對方至多x張疊在數碼寶貝上的卡片。若進化元消失，或成為Lv.3的數碼寶貝就無法繼續廢除\n將成為此效果對象的對方數碼寶貝卡片，從最上面開始廢除效果指定的張數。而此效果對象的數碼寶貝則會降低Lv.。但是，此效果無法消滅或移除數碼寶貝。成為沒有進化元狀態的數碼寶貝，或降至Lv.3的數碼寶貝，就無法再繼續以《退化》廢除卡片。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（丢弃重叠在对方数码宝贝最上方的1张卡牌。若已无任何进化源，或数码宝贝达到Lv.3则不再丢弃）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Retaliation",
+      "kind": "keyword",
+      "names": { "en": "Retaliation", "ja": "道連れ", "zh-Hant": "同行", "zh-Hans": "同归于尽" },
+      "desc": {
+        "en": { "text": "When this Digimon is deleted after losing a battle, delete the Digimon it was battling.\nWhen a Digimon with this effect loses a battle with one of your opponent’s Digimon, it deletes that Digimon, regardless of DP.", "source": "glossary-pdf" },
+        "ja": { "text": "バトルでこのデジモンだけが消滅したとき、バトルした相手のデジモンを消滅させる\nこの効果を持つデジモンは、相手のデジモンとのバトルで敗北して消滅するとき、DPに関係なく、その相手のデジモンも消滅させます。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "在對戰中只有此數碼寶貝消滅時，也消滅對方與其戰鬥的數碼寶貝\n持有此效果的數碼寶貝，在和對方的數碼寶貝對戰而戰敗消滅時，無關DP值，都會消滅對方對戰的數碼寶貝。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当在战斗中仅有此数码宝贝被消灭时，同时消灭参与战斗的对方数码宝贝）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "DigiBurst",
+      "kind": "keyword",
+      "names": { "en": "Digi-Burst", "ja": "デジバースト", "zh-Hant": "數碼爆裂", "zh-Hans": "数码爆裂" },
+      "aliases": {
+        "en": ["Digi-Burst up to 4"],
+        "ja": ["デジバースト4枚まで"],
+        "zh-Hant": ["數碼爆裂至多4張"],
+        "zh-Hans": ["数码爆裂最多4张"]
+      },
+      "desc": {
+        "en": { "text": "Trash X of this Digimon's digivolution cards to activate the effect below.\nA Digimon with this effect has a <Digi-Burst> effect you can activate by trashing the specified number of digivolution cards from it at the specified timing.", "source": "glossary-pdf" },
+        "ja": { "text": "このデジモンの進化元を、選んでx枚破棄することで、以下の効果を発揮する\nこの効果を持つデジモンは、指定されたタイミングで指定された枚数、そのデジモンの持つ進化元のカードを破棄することで、≪デジバースト≫の効果を発揮します。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "選擇並廢除x張此數碼寶貝的進化元卡，發揮以下的效果\n持有此效果的數碼寶貝，在指定的時間點和指定的張數下，廢除該數碼寶貝持有的進化元卡，將發揮《數碼爆裂》的效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（可选择并丢弃此数码宝贝的2张进化源，并发动以下效果）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Rush",
+      "kind": "keyword",
+      "names": { "en": "Rush", "ja": "速攻", "zh-Hant": "速攻", "zh-Hans": "速攻" },
+      "desc": {
+        "en": { "text": "This Digimon can attack the turn it comes into play.\nDigimon with this effect can ignore the rule that states \"Digimon can't attack the turn they enter play\" and attack as soon as they're played.", "source": "glossary-pdf" },
+        "ja": { "text": "このデジモンは登場したターンでもアタックできる\nこの効果を持つデジモンは、「登場したターンにはアタックできない」ルールを無視して、登場したターンにアタックすることができます。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "此數碼寶貝在登場回合即可攻擊\n持有此效果的數碼寶貝，可無視「登場的回合無法攻擊」的規則，在登場的回合進行攻擊。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（此数码宝贝在登场的回合中也能进行攻击）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Blitz",
+      "kind": "keyword",
+      "names": { "en": "Blitz", "ja": "進撃", "zh-Hant": "進擊", "zh-Hans": "进击" },
+      "desc": {
+        "en": { "text": "This Digimon can attack when your opponent has 1 or more memory.\nWhen digivolving into a Digimon with this effect, you can attack with it before the turn ends even if paying the digivolution cost moved the memory gauge to 1 or more on the opponent's side.\nHowever, if the Digimon is suspended, has an effect that prevents it from attacking, or is otherwise unable to attack normally, <Blitz> won't enable it to attack.", "source": "glossary-pdf" },
+        "ja": { "text": "メモリーが相手側の1以上のとき、このデジモンはアタックできる\nこの効果を持つデジモンに進化したとき、進化コストの支払いによってメモリーが相手側の1以上になってしまっても、ターンを交代する前にそのデジモンでアタックを行えます。ただし、レスト状態だったり、「アタックできない」効果を持つ、または相手から受けているなど、通常のアタックが行えない状態では、≪進撃≫でもアタックはできません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "記憶體在對方的1以上時，此數碼寶貝可進行攻擊\n進化為持有此效果的數碼寶貝時，即使因耗費進化消耗值而使記憶體移到對方的1以上，在交換回合之前仍可以使該數碼寶貝進行攻擊。但是，在休息狀態下、持有或受到對方「無法攻擊」的效果影響等無法進行一般攻擊的狀態，即使使用《進擊》也無法攻擊。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当内存值为对方的1或更多时，此数码宝贝可以进行攻击）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Delay",
+      "kind": "keyword",
+      "names": { "en": "Delay", "ja": "ディレイ", "zh-Hant": "延遲", "zh-Hans": "延迟" },
+      "desc": {
+        "en": { "text": "Trash this card in your battle area to activate the effect below. You can't activate this effect the turn this card enters play.\nAfter placing an Option card with this effect in your battle area, you can trash it at the timing specified to activate the card's <Delay> effect.\nIt's not necessary to pay an Option card's memory cost or meet color requirements when activating its <Delay> effect.", "source": "glossary-pdf" },
+        "ja": { "text": "バトルエリアからこのカードを破棄することで、以下の効果を発揮する。この効果はこのカードを置いたターンには発揮できない\nこの効果を持つオプションカードを、何らかの効果でバトルエリアに置いた後、指定されたタイミングでそのカードを破棄することで、それぞれのカードの≪ディレイ≫の効果を発揮します。≪ディレイ≫を発揮させるときは、オプションカードの使用コストは必要なく、また色条件は関係なく発揮できます。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "廢除戰鬥區的此張卡片，發揮以下的效果。此效果在放置的回合無法發揮\n以任何效果將持有此效果的行動卡放置在戰鬥區後，在指定的時間點廢除該卡片，並發揮各卡片的《延遲》效果。發揮《延遲》時，不需要行動卡的使用消耗值，而且無關顏色條件也可發揮。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（在放置的下个回合或之后，可丢弃此卡牌，并发动效果）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Decoy",
+      "kind": "keyword",
+      "names": { "en": "Decoy", "ja": "デコイ", "zh-Hant": "誘餌", "zh-Hans": "诱饵" },
+      "desc": {
+        "en": { "text": "When one of your other (X) Digimon would be deleted by an opponent's effect, you may delete this Digimon to prevent that deletion.\nWhen one of your (X) Digimon would be deleted by an opponent's \"delete\" effect, you can delete the Digimon with this effect instead to prevent the other Digimon from being deleted. When multiple applicable Digimon are deleted simultaneously, you can only use this effect to prevent one of them from being deleted.\nIf the Digimon with this effect is deleted, you can't activate this effect.", "source": "glossary-pdf" },
+        "ja": { "text": "他のxの自分のデジモンが相手の効果で消滅するとき、このデジモンを消滅させることで、その中のxのデジモン1体は消滅しない\n「x」に合致する条件を持つ自分のデジモンが、相手の「消滅する」効果によって消滅するとき、この効果を持つデジモンを代わりに消滅させることで、そのデジモンは消滅しなくなるという効果です。複数のデジモンが一度に消滅するときは、その中の条件に合致する1体だけを消滅させないことができます。ただし、この効果を持つデジモンが、自分自身の消滅に対して発揮することはできません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "我方其他x色數碼寶貝將因對方的效果而消滅時，消滅此數碼寶貝，使其中1隻x色數碼寶貝不會被消滅\n和「x」色條件一致的我方數碼寶貝，在因對方的「消滅」效果而即將消滅時，使持有此效果的數碼寶貝代替消滅，而該數碼寶貝則不會因此消滅的效果。當有數隻數碼寶貝同時消滅時，只有其中1隻符合條件的數碼寶貝不會消滅。持有此效果的數碼寶貝自身消滅時，則無法發揮此效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当我方的其它黑色数码宝贝因对方的效果将要被消灭时，可消灭此数码宝贝，并使其中的1只黑色数码宝贝不会被消灭）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "ArmorPurge",
+      "kind": "keyword",
+      "names": { "en": "Armor Purge", "ja": "アーマー解除", "zh-Hant": "解除裝甲", "zh-Hans": "装甲解除" },
+      "aliases": { "zh-Hant": ["裝甲解除"] },
+      "desc": {
+        "en": { "text": "When this Digimon would be deleted, you may trash the top card of this Digimon to prevent that deletion.\nWhen one of your Digimon with this effect would be deleted, this effect allows you to trash the top card of that Digimon to prevent it from being deleted. The Digimon that activates this effect then becomes the top Digimon in its digivolution cards. Digimon with no digivolution cards can't activate this effect.\nAdditionally, any effects that are affecting the Digimon prior to activating <Armor Purge> carry over. (Other than effects that are lost as a result of trashing cards.)", "source": "glossary-pdf" },
+        "ja": { "text": "このデジモンが消滅するとき、このデジモンに重ねられているカードを上から1枚破棄することで、消滅しない\nこの効果を持つ自分のデジモンが消滅するとき、この効果を持つデジモンの一番上から1枚破棄することで、消滅しなくなるという効果です。これによって効果を発揮したデジモンは、進化元の一番上にあったカードのデジモンになります。この効果は、進化元がない状態のデジモンでは発揮できません。また、≪アーマー解除≫を発揮する前に受けていた効果は、そのまま引き継ぎます（カードを破棄したことによって失われる効果を除く）。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "此數碼寶貝將消滅時，從上面廢除1張疊放在此數碼寶貝的卡片，即不會消滅。\n持有此效果的我方數碼寶貝將消滅時，從持有此效果的數碼寶貝上面廢除1張卡片，就不會消滅的效果。因此，受到此效果影響的數碼寶貝，會是在進化元最上面的數碼寶貝。此效果在數碼寶貝沒有進化元的狀態下無法發揮。另外，在發揮《解除裝甲》前就已經遭受到的效果，仍會延續（除了因廢除卡片而失去的效果以外）。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当此数码宝贝将要被消灭时，可丢弃重叠在此数码宝贝最上方的1张卡牌，并使此数码宝贝不会被消灭）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Save",
+      "kind": "keyword",
+      "names": { "en": "Save", "ja": "セーブ", "zh-Hant": "儲存", "zh-Hans": "保存" },
+      "desc": {
+        "en": { "text": "You can place this card under one of your Tamers.\nWhen one of your Digimon with this effect is deleted, this effect places that card at the bottom of the cards under a Tamer. You can also choose to trash it without placing it under a Tamer.\nInherited effects normally don't activate for cards placed under a Tamer. However, if that Tamer digivolves into a Digimon, then the inherited effects on the cards under it can activate.", "source": "glossary-pdf" },
+        "ja": { "text": "このカードを自分のテイマーの下に置ける\nこの効果を持つデジモンが消滅したとき、そのカードをテイマーの一番下に置く効果です。下に置かず捨て札にすることもできます。テイマー下にカードを置かれているカードは進化元効果は発揮しませんが、そのテイマーがデジモンに進化した場合は、下に置かれたカードは進化元効果を発揮できます。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "可將這張卡片放置在我方馴獸師下面。\n持有此效果的我方數碼寶貝消滅時，將該卡片放置在馴獸師最下面的效果。也可以不放置在下面而是廢除卡片。被放置在馴獸師下面的卡片不會發揮進化元效果，如果該馴獸師進化成數碼寶貝，被放置在下面的卡片可以發揮進化元效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（可以将此卡牌置于我方驯兽师的下方）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "MaterialSave",
+      "kind": "keyword",
+      "names": { "en": "Material Save", "ja": "マテリアルセーブ", "zh-Hant": "儲存資料", "zh-Hans": "素材保存" },
+      "aliases": { "zh-Hans": ["素材保存-1"] },
+      "desc": {
+        "en": { "text": "When this Digimon would be deleted, you may place X digivolution cards specified in this Digimon's DigiXros requirements under 1 of your Tamers.\nWhen one of your Digimon with this effect would be deleted, you may place X cards that meet the DigiXros requirements from that card's digivolution cards. You can choose not to place them under a Tamer, but if you do choose to place them, you must place as many as possible.\nInherited effects normally don't activate for cards placed under a Tamer. However, if that Tamer digivolves into a Digimon, then the inherited effects on the cards under it can activate.", "source": "glossary-pdf" },
+        "ja": { "text": "このデジモンが消滅するとき、このデジモンのデジクロス条件にある進化元のカードx枚を自分のテイマー1体の下に置ける\nこの効果を持つデジモンが消滅するとき、そのカードの進化元のデジクロス条件に合うカードをx枚置くことができます。テイマーの下に置かないこともできますが、置く場合はできる最大まで置く必要があります。テイマー下にカードを置かれているカードは進化元効果は発揮しませんが、そのテイマーがデジモンに進化した場合は、下に置かれたカードは進化元効果を発揮できます。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "此數碼寶貝將消滅時，可將在此數碼寶貝的數碼合體條件中的x張進化元卡放置在我方1隻馴獸師下面\n持有此效果的我方數碼寶貝將消滅時，可以放置該數碼寶貝的進化元中x張符合數碼合體條件的卡片。也可以不放置在馴獸師下面，但是如果要放置則必須放置至最大額度。被放置在馴獸師下面的卡片不會發揮進化元效果，如果該馴獸師進化成數碼寶貝，被放置在下面的卡片可以發揮進化元效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当此数码宝贝将要被消灭时，可以将此数码宝贝的数码合体条件中的2张进化源卡牌置于我方1张驯兽师的下方）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Evade",
+      "kind": "keyword",
+      "names": { "en": "Evade", "ja": "回避", "zh-Hant": "回避", "zh-Hans": "回避" },
+      "desc": {
+        "en": { "text": "When this Digimon would be deleted, you may suspend this Digimon to prevent that deletion.\nWhen one of your Digimon with this effect would be deleted, this effect prevents the deletion as long as you can suspend it, no matter if the deletion is from a battle or from an effect. You can also choose to allow the deletion by not suspending the Digimon.\nIf <Evade> prevents deletion, [On Deletion] effects don't trigger or activate.", "source": "glossary-pdf" },
+        "ja": { "text": "このデジモンが消滅するとき、このデジモンをレストさせることで、消滅しない\nこの効果を持つデジモンが消滅するとき、レストできるのであれば、バトルによるものでも効果によるものでも消滅しなくなる効果です。レストさせないことで、消滅することを選ぶこともできます。≪回避≫によって消滅しなくなった場合、【消滅時】効果は誘発せず、発揮しません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "此數碼寶貝將消滅時，使此數碼寶貝休息，即不會消滅\n持有此效果的我方數碼寶貝將消滅時，可以使其休息，即不會因為對戰也不會效果而消滅的效果。也可以選擇不使其休息然後消滅。如果因為《回避》而沒有消滅時，即不會觸發和發揮【消滅時】效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当此数码宝贝将要被消灭时，可将此数码宝贝转换为休息状态，并使其不会被消灭）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Raid",
+      "kind": "keyword",
+      "names": { "en": "Raid", "ja": "突進", "zh-Hant": "突進", "zh-Hans": "突进" },
+      "desc": {
+        "en": { "text": "When this Digimon attacks, you may switch the target of attack to 1 of your opponent's unsuspended Digimon with the highest DP.\nThis effect allows you to switch the target of attack to the Digimon with the highest DP from among your opponent's unsuspended Digimon at the time of the effect activation. If there are multiple Digimon with the highest DP, you may choose 1 among them as the target of attack.\nAfter this effect switches the target of attack, your opponent can still block during the block timing.", "source": "glossary-pdf" },
+        "ja": { "text": "このデジモンがアタックしたとき、アタックの対象を最もDPの高いアクティブ状態の相手のデジモン1体に変更できる\nアクティブ状態の相手のデジモンの中で、効果を発揮する時点で最もDPが高いデジモンにアタックの対象を変更できる効果です。最もDPが高いデジモンが複数いる場合は、その中から１体選んで対象を変更することができます。この効果で対象が変更された後、相手はブロックタイミングでブロックすることも可能です。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "此數碼寶貝攻擊時，可將攻擊對象變為對方1隻DP值最高活動狀態的數碼寶貝\n在發揮效果的當下，可以將攻擊對象變更成對方活動狀態的數碼寶貝中DP值最高的數碼寶貝的效果。如果場上存在數隻DP值最高的數碼寶貝時，可以選擇其中1隻並變更成對象。以此效果變更對象後，對方可以在格擋時間進行格擋。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当此数码宝贝进行攻击时，可以将攻击对象变更为对方1只DP最高且处于活跃状态的数码宝贝）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Alliance",
+      "kind": "keyword",
+      "names": { "en": "Alliance", "ja": "連携", "zh-Hant": "聯手", "zh-Hans": "联协" },
+      "desc": {
+        "en": { "text": "When this Digimon attacks, by suspending 1 of your other Digimon, this Digimon adds the suspended Digimon's DP and gains <Security Attack +1> for the attack.\nDuring an attack, by suspending another of your Digimon, this effect adds that Digimon's DP at the time of suspension and gives <Security Attack +1>.\nAfter the attack ends, the extra DP and <Security Attack +1> gained from <Alliance> are lost.\nDuring the attack, the extra DP and <Security Attack +1> gained from <Alliance> aren't lost, even if the Digimon suspended by <Alliance> is deleted by an effect.", "source": "glossary-pdf" },
+        "ja": { "text": "このデジモンがアタックしたとき、他の自分のデジモン1体をレストさせることで、このアタックの間、このデジモンにレストさせたデジモンのDPをプラスし、≪セキュリティアタック+1≫を得る\n発揮したアタックの間、他のデジモンをレストさせることでレストさせた時点のデジモンのDPをプラスし、≪セキュリティアタック+1≫を得る効果です。アタックが終了したら≪連携≫によって得たDPと≪セキュリティアタック+1≫は失われます。≪連携≫でレストさせた自分のデジモンが、そのアタック中に何らかの効果で消滅してしまっても、≪連携≫で得たDPと≪セキュリティアタック+1≫は失われません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "此數碼寶貝攻擊時，使我方1隻其他的數碼寶貝休息，在此攻擊期間，休息的數碼寶貝DP值會加在此數碼寶貝上，並獲得《安全區攻擊+1》\n在發揮的攻擊期間，使其他的數碼寶貝休息，加上置為休息的數碼寶貝DP值，並獲得《安全區攻擊+1》的效果。當攻擊結束時，即失去因為《聯手》而獲得的DP值和《安全區攻擊+1》。我方因為《聯手》而休息的數碼寶貝，即使在該攻擊期間因為任何效果而消滅，也不會失去因為《聯手》而獲得的DP值和《安全區攻擊+1》。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当此数码宝贝进行攻击时，可将我方的另1只数码宝贝转换为休息状态，直到攻击结束为止，此数码宝贝增加被转换为休息状态的数码宝贝的DP，并获得《安防攻击+1》效果）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Barrier",
+      "kind": "keyword",
+      "names": { "en": "Barrier", "ja": "防壁", "zh-Hant": "壁壘", "zh-Hans": "屏障" },
+      "desc": {
+        "en": { "text": "（When this Digimon would be deleted in battle, by trashing your top security card, it isn't deleted.）", "source": "reminder" },
+        "ja": { "text": "このデジモンがバトルで消滅するとき、自分のセキュリティを上から1枚破棄することで、消滅しない\n相手デジモン・セキュリティデジモンとのバトルで消滅するときに、自分のセキュリティを上から1枚破棄することで、消滅しない効果です。バトル時のみ発揮する効果のため、≪道連れ≫など効果で消滅するときは発揮しません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "此數碼寶貝在對戰中將消滅時，從我方安全區最上面廢除1張卡片，即不會消滅\n在和對方的數碼寶貝・安全區數碼寶貝的對戰中將消滅時，從我方安全區最上面廢除1張卡片，即不會消滅的效果。由於是只會在對戰時發揮的效果，因為《同行》等效果消滅時即不會發揮。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（当此数码宝贝在战斗中将要被消灭时，可丢弃我方安防区最上方的1张卡牌，并使此数码宝贝不会被消灭）", "source": "reminder" }
+      },
+      "notes": "The en glossary transcription of <Barrier> is corrupted (it duplicates the <Armor Purge> wording), so the en desc uses the official card reminder text instead."
+    },
+    {
+      "id": "BlastDigivolve",
+      "kind": "keyword",
+      "names": { "en": "Blast Digivolve", "ja": "ブラスト進化", "zh-Hant": "BLAST進化", "zh-Hans": "突风进化" },
+      "desc": {
+        "en": { "text": "One of your Digimon may digivolve into this card without paying the cost.\nThis effect allows you to digivolve a Digimon that meets the digivolution requirements in the battle area into a Digimon card with <Blast Digivolve> in your hand during your opponent's counter timing without paying the cost, but only once.\nYou also draw 1 card as the digivolution bonus, just as with normal digivolution.", "source": "glossary-pdf" },
+        "ja": { "text": "自分のデジモンをこのカードにコストを支払わずに進化できる\n相手のターンのカウンタータイミングに、手札から≪ブラスト進化≫を持つデジモンカードを、１回だけコストを支払わずにバトルエリアの進化条件を満たすデジモンから進化させることのできる効果です。通常の進化と同じように進化ボーナスによる1ドローを行います。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "我方數碼寶貝不需耗費消耗值即可進化成這張卡片\n在對方回合的反擊時間，可以有1次不耗費消耗值將戰鬥區中滿足進化條件的數碼寶貝進化成手牌中持有《BLAST進化》的數碼寶貝卡的效果。和一般進化一樣因進化獎勵而可以抽1張卡片。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（我方的数码宝贝可以不支付费用进化成此卡牌）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "MindLink",
+      "kind": "keyword",
+      "names": { "en": "Mind Link", "ja": "マインドリンク", "zh-Hant": "意識連結", "zh-Hans": "意识链接" },
+      "desc": {
+        "en": { "text": "Place this Tamer as that Digimon's bottom digivolution card if there are no Tamer cards in its digivolution cards.\nThis effect places the Tamer that activated the effect as the bottom digivolution card of 1 of your Digimon with no Tamer cards in its digivolution cards.\nAfter placing it, it becomes a digivolution card.\nA card added to digivolution cards by <Mind Link> counts as an effect that places digivolution cards. Therefore, an inherited effect on the Tamer card placed in digivolution cards can activate.", "source": "glossary-pdf" },
+        "ja": { "text": "このテイマーを、進化元にテイマーカードが無いそのデジモンの進化元の下に置く\nこの効果を発揮したテイマーを、進化元にテイマーカードの無い自分のデジモン1体の進化元の下に置く効果です。置いて以降は、そのデジモンの進化元となります。≪マインドリンク≫で進化元に増えた際は「効果で進化元が増えたとき」とみなされ、デジモンの進化元に置かれたテイマーカードの進化元効果を発揮することができます。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "將此馴獸師放置在進化元中沒有馴獸師卡的數碼寶貝的進化元下面\n將發揮此效果的馴獸師，放置在我方1隻進化元中沒有馴獸師卡的數碼寶貝的進化元下面的效果。放置之後，即成為該數碼寶貝的進化元。因《意識連結》而增加進化元時，視為「因效果增加進化元時」，放置在數碼寶貝進化元的馴獸師卡可以發揮進化元效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（将此驯兽师置于该进化源中没有驯兽师卡牌的数码宝贝的进化源最下方）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Overflow",
+      "kind": "keyword",
+      "names": { "en": "Overflow", "ja": "オーバーフロー", "zh-Hant": "數據溢位", "zh-Hans": "溢出" },
+      "desc": {
+        "en": { "text": "This rule states that when a Digimon ACE card is moved from a battle area or from under another card to another area, your memory must be reduced according to the specified value.\nThis rule applies when a Digimon ACE card is moved from under a Digimon, digivolution cards, or from under a Tamer to an area other than the battle area.\n<Overflow> is a rule, not an effect. Therefore, you must immediately reduce your memory as soon as the move is confirmed, even if an effect is still activating.", "source": "glossary-pdf" },
+        "ja": { "text": "デジモンACEのカードが、バトルエリアかカードの下からそれ以外の場所に移動したときに、指定された分だけメモリーをマイナスするルールです。\nデジモンACEのカードがデジモン、またはデジモンの進化元、テイマーの下に置かれている状態から、バトルエリア以外の場所に移動するとき、適用されます。≪オーバーフロー≫は効果ではなく、ルールとなります。ですので、移動が確定した時点で、効果の途中であっても即座に指定した分だけメモリーをマイナスします。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "數碼寶貝ACE卡從戰鬥區或卡片下面移動到其他的區域時，會減去指定的記憶體的規則。\n數碼寶貝ACE卡從數碼寶貝、或放置在數碼寶貝的進化元或馴獸師下面的狀態，移動到戰鬥區以外的區域時也適用。《數據溢位》並非效果，而是規則。因此，在確定移動的當下，即使是正在發揮某個效果中，也會立即減去指定的記憶體。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "（若从区域或卡牌的下方，被送到除此以外的场所的场合，则内存值-4）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Collision",
+      "kind": "keyword",
+      "names": { "en": "Collision", "ja": "衝突", "zh-Hant": "衝突", "zh-Hans": "冲突" },
+      "desc": {
+        "en": { "text": "（During this Digimon's attack, all of your opponent's Digimon gain ＜Blocker＞, and the opponent blocks if able.）", "source": "reminder" },
+        "ja": { "text": "（このデジモンのアタック中、相手のデジモン全てに≪ブロッカー≫を与え、相手は可能ならブロックする）", "source": "reminder" },
+        "zh-Hant": { "text": "（此數碼寶貝進行攻擊中，對方全體數碼寶貝獲得《格擋》，且對方應盡可能進行格擋）", "source": "reminder" },
+        "zh-Hans": { "text": "（此数码宝贝的攻击中，给与对方所有数码宝贝《阻挡者》效果，对方要尽可能阻挡）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Fortitude",
+      "kind": "keyword",
+      "names": { "en": "Fortitude", "ja": "不屈", "zh-Hant": "不屈", "zh-Hans": "不屈" },
+      "desc": {
+        "en": { "text": "（When this Digimon with digivolution cards is deleted, play this card without paying the cost）", "source": "reminder" },
+        "ja": { "text": "（進化元を持つこのデジモンが消滅したとき、このカードをコストを支払わずに登場させる）", "source": "reminder" },
+        "zh-Hant": { "text": "（持有進化元的此數碼寶貝消滅時，這張卡片不需耗費消耗值即可登場）", "source": "reminder" },
+        "zh-Hans": { "text": "（当持有进化源的此数码宝贝被消灭时，不支付费用登场此卡牌）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Iceclad",
+      "kind": "keyword",
+      "names": { "en": "Iceclad", "ja": "氷装", "zh-Hant": "冰裝", "zh-Hans": "冰装" },
+      "desc": {
+        "en": { "text": "（Other than against Security Digimon, compare the number of digivolution cards instead of DP in this Digimon's battles.）", "source": "reminder" },
+        "ja": { "text": "（このデジモンのセキュリティデジモン以外とのバトルではDPではなく進化元枚数を比べる）", "source": "reminder" },
+        "zh-Hant": { "text": "（此數碼寶貝在和非安全區數碼寶貝的對戰中，將比較進化元張數而不是DP值）", "source": "reminder" },
+        "zh-Hans": { "text": "（此数码宝贝在与安防数码宝贝以外的战斗中，不是比较DP而是比较进化源张数）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Decode",
+      "kind": "keyword",
+      "names": { "en": "Decode", "ja": "デコード", "zh-Hant": "解碼", "zh-Hans": "解码" },
+      "desc": {
+        "en": { "text": "（When this Digimon would leave the battle area other than in battle, you may play 1 specified Digimon card from its digivolution cards without paying the cost.）", "source": "reminder" },
+        "ja": { "text": "（このデジモンがバトル以外でバトルエリアを離れるとき、このデジモンの進化元から、指定のデジモンカード1枚をコストを支払わず登場できる）", "source": "reminder" },
+        "zh-Hant": { "text": "（此數碼寶貝因對戰以外的原因離開戰鬥區時，從此數碼寶貝的進化元中，1張藍色Lv.4的數碼寶貝卡不需耗費消耗值即可登場）", "source": "reminder" },
+        "zh-Hans": { "text": "（当此数码宝贝因战斗以外的方式将要离开战斗区时，可以从此数码宝贝的进化源中，不支付费用登场1张指定的数码宝贝卡牌）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Overclock",
+      "kind": "keyword",
+      "names": { "en": "Overclock", "ja": "オーバークロック", "zh-Hant": "超頻", "zh-Hans": "超频" },
+      "desc": {
+        "en": { "text": "（At the end of your turn, by deleting 1 of your Tokens or other [Composite] trait Digimon, this Digimon attacks a player without suspending.）", "source": "reminder" },
+        "ja": { "text": "（自分のターン終了時、自分のトークンか特徴に「合成型」を持つ他の自分のデジモン1体を消滅させることで、このデジモンでレストせずにプレイヤーにアタックする）", "source": "reminder" },
+        "zh-Hant": { "text": "（我方回合結束時，消滅我方的指示物或我方1隻其他擁有「合成型」特徵的數碼寶貝，此數碼寶貝不需轉為休息即可攻擊玩家）", "source": "reminder" },
+        "zh-Hans": { "text": "（当我方的回合结束时，可消灭我方的1张替代卡或我方另1只拥有“合成型”特征的数码宝贝，并不将此数码宝贝转换为休息状态而攻击玩家）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "UseReq",
+      "kind": "keyword",
+      "names": { "en": "Use Req.", "ja": "使用条件", "zh-Hant": "使用條件", "zh-Hans": "使用条件" },
+      "desc": {
+        "en": { "text": "（Specified cards let you ignore color requirements.）", "source": "reminder" },
+        "ja": { "text": "（指定のカードで色条件を無視できる）", "source": "reminder" },
+        "zh-Hant": { "text": "（以指定的卡片可以無視顏色條件）", "source": "reminder" },
+        "zh-Hans": { "text": "（我方存在指定的卡牌也可以无视颜色条件）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Training",
+      "kind": "keyword",
+      "names": { "en": "Training", "ja": "トレーニング", "zh-Hant": "鍛鍊", "zh-Hans": "训练" },
+      "desc": {
+        "en": { "text": "（In the main phase, by suspending this Digimon, place your deck's top card face down as this Digimon's bottom digivolution card. This effect can also activate in the breeding area.）", "source": "reminder" },
+        "ja": { "text": "（メイン中、このデジモンをレストさせることで、自分のデッキの上から1枚をこのデジモンの進化元の下に裏向きで置く。この効果は育成エリアでも発揮できる）", "source": "reminder" },
+        "zh-Hant": { "text": "（在主要階段中，使此數碼寶貝休息，即可從我方卡組上面將1張卡片背面朝上放置在此數碼寶貝的進化元下面。此效果在育成區也可以發揮）", "source": "reminder" },
+        "zh-Hans": { "text": "（主要阶段中，可将此数码宝贝转换为休息状态，并将我方卡组最上方的1张卡牌正面朝下置于此数码宝贝的进化源最下方。此效果在养成区中也可以发动）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Partition",
+      "kind": "keyword",
+      "names": { "en": "Partition", "ja": "パーティション", "zh-Hant": "分裂", "zh-Hans": "分裂" },
+      "desc": {
+        "en": { "text": "（When this Digimon with each of the specified digivolution cards would leave the battle area other than by your effects or a battle, you may play 1 each of the specified cards without paying the costs.）", "source": "reminder" },
+        "ja": { "text": "（進化元に指定のカードが1枚ずつあるこのデジモンが自分の効果とバトル以外でバトルエリアを離れるとき、指定のカード1枚ずつをコストを支払わずに登場できる）", "source": "reminder" },
+        "zh-Hant": { "text": "（在進化元中各有1張指定卡片的此數碼寶貝因我方效果和對戰以外的原因離開戰鬥區時，各1張指定的卡片不需耗費消耗值即可登場）", "source": "reminder" },
+        "zh-Hans": { "text": "（当进化源中存在指定卡牌各1张的此数码宝贝因我方效果和战斗以外的方式将要离开战斗区时，可以不支付费用登场指定的卡牌各1张）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Scapegoat",
+      "kind": "keyword",
+      "names": { "en": "Scapegoat", "ja": "スケープゴート", "zh-Hant": "替身", "zh-Hans": "替罪" },
+      "desc": {
+        "en": { "text": "（When this Digimon would be deleted other than by your effects, by deleting 1 of your other Digimon, it isn't deleted.）", "source": "reminder" },
+        "ja": { "text": "（このデジモンが自分の効果以外で消滅するとき、他の自分のデジモン1体を消滅させることで、消滅しない）", "source": "reminder" },
+        "zh-Hant": { "text": "（此數碼寶貝因我方效果以外的原因即將消滅時，消滅我方1隻其他的數碼寶貝，即不會消滅）", "source": "reminder" },
+        "zh-Hans": { "text": "（当此数码宝贝因我方效果以外的方式将要被消灭时，可消灭我方的另1只数码宝贝，并使此数码宝贝不会被消灭）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Vortex",
+      "kind": "keyword",
+      "names": { "en": "Vortex", "ja": "ヴォルテクス", "zh-Hant": "渦旋", "zh-Hans": "旋风" },
+      "desc": {
+        "en": { "text": "（At the end of your turn, this Digimon may attack an opponent's Digimon. With this effect, it can attack the turn it was played.）", "source": "reminder" },
+        "ja": { "text": "（自分のターン終了時、このデジモンで相手のデジモンにアタックできる。この効果では、登場したターンでもアタックできる）", "source": "reminder" },
+        "zh-Hant": { "text": "（我方回合結束時，可使用此數碼寶貝攻擊對方的數碼寶貝。使用此效果，在登場回合也可以進行攻擊）", "source": "reminder" },
+        "zh-Hans": { "text": "（当我方的回合结束时，可以用此数码宝贝攻击对方的数码宝贝。使用此效果的话，在登场的回合中也能进行攻击）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Execute",
+      "kind": "keyword",
+      "names": { "en": "Execute", "ja": "エグゼキュート", "zh-Hant": "執行", "zh-Hans": "处决" },
+      "desc": {
+        "en": { "text": "（At the end of your turn, this Digimon may attack. At the end of that attack, delete this Digimon. Your opponent's unsuspended Digimon can also be attacked with this effect.）", "source": "reminder" },
+        "ja": { "text": "（自分のターン終了時、このデジモンでアタックできる。このアタック終了時、このデジモンは消滅する。この効果ではアクティブ状態の相手のデジモンにもアタックできる）", "source": "reminder" },
+        "zh-Hant": { "text": "（我方回合結束時，可以使用此數碼寶貝進行攻擊。此攻擊結束時，消滅此數碼寶貝。使用此效果也可攻擊對方活動狀態的數碼寶貝）", "source": "reminder" },
+        "zh-Hans": { "text": "（当我方的回合结束时，可以用此数码宝贝进行攻击。当本次攻击结束时，消灭此数码宝贝。通过此效果也可以攻击对方活跃状态的数码宝贝）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Detach",
+      "kind": "keyword",
+      "names": {
+        "en": "Detach",
+        "ja": "分離",
+        "zh-Hant": "分離",
+        "zh-Hans": "分离"
+      },
+      "desc": {
+        "en": {
+          "text": "(When this Digimon would leave the battle area other than by your effects, by trashing 1 of its specified link cards, it doesn't leave.)",
+          "source": "reminder"
+        },
+        "ja": {
+          "text": "（このデジモンが自分の効果以外でバトルエリアを離れるとき、このデジモンの指定のリンクカード1枚を破棄することで、離れない）",
+          "source": "reminder"
+        },
+        "zh-Hant": {
+          "text": "（此數碼寶貝因我方效果以外的原因離開戰鬥區時，廢除1張此數碼寶貝指定的連線卡片，即不會離開）",
+          "source": "reminder"
+        },
+        "zh-Hans": {
+          "text": "（当此数码宝贝因我方效果以外的方式将要离开战斗区时，可丢弃此数码宝贝的1张指定的链接卡牌，并使此数码宝贝不会离开）",
+          "source": "reminder"
+        }
+      }
+    },
+    {
+      "id": "Succession",
+      "kind": "keyword",
+      "names": {
+        "en": "Succession",
+        "ja": "継承",
+        "zh-Hant": "繼承",
+        "zh-Hans": "继承"
+      },
+      "desc": {
+        "en": {
+          "text": "(This Digimon gains all effects other than ＜Succession＞ on its topmost specified digivolution card.)",
+          "source": "reminder"
+        },
+        "ja": {
+          "text": "（このデジモンの進化元の指定のカードのうち最も上にある1枚の≪継承≫以外の効果全てを得る）",
+          "source": "reminder"
+        },
+        "zh-Hant": {
+          "text": "（獲得此數碼寶貝進化元中最上面一張指定卡片內《繼承》以外的全數效果）",
+          "source": "reminder"
+        },
+        "zh-Hans": {
+          "text": "（获得此数码宝贝进化源的指定卡牌中最上方的1张的《继承》以外的所有效果）",
+          "source": "reminder"
+        }
+      }
+    },
+    {
+      "id": "Fragment",
+      "kind": "keyword",
+      "names": { "en": "Fragment", "ja": "フラグメント", "zh-Hant": "破碎", "zh-Hans": "碎片" },
+      "desc": {
+        "en": { "text": "（When this Digimon would be deleted, by trashing any ≪x≫ of its digivolution cards, it isn't deleted.）", "source": "reminder" },
+        "ja": { "text": "（このデジモンが消滅するとき、このデジモンの進化元を選んで《x》枚破棄することで、消滅しない）", "source": "reminder" },
+        "zh-Hant": { "text": "（此數碼寶貝即將消滅時，選擇並廢除《x》張此數碼寶貝的進化元卡，即不會消滅）", "source": "reminder" },
+        "zh-Hans": { "text": "（当此数码宝贝将要被消灭时，可选择并丢弃此数码宝贝的<x>张进化源，并使此数码宝贝不会被消灭）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Progress",
+      "kind": "keyword",
+      "names": { "en": "Progress", "ja": "プログレス", "zh-Hant": "提升", "zh-Hans": "进程" },
+      "desc": {
+        "en": { "text": "（While attacking, your opponent's effects don't affect this Digimon.）", "source": "reminder" },
+        "ja": { "text": "（アタック中のこのデジモンは相手の効果を受けない）", "source": "reminder" },
+        "zh-Hant": { "text": "（在攻擊中的此數碼寶貝不受對方的效果影響）", "source": "reminder" },
+        "zh-Hans": { "text": "（攻击中的此数码宝贝不受到对方效果的影响）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "LinkPlus",
+      "kind": "keyword",
+      "names": { "en": "Link +1", "ja": "リンク+1", "zh-Hant": "連線+1", "zh-Hans": "链接+1" },
+      "desc": {
+        "en": { "text": "（Add 1 to this Digimon's maximum links.）", "source": "reminder" },
+        "ja": { "text": "（このデジモンのリンク枚数上限+1）", "source": "reminder" },
+        "zh-Hant": { "text": "（此數碼寶貝的連線張數上限+1）", "source": "reminder" },
+        "zh-Hans": { "text": "（此数码宝贝的链接张数上限+1）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "ArtsDigivolve",
+      "kind": "keyword",
+      "names": { "en": "Arts Digivolve", "ja": "アーツ進化", "zh-Hant": "技藝進化", "zh-Hans": "技艺进化" },
+      "desc": {
+        "en": { "text": "（Instead of trashing after use, your cards may digivolve into this card without paying the cost.）", "source": "reminder" },
+        "ja": { "text": "（使用後、破棄する代わりに自分のカードをこのカードにコストを支払わず進化できる）", "source": "reminder" },
+        "zh-Hant": { "text": "（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）", "source": "reminder" },
+        "zh-Hans": { "text": "（使用后，可以将我方的卡牌不支付费用进化成此卡牌以代替丢弃）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "BlastDNADigivolve",
+      "kind": "keyword",
+      "names": { "en": "Blast DNA Digivolve", "ja": "ブラストジョグレス", "zh-Hant": "BLAST合體進化", "zh-Hans": "突风合步" },
+      "desc": {
+        "en": { "text": "（1 of your specified Digimon and 1 specified card in the hand may DNA digivolve into this card.）", "source": "reminder" },
+        "ja": { "text": "（指定の自分のデジモン1体と手札の指定のカード1枚で、このカードにジョグレス進化できる）", "source": "reminder" },
+        "zh-Hant": { "text": "（以我方1隻指定的數碼寶貝和手牌中1張指定的卡片，可以合體進化成這張卡片）", "source": "reminder" },
+        "zh-Hans": { "text": "（可以将我方1只指定的数码宝贝和手牌中1张指定的卡牌，合步进化成此卡牌）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Ascension",
+      "kind": "keyword",
+      "names": { "en": "Ascension", "ja": "天昇", "zh-Hant": "昇天", "zh-Hans": "升天" },
+      "desc": {
+        "en": { "text": "（When this Digimon is deleted, you may place this card as the top security card.）", "source": "reminder" },
+        "ja": { "text": "（このデジモンが消滅したとき、このカードをセキュリティの上に置ける）", "source": "reminder" },
+        "zh-Hant": { "text": "（此數碼寶貝消滅時，可將這張卡片放置在安全區上面）", "source": "reminder" },
+        "zh-Hans": { "text": "（当此数码宝贝被消灭时，可以将此卡牌置于安防区的最上方）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Guard",
+      "kind": "keyword",
+      "names": { "en": "Guard", "ja": "守護", "zh-Hant": "守護", "zh-Hans": "守护" },
+      "desc": {
+        "en": { "text": "（When any of your other Digimon would leave the battle area by your opponent's effects, by deleting this Digimon, they don't leave.）", "source": "reminder" },
+        "ja": { "text": "（他の自分のデジモンが相手の効果でバトルエリアを離れるとき、このデジモンを消滅させることで、離れない）", "source": "reminder" },
+        "zh-Hant": { "text": "（我方其他數碼寶貝因對方的效果即將離開戰鬥區時，消滅此數碼寶貝，即不會離開。）", "source": "reminder" },
+        "zh-Hans": { "text": "（当我方其它数码宝贝因对方的效果将要离开战斗区时，可消灭此数码宝贝，并使其不会离开）", "source": "reminder" }
+      },
+      "notes": "The ja name follows the EX12 card faces (≪守護≫), not the official-terms table's ガード, per EX12-056/057/072 evidence."
+    },
+    {
+      "id": "Engage",
+      "kind": "keyword",
+      "names": { "en": "Engage", "ja": "急襲", "zh-Hant": "突襲", "zh-Hans": "急袭" },
+      "desc": {
+        "en": { "text": "（At the end of your turn, this Digimon may attack.）", "source": "reminder" },
+        "ja": { "text": "（自分のターン終了時、このデジモンでアタックできる）", "source": "reminder" },
+        "zh-Hant": { "text": "（我方回合結束時，可使用此數碼寶貝進行攻擊）", "source": "reminder" },
+        "zh-Hans": { "text": "（当我方的回合结束时，可以用此数码宝贝进行攻击）", "source": "reminder" }
+      }
+    },
+    {
+      "id": "Rule",
+      "kind": "marker",
+      "names": { "en": "Rule", "ja": "ルール", "zh-Hant": "規則", "zh-Hans": "规则" },
+      "desc": {
+        "en": { "text": "A label marking rules text on a card, such as rules that treat the card as another name or trait. Rules are not effects and are always applied.", "source": "manual" },
+        "ja": { "text": "名称や特徴を別のものとしても扱うなど、カードのルールを示すラベルです。ルールは効果ではなく、常に適用されます。", "source": "manual" },
+        "zh-Hant": { "text": "表示卡片規則的標記，例如名稱或特徵也視為其他名稱或特徵的規則。規則並非效果，會經常適用。", "source": "manual" },
+        "zh-Hans": { "text": "表示卡牌规则的标记，例如名称或特征也视为其他名称或特征的规则。规则并非效果，会始终适用。", "source": "manual" }
+      }
+    },
+    {
+      "id": "Link",
+      "kind": "marker",
+      "names": { "en": "Link", "ja": "リンク", "zh-Hant": "連線", "zh-Hans": "链接" },
+      "desc": {
+        "en": { "text": "（Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.）", "source": "reminder" },
+        "ja": { "text": "（手札/バトルエリアから、このカードをバトルエリアの指定のデジモンに横向きで差し込む）", "source": "reminder" },
+        "zh-Hant": { "text": "（從手牌/戰鬥區，將這張卡片以橫向插入戰鬥區指定的數碼寶貝）", "source": "reminder" },
+        "zh-Hans": { "text": "（从手牌/战斗区中，将此卡牌以横向状态插入战斗区中指定的数码宝贝中）", "source": "reminder" }
+      },
+      "notes": "Marks the link-condition line on Digimon/Tamer cards (BT21+); the reminder is the link-condition explainer from BT21-009."
+    },
+    {
+      "id": "Digivolve",
+      "kind": "digivolve",
+      "names": { "en": "Digivolve", "ja": "進化", "zh-Hant": "進化", "zh-Hans": "进化" },
+      "desc": {
+        "en": { "text": "Transforming a Digimon into a Digimon one level higher than its own.\nA Digimon card is placed on top of a Digimon that meets its digivolution requirements, and the digivolve cost is paid. A card is then drawn from the deck as a digivolution bonus.", "source": "glossary-pdf" },
+        "ja": { "text": "デジモンを進化させることです。\n進化条件を満たしているデジモンの上に、手札からデジモンカードを重ねて置き、進化コストを支払うことで行います。進化すると、進化ボーナスとしてデッキからカードを1枚ドローします。特殊進化での進化も、上記と同様に行います。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "使數碼寶貝進化。\n耗費進化消耗值，從手牌中取數碼寶貝卡，重疊放置在滿足進化條件的數碼寶貝上面。進化時，從卡組抽1張卡片作為進化獎勵。特殊進化的進化動作與上述相同。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "使数码宝贝进化。支付进化费用，从手牌中将数码宝贝卡牌重叠放置在满足进化条件的数码宝贝上方。进化时，从卡组抽1张卡牌作为进化奖励。", "source": "manual" }
+      }
+    },
+    {
+      "id": "DNADigivolve",
+      "kind": "digivolve",
+      "names": { "en": "DNA Digivolve", "ja": "ジョグレス", "zh-Hant": "合體進化", "zh-Hans": "合步" },
+      "desc": {
+        "en": { "text": "Digivolving a Digimon using DNA digivolution. Stack all of the Digimon specified by the DNA digivolution requirements on top of each other unsuspended, place the card you're DNA digivolving into from your hand on top of both Digimon, and pay the DNA digivolution cost. Then, draw a card from your deck as a digivolution bonus.", "source": "glossary-pdf" },
+        "ja": { "text": "デジモンをジョグレス進化させることです。\n「ジョグレス」で指定されている条件に合う自分のデジモンを、アクティブ状態にして進化元ごと全て重ね、その上に手札からジョグレス進化させるカードを置いて、進化コストを支払います。ジョグレス進化も進化ボーナスによる1ドローを行います。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "指的是將數碼寶貝進行合體進化。\n將滿足「合體」指定條件的數碼寶貝置為活動狀態，按照進化元順序全部疊在一起，再從手牌中將要合體進化的卡片放置在上面，並耗費進化消耗値。合體進化也因進化獎勵而可以抽1張卡片。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "指将数码宝贝进行合步进化。将满足“合步”指定条件的我方数码宝贝转换为活跃状态并连同进化源全部重叠，再将手牌中要合步进化的卡牌置于其上方，并支付进化费用。合步进化也可以通过进化奖励抽1张卡牌。", "source": "manual" }
+      }
+    },
+    {
+      "id": "AppFusion",
+      "kind": "digivolve",
+      "names": { "en": "App Fusion", "ja": "アプ合体", "zh-Hant": "APP合體", "zh-Hans": "应用合体" },
+      "desc": {
+        "en": { "text": "If 2 such cards are linked together, stack the link card on top and digivolve.", "source": "reminder" },
+        "ja": { "text": "2種のカードによるリンク状態なら、リンクカードを上に重ね進化する", "source": "reminder" },
+        "zh-Hant": { "text": "若為2種卡片的連線狀態，將連線卡片疊放在上面進化", "source": "reminder" },
+        "zh-Hans": { "text": "若处于2种卡牌的链接状态，则将链接卡牌重叠在上方进化", "source": "reminder" }
+      },
+      "notes": "AD1 App Fusion has no parenthesized reminder; the desc is the card-face explainer line that follows the requirement (AD1-005)."
+    },
+    {
+      "id": "BurstDigivolve",
+      "kind": "digivolve",
+      "names": { "en": "Burst Digivolve", "ja": "バースト進化", "zh-Hant": "爆裂進化", "zh-Hans": "爆裂进化" },
+      "desc": {
+        "en": { "text": "Refers to burst digivolution of a Digimon.\nIf you return 1 of your Tamers to your hand according to the Tamer specified in [Burst Digivolve] on a card in your hand, you can digivolve that card for the specified digivolution cost.\nYou also draw a card from your deck for burst digivolution as the digivolution bonus.\nAfter a Digimon is burst digivolved, you must trash its top card at the end of the turn.", "source": "glossary-pdf" },
+        "ja": { "text": "デジモンをバースト進化させることです。\n手札のカードの「バースト進化」で指定されている自分のテイマー1体を手札に戻すことで、指定された進化コストで進化することができます。バースト進化も進化ボーナスによる1ドローを行います。バースト進化したデジモンは、そのターンの終了時に、重ねられているカードを上から1枚破棄しなくてはなりません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "使數碼寶貝進行爆裂進化。\n將手牌中卡片的「爆裂進化」指定的我方1隻馴獸師放回手牌，即可以指定的進化消耗值進行進化。爆裂進化也因進化獎勵而可以抽1張卡片。進行爆裂進化的數碼寶貝在進化的回合結束時，必須廢除1張疊放在上面的卡片。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "使数码宝贝进行爆裂进化。将手牌中卡牌的“爆裂进化”指定的我方1张驯兽师放回手牌，即可以指定的进化费用进行进化。爆裂进化也可以通过进化奖励抽1张卡牌。进行爆裂进化的数码宝贝在该回合结束时，必须丢弃重叠在其最上方的1张卡牌。", "source": "manual" }
+      }
+    },
+    {
+      "id": "DigiXros",
+      "kind": "digivolve",
+      "names": { "en": "DigiXros", "ja": "デジクロス", "zh-Hant": "數碼合體", "zh-Hans": "数码合体" },
+      "aliases": {
+        "en": ["DigiXros -1"],
+        "ja": ["デジクロス-1"],
+        "zh-Hant": ["數碼合體-1"],
+        "zh-Hans": ["数码合体-1"]
+      },
+      "desc": {
+        "en": { "text": "This is a special rule for playing Digimon with DigiXros requirements.\nWhen you play a Digimon with DigiXros requirements, by placing the Digimon cards specified in the DigiXros requirements as digivolution cards under the Digimon that you're playing from your hand or battle area, you can reduce the play cost for every card placed according to the value specified in the DigiXros requirements.", "source": "glossary-pdf" },
+        "ja": { "text": "デジクロス条件を持つデジモンの登場で行える、特別な登場のルールです。\nデジクロス条件を持つデジモンを登場させるとき、デジクロス条件に書かれたデジモンカードを、手札かバトルエリアの自分のデジモンから登場させるデジモンの進化元として置くことで、登場コストを置いたカード1枚につき、デジクロス条件で指定されただけマイナスできます。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "可以使持有數碼合體條件的數碼寶貝登場的特別登場規則。\n在讓持有數碼合體條件的數碼寶貝登場時，從手牌中或是自己戰鬥區的數碼寶貝中，將記載數碼合體條件的卡片放置在即將登場的數碼寶貝進化元，每放置1張卡片，登場消耗值即可依數碼合體條件的指定減少。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "当将要登场时，可以从手牌/战斗区中置于此卡牌的下方。每放置1张减少登场费用", "source": "reminder" }
+      },
+      "notes": "The zh-Hans desc is the card-face DigiXros explainer line (no glossary exists for zh-Hans)."
+    },
+    {
+      "id": "SpecialDigivolutionCondition",
+      "kind": "digivolve",
+      "names": { "en": "Special Digivolution Condition", "ja": "特殊進化", "zh-Hant": "特殊進化", "zh-Hans": "特殊进化" },
+      "desc": {
+        "en": { "text": "Special digivolution requirements written on Digimon cards that are different from standard digivolution requirements.", "source": "glossary-pdf" },
+        "ja": { "text": "デジモンカードに書かれている、そのデジモンに進化するために必要な条件のうち、通常の進化条件とは異なる、特殊な条件のものです。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "為了進化成該數碼寶貝，記載在數碼寶貝卡上的必要條件中，有與一般進化條件不同的特殊條件。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "记载在数码宝贝卡牌上的进化条件中，与一般进化条件不同的特殊条件。", "source": "manual" }
+      }
+    },
+    {
+      "id": "Assembly",
+      "kind": "digivolve",
+      "names": { "en": "Assembly", "ja": "アセンブリ", "zh-Hant": "集結", "zh-Hans": "组装" },
+      "aliases": {
+        "en": ["Assembly -1"],
+        "ja": ["アセンブリ-1"],
+        "zh-Hant": ["集結-1"],
+        "zh-Hans": ["组装-1"]
+      },
+      "desc": {
+        "en": { "text": "When this would be played, by placing the specified cards from the trash under it, reduce the play cost.", "source": "reminder" },
+        "ja": { "text": "登場するとき、トラッシュから指定の枚数このカードの下に置くことで、登場コストをマイナスする", "source": "reminder" },
+        "zh-Hant": { "text": "登場時，從廢卡區將指定的張數放置在這張卡片下面，即可減少登場消耗值", "source": "reminder" },
+        "zh-Hans": { "text": "当将要登场时，可从废弃区中将指定张数的卡牌置于此卡牌下方，并减少登场费用", "source": "reminder" }
+      },
+      "notes": "Assembly (BT24+) has no glossary entry; the desc is the card-face explainer that follows the requirement line."
+    },
+    {
+      "id": "OnPlay",
+      "kind": "timing",
+      "names": { "en": "On Play", "ja": "登場時", "zh-Hant": "登場時", "zh-Hans": "登场时" },
+      "desc": {
+        "en": { "text": "Triggers when Digimon are played directly to the battle area.\nDoes not apply to digivolving Digimon or Digimon moved into play from the breeding area.", "source": "glossary-pdf" },
+        "ja": { "text": "デジモンを直接バトルエリアに登場させたタイミングです。進化や、育成エリアからデジモンを移動させたときは【登場時】とはみなしません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "數碼寶貝直接登場於戰鬥區的時間點。進化和移動育成區的數碼寶貝時不視為【登場時】。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "数码宝贝直接登场于战斗区的时机。进化和从育成区移动数码宝贝时不视为【登场时】。", "source": "manual" }
+      }
+    },
+    {
+      "id": "WhenDigivolving",
+      "kind": "timing",
+      "names": { "en": "When Digivolving", "ja": "進化時", "zh-Hant": "進化時", "zh-Hans": "进化时" },
+      "desc": {
+        "en": { "text": "Triggers when a Digimon on the Battle Area digivolves.\nDigimon digivolved in the breeding area do not activate their When Digivolving effects. These effects activate after the player draws a card for the digivolution bonus.", "source": "glossary-pdf" },
+        "ja": { "text": "バトルエリアのデジモンが進化したタイミングです。育成エリアでは、進化しても進化時の効果は発揮しません。【進化時】の効果は、進化ボーナスによる1ドローの後で発揮します。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "在戰鬥區的數碼寶貝進化的時間點。即使在育成區進化，也不會發揮進化時的效果。【進化時】的效果會在作為進化獎勵的抽1張卡片之後發揮。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "在战斗区的数码宝贝进化的时机。即使在育成区进化，也不会发动进化时的效果。【进化时】的效果会在作为进化奖励的抽1张卡牌之后发动。", "source": "manual" }
+      }
+    },
+    {
+      "id": "WhenAttacking",
+      "kind": "timing",
+      "names": { "en": "When Attacking", "ja": "アタック時", "zh-Hant": "攻擊時", "zh-Hans": "攻击时" },
+      "desc": {
+        "en": { "text": "Triggers when an attack is declared with the Digimon that has the [When Attacking] effect.\nTriggers at the same time as effects that read \"when one of your Digimon attacks\".", "source": "glossary-pdf" },
+        "ja": { "text": "効果を持つデジモン自身のアタック宣言で誘発するタイミングです。「自分のデジモンがアタックしたとき」の効果と同時誘発となります。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "持有效果的數碼寶貝在自身聲明攻擊時觸發的時間點。會同時觸發「我方的數碼寶貝攻擊時」的效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "持有效果的数码宝贝在自身宣言攻击时触发的时机。会与“当我方的数码宝贝进行攻击时”的效果同时触发。", "source": "manual" }
+      }
+    },
+    {
+      "id": "EndOfAttack",
+      "kind": "timing",
+      "names": { "en": "End of Attack", "ja": "アタック終了時", "zh-Hant": "攻擊結束時", "zh-Hans": "攻击结束时" },
+      "desc": {
+        "en": { "text": "Triggers after the resolution of the attack made by any Digimon with effects with this timing, and any effects that attack triggers. If that Digimon loses the battle or leaves play during the attack, the End of Attack effect doesn’t activate.\nEffects that activate during this timing are considered to be effects that activate during an attack.", "source": "glossary-pdf" },
+        "ja": { "text": "このタイミングの効果を持つデジモンでアタックし、それによって誘発した効果をすべて発揮した後、アタックが終了したタイミングです。アタック中に、バトルで敗北するなどしてこの効果を持つデジモンがいなくなってしまった場合、このタイミングの効果は誘発しません。このタイミングで発揮する効果は、アタック中に発揮しているものとして扱います。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "以持有此時間點效果的數碼寶貝進行攻擊，並在發揮所有觸發的效果後，結束攻擊的時間點。攻擊時，在對戰中戰敗而使持有此效果的數碼寶貝離場時，將不會觸發這個時間點的效果。在這個時間點發揮的效果，也視為攻擊中發揮的效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "以持有此时机效果的数码宝贝进行攻击，并在发动所有被触发的效果后，攻击结束的时机。攻击中，若持有此效果的数码宝贝因在战斗中战败等原因离场，则不会触发此时机的效果。在此时机发动的效果，也视为攻击中发动的效果。", "source": "manual" }
+      }
+    },
+    {
+      "id": "OnDeletion",
+      "kind": "timing",
+      "names": { "en": "On Deletion", "ja": "消滅時", "zh-Hant": "消滅時", "zh-Hans": "消灭时" },
+      "desc": {
+        "en": { "text": "Triggers when a Digimon is defeated in battle, deleted by a card effect, or deleted when its DP is reduced to 0.", "source": "glossary-pdf" },
+        "ja": { "text": "デジモンが消滅し、トラッシュに置かれたタイミングです。バトルで敗北したり、「デジモンを消滅させる」カードの効果を受けた、またはDP0になって消滅した場合などに発揮します。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "數碼寶貝消滅，並被放置在廢卡區的時間點。在對戰中戰敗，或受到「消滅數碼寶貝」卡片的效果影響，或DP值降至0而消滅時發揮。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "数码宝贝被消灭，并被置于废弃区的时机。在战斗中战败、受到“消灭数码宝贝”卡牌效果的影响、或DP降至0而被消灭时发动。", "source": "manual" }
+      }
+    },
+    {
+      "id": "Counter",
+      "kind": "timing",
+      "names": { "en": "Counter", "ja": "カウンター", "zh-Hant": "反擊", "zh-Hans": "反击" },
+      "desc": {
+        "en": { "text": "Effects that can be activated during the counter timing for the opponent's turn.\nOnly 1 activation per attack is possible.", "source": "glossary-pdf" },
+        "ja": { "text": "相手のターンのカウンタータイミングで発揮できる効果のタイミングです。1回のアタックにつき、1回だけ発揮させることができます。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "在對方回合的反擊時間可以發揮效果的時間點。每一次的攻擊可以發揮一次效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "在对方回合的反击时间可以发动效果的时机。每1次攻击只能发动1次效果。", "source": "manual" }
+      }
+    },
+    {
+      "id": "Security",
+      "kind": "timing",
+      "names": { "en": "Security", "ja": "セキュリティ", "zh-Hant": "安全區", "zh-Hans": "安防" },
+      "desc": {
+        "en": { "text": "When a card is turned over for a security check.\nIf the security card that is flipped over has this kind of effect, it activates automatically and has no memory cost.", "source": "glossary-pdf" },
+        "ja": { "text": "セキュリティがチェックされ、カードがめくられたタイミングです。セキュリティからめくられたカードがこのタイミングの効果を持っていた場合、コストを支払わずに発揮します。またオプションカードの場合、色条件を無視して発揮します。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "安全區遭到確認而被翻開卡片的時間點。從安全區被翻開的卡片持有此時間點的效果時，不需耗費消耗值即可發揮效果。另外如果是行動卡，則可無視顏色條件發揮效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "安防卡牌被判定而翻开的时机。从安防区翻开的卡牌持有此时机的效果时，不需支付费用即可发动。若是选项卡牌，则可无视颜色条件发动。", "source": "manual" }
+      }
+    },
+    {
+      "id": "Main",
+      "kind": "timing",
+      "names": { "en": "Main", "ja": "メイン", "zh-Hant": "主要", "zh-Hans": "主要" },
+      "desc": {
+        "en": { "text": "Effects that can be activated during your main phase.\nApplies to Option cards activated from your hand, or using optional effects of Digimon or Tamers during the main phase.", "source": "glossary-pdf" },
+        "ja": { "text": "自分のメインフェイズ中に発揮できる効果のタイミングです。オプションカードを手札から使用したり、デジモンやテイマーの効果でメインフェイズ中に任意に発揮できる効果が該当します。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "在我方的主要階段可以發揮效果的時間點。從手牌中使用的行動卡效果，或在主要階段中可以隨意發揮的數碼寶貝和馴獸師效果都屬適用的效果範圍。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "在我方的主要阶段可以发动效果的时机。从手牌中使用的选项卡牌效果，或在主要阶段中可以任意发动的数码宝贝和驯兽师的效果都属于此范围。", "source": "manual" }
+      }
+    },
+    {
+      "id": "YourTurn",
+      "kind": "timing",
+      "names": { "en": "Your Turn", "ja": "自分のターン", "zh-Hant": "我方回合", "zh-Hans": "我方的回合" },
+      "desc": {
+        "en": { "text": "The period lasting from the start of your turn to its end.", "source": "glossary-pdf" },
+        "ja": { "text": "自分のターン開始時からターン終了時までの間です。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "從我方回合開始時至回合結束時的期間。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "从我方的回合开始时至回合结束时的期间。", "source": "manual" }
+      }
+    },
+    {
+      "id": "OpponentsTurn",
+      "kind": "timing",
+      "names": { "en": "Opponent's Turn", "ja": "相手のターン", "zh-Hant": "對方回合", "zh-Hans": "对方的回合" },
+      "aliases": { "en": ["Opponent’s Turn"] },
+      "desc": {
+        "en": { "text": "The period lasting from the start of your opponent’s turn to its end.", "source": "glossary-pdf" },
+        "ja": { "text": "相手のターン開始時からターン終了時までの間です。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "從對方回合開始時至回合結束時的期間。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "从对方的回合开始时至回合结束时的期间。", "source": "manual" }
+      }
+    },
+    {
+      "id": "AllTurns",
+      "kind": "timing",
+      "names": { "en": "All Turns", "ja": "お互いのターン", "zh-Hant": "雙方回合", "zh-Hans": "双方的回合" },
+      "desc": {
+        "en": { "text": "The period lasting from the start of your turn to the end of your opponent's turn.", "source": "glossary-pdf" },
+        "ja": { "text": "自分のターンと相手のターン、両方のターン開始時からターン終了時までの間です。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "我方回合和對方回合，從雙方回合開始時至回合結束時的期間。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "我方的回合和对方的回合，从双方回合开始时至回合结束时的期间。", "source": "manual" }
+      }
+    },
+    {
+      "id": "StartOfYourTurn",
+      "kind": "timing",
+      "names": { "en": "Start of Your Turn", "ja": "自分のターン開始時", "zh-Hant": "我方回合開始時", "zh-Hans": "我方的回合开始时" },
+      "desc": {
+        "en": { "text": "Triggers at the start of your turn.\nEffects activate before the unsuspend phase.", "source": "glossary-pdf" },
+        "ja": { "text": "自分のターンが開始した時点で誘発するタイミングです。アクティブフェイズより先に効果を発揮します。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "在我方回合開始時觸發的時間點。比活動階段先行發揮效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "在我方的回合开始时触发的时机。效果会先于激活阶段发动。", "source": "manual" }
+      }
+    },
+    {
+      "id": "EndOfYourTurn",
+      "kind": "timing",
+      "names": { "en": "End of Your Turn", "ja": "自分のターン終了時", "zh-Hant": "我方回合結束時", "zh-Hans": "我方的回合结束时" },
+      "desc": {
+        "en": { "text": "Triggers at the end of your turn. The turn doesn’t switch over until the effects finish activating.", "source": "glossary-pdf" },
+        "ja": { "text": "自分のターンが終了する時点で誘発するタイミングです。効果が発揮し終わるまでは、ターンは交代しません。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "在我方回合結束時觸發的時間點。在效果發揮結束之前，不會交換回合。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "在我方的回合结束时触发的时机。在效果发动结束之前，不会交换回合。", "source": "manual" }
+      }
+    },
+    {
+      "id": "StartOfOpponentsTurn",
+      "kind": "timing",
+      "names": { "en": "Start of Opponent's Turn", "ja": "相手のターン開始時", "zh-Hant": "對方回合開始時", "zh-Hans": "对方的回合开始时" },
+      "desc": {
+        "en": { "text": "Triggers at the start of your opponent's turn.", "source": "manual" },
+        "ja": { "text": "相手のターンが開始した時点で誘発するタイミングです。", "source": "manual" },
+        "zh-Hant": { "text": "在對方回合開始時觸發的時間點。", "source": "manual" },
+        "zh-Hans": { "text": "在对方的回合开始时触发的时机。", "source": "manual" }
+      }
+    },
+    {
+      "id": "EndOfOpponentsTurn",
+      "kind": "timing",
+      "names": { "en": "End of Opponent's Turn", "ja": "相手のターン終了時", "zh-Hant": "對方回合結束時", "zh-Hans": "对方的回合结束时" },
+      "aliases": { "en": ["End of Opponent’s Turn", "At End of Opponent's Turn"] },
+      "desc": {
+        "en": { "text": "Triggers at the end of your opponent's turn.", "source": "manual" },
+        "ja": { "text": "相手のターンが終了する時点で誘発するタイミングです。", "source": "manual" },
+        "zh-Hant": { "text": "在對方回合結束時觸發的時間點。", "source": "manual" },
+        "zh-Hans": { "text": "在对方的回合结束时触发的时机。", "source": "manual" }
+      }
+    },
+    {
+      "id": "EndOfAllTurns",
+      "kind": "timing",
+      "names": { "en": "End of All Turns", "ja": "お互いのターン終了時", "zh-Hant": "雙方回合結束時", "zh-Hans": "双方的回合结束时" },
+      "desc": {
+        "en": { "text": "Triggers at the end of each player's turn, on both your turn and your opponent's turn.", "source": "manual" },
+        "ja": { "text": "自分のターンと相手のターン、両方のターン終了時に誘発するタイミングです。", "source": "manual" },
+        "zh-Hant": { "text": "我方回合和對方回合，在雙方回合結束時觸發的時間點。", "source": "manual" },
+        "zh-Hans": { "text": "我方的回合和对方的回合，在双方回合结束时触发的时机。", "source": "manual" }
+      }
+    },
+    {
+      "id": "StartOfYourMainPhase",
+      "kind": "timing",
+      "names": { "en": "Start of Your Main Phase", "ja": "自分のメインフェイズ開始時", "zh-Hant": "我方主要階段開始時", "zh-Hans": "我方的主要阶段开始时" },
+      "desc": {
+        "en": { "text": "Triggers at the start of your main phase.", "source": "manual" },
+        "ja": { "text": "自分のメインフェイズが開始した時点で誘発するタイミングです。", "source": "manual" },
+        "zh-Hant": { "text": "在我方主要階段開始時觸發的時間點。", "source": "manual" },
+        "zh-Hans": { "text": "在我方的主要阶段开始时触发的时机。", "source": "manual" }
+      }
+    },
+    {
+      "id": "StartOfOpponentsMainPhase",
+      "kind": "timing",
+      "names": { "en": "Start of Opponent's Main Phase", "ja": "相手のメインフェイズ開始時", "zh-Hant": "對方主要階段開始時", "zh-Hans": "对方的主要阶段开始时" },
+      "desc": {
+        "en": { "text": "Triggers at the start of your opponent's main phase.", "source": "manual" },
+        "ja": { "text": "相手のメインフェイズが開始した時点で誘発するタイミングです。", "source": "manual" },
+        "zh-Hant": { "text": "在對方主要階段開始時觸發的時間點。", "source": "manual" },
+        "zh-Hans": { "text": "在对方的主要阶段开始时触发的时机。", "source": "manual" }
+      }
+    },
+    {
+      "id": "OncePerTurn",
+      "kind": "timing",
+      "names": { "en": "Once Per Turn", "ja": "ターンに1回", "zh-Hant": "每回合1次", "zh-Hans": "每回合1次" },
+      "aliases": { "ja": ["ターン1回"] },
+      "desc": {
+        "en": { "text": "Indicates effects that can only be activated once per turn.\nFor example, even if the conditions for activating the effect occurred multiple times in one turn, the effect could only be activated once.\nDifferent effects with the Once Per Turn restriction can still be activated in the same turn.\nAlso, if two separate Digimon possess the same effect with a Once Per Turn restriction, they can each be activated once during the same turn.", "source": "glossary-pdf" },
+        "ja": { "text": "1ターンに1回しか発揮しない効果であることを示します。たとえ、同じターンに複数回、その効果が発揮する条件を満たしていても、発揮できるのは1回だけとなります。別の内容の［ターンに1回］の効果は別々に発揮できます。また、他のデジモンやカードの持つ、同じ内容の［ターンに1回］はそれぞれ個別に発揮できます。", "source": "glossary-pdf" },
+        "zh-Hant": { "text": "表示每1回合只能發揮1次的效果。例如，即使在同一回合中數次滿足發揮該效果的條件，也只能發揮該效果1次。可以分別發揮不同內容的［每回合1次］效果。另外，可以個別發揮其他數碼寶貝和卡片所持有的相同內容的［每回合1次］效果。", "source": "glossary-pdf" },
+        "zh-Hans": { "text": "表示每回合只能发动1次的效果。即使在同一回合中多次满足发动该效果的条件，也只能发动该效果1次。不同内容的[每回合1次]效果可以分别发动。另外，其他数码宝贝和卡牌持有的相同内容的[每回合1次]效果也可以分别发动。", "source": "manual" }
+      },
+      "notes": "The normalizer strips digits, so the rarer [Twice Per Turn] CJK tags (ターンに2回/每回合2次) resolve to this entry; the English [Twice Per Turn] stays unmatched (timing tags are info-only)."
+    },
+    {
+      "id": "WhenLinking",
+      "kind": "timing",
+      "names": { "en": "When Linking", "ja": "リンク時", "zh-Hant": "連線時", "zh-Hans": "链接时" },
+      "desc": {
+        "en": { "text": "Triggers when a card is linked to this Digimon.", "source": "manual" },
+        "ja": { "text": "このデジモンがリンクしたときに誘発するタイミングです。", "source": "manual" },
+        "zh-Hant": { "text": "此數碼寶貝連線時觸發的時間點。", "source": "manual" },
+        "zh-Hans": { "text": "当此数码宝贝进行链接时触发的时机。", "source": "manual" }
+      }
+    },
+    {
+      "id": "WhenMoving",
+      "kind": "timing",
+      "names": { "en": "When Moving", "ja": "移動時", "zh-Hant": "移動時", "zh-Hans": "移动时" },
+      "desc": {
+        "en": { "text": "Triggers when this Digimon is moved from the breeding area to the battle area.", "source": "manual" },
+        "ja": { "text": "このデジモンが育成エリアからバトルエリアに移動したときに誘発するタイミングです。", "source": "manual" },
+        "zh-Hant": { "text": "此數碼寶貝從育成區移動到戰鬥區時觸發的時間點。", "source": "manual" },
+        "zh-Hans": { "text": "当此数码宝贝从育成区移动到战斗区时触发的时机。", "source": "manual" }
+      }
+    }
+  ],
+  "ignore": {
+    "exact": ["黑", "白"],
+    "patterns": ["名称中包含", "记述有", "进化源中存在", "拥有.+特征的Lv"]
+  }
+}

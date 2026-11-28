@@ -1,0 +1,155 @@
+[
+  {
+    "card_number": "P-009",
+    "language": "zh-Hant",
+    "origin": "unofficial_translation",
+    "label": "非官方翻譯",
+    "localization": {
+      "name": "亞古獸",
+      "effect": null,
+      "inherited_effect": "【我方回合】此數碼寶貝在名稱包含「暴龍獸」時，此數碼寶貝的DP值+2000。",
+      "security_effect": null,
+      "digi_types": [
+        "爬蟲類型"
+      ],
+      "rarity": "推廣"
+    },
+    "source_language": "ja",
+    "source_url": "https://digimoncard.com/cards/?category=503901&search=true",
+    "source_fields_sha256": {
+      "effect": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "inherited_effect": "a454fec986b049892c66e920e43a13082b0183c8ba59f5e92e4a7cd2827f493e",
+      "security_effect": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "terminology_reference_card": "RB1-004",
+    "terminology_reference_url": "https://hk.digimoncard.com/cardlist/?category=507017&search=true",
+    "review_status": "reviewed",
+    "notes": "Translation follows the P card; the RB-only card-number rule is excluded.",
+    "review": {
+      "final_localization_sha256": "7ff1fc04ebd846e174eb24a73734e35e00279fd4b6409baceb0f54fb0423cc6c",
+      "final_value_reviewer": "census_route_review",
+      "final_value_reviewed_at": "2026-10-04",
+      "final_value_review": {
+        "card_number": "P-009",
+        "language": "zh-Hant",
+        "value_semantic_review": "pass",
+        "localization_sha256": "7ff1fc04ebd846e174eb24a73734e35e00279fd4b6409baceb0f54fb0423cc6c",
+        "review_note": "保留我方回合、名稱包含暴龍獸與DP+2000；名稱／爬蟲類型與官方RB1繁中一致。 本紀錄綁定整份現行localization，包含推廣rarity與null框；未混入RB1獨有編號規則。",
+        "source_evidence": [
+          {
+            "url": "https://digimoncard.com/cards/?category=503901&search=true",
+            "locator": "P-009",
+            "verification": "Official JA P card text independently reopened."
+          },
+          {
+            "url": "https://hk.digimoncard.com/cardlist/?category=507017&search=true",
+            "locator": "RB1-004",
+            "verification": "Official Hant RB1 raw HTML independently fetched and card-detail wording inspected; only shared text/terminology used."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "card_number": "P-010",
+    "language": "zh-Hant",
+    "origin": "unofficial_translation",
+    "label": "非官方翻譯",
+    "localization": {
+      "name": "暴龍獸",
+      "effect": "【我方回合】此數碼寶貝的進化元中有「亞古獸」時，此數碼寶貝獲得《安全區攻擊+1》（此數碼寶貝進行確認的張數+1）。",
+      "inherited_effect": null,
+      "security_effect": null,
+      "digi_types": [
+        "恐龍型"
+      ],
+      "rarity": "推廣"
+    },
+    "source_language": "ja",
+    "source_url": "https://digimoncard.com/cards/?category=503901&search=true",
+    "source_fields_sha256": {
+      "effect": "a35f0348c0261b2a405f3c09c1dde28efa4ad7da167eddd1079a3bcdf58eefff",
+      "inherited_effect": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "security_effect": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "terminology_reference_card": "RB1-007",
+    "terminology_reference_url": "https://hk.digimoncard.com/cardlist/?category=507017&search=true",
+    "review_status": "reviewed",
+    "notes": "Translation follows the P card; the RB-only card-number rule is excluded.",
+    "review": {
+      "final_localization_sha256": "f3e48fa1b2b427893949549e80c52573eae775e5a6b3cba7e069e640a33e52aa",
+      "final_value_reviewer": "census_route_review",
+      "final_value_reviewed_at": "2026-10-04",
+      "final_value_review": {
+        "card_number": "P-010",
+        "language": "zh-Hant",
+        "value_semantic_review": "pass",
+        "localization_sha256": "f3e48fa1b2b427893949549e80c52573eae775e5a6b3cba7e069e640a33e52aa",
+        "review_note": "保留我方回合、進化元中精確亞古獸條件與安全區攻擊+1；名称／恐龍型與官方RB1繁中一致。 本紀錄綁定整份現行localization，包含推廣rarity與null框；未混入RB1獨有編號規則。",
+        "source_evidence": [
+          {
+            "url": "https://digimoncard.com/cards/?category=503901&search=true",
+            "locator": "P-010",
+            "verification": "Official JA P card text independently reopened."
+          },
+          {
+            "url": "https://hk.digimoncard.com/cardlist/?category=507017&search=true",
+            "locator": "RB1-007",
+            "verification": "Official Hant RB1 raw HTML independently fetched and card-detail wording inspected; only shared text/terminology used."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "card_number": "P-058",
+    "language": "zh-Hant",
+    "origin": "unofficial_translation",
+    "label": "非官方翻譯",
+    "localization": {
+      "name": "伽馬獸",
+      "effect": "【我方回合】場上存在我方紅色馴獸師時，此數碼寶貝也可攻擊對方活動狀態的數碼寶貝。",
+      "inherited_effect": null,
+      "security_effect": null,
+      "digi_types": [
+        "角龍型"
+      ],
+      "rarity": "推廣"
+    },
+    "source_language": "ja",
+    "source_url": "https://digimoncard.com/cards/?category=503901&search=true",
+    "source_fields_sha256": {
+      "effect": "a0be30dcd33857c14da896070ef7beb81d8de46fda2c1a9f8d673edf0f5f1fed",
+      "inherited_effect": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "security_effect": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "terminology_reference_card": "RB1-006",
+    "terminology_reference_url": "https://hk.digimoncard.com/cardlist/?category=507017&search=true",
+    "review_status": "reviewed",
+    "notes": "Translation follows the P card; the RB-only card-number rule is excluded.",
+    "review": {
+      "final_localization_sha256": "6310d675ab9bebceb9bd1900c19f733019f1269deafee5c8957bcfd113cbdf78",
+      "final_value_reviewer": "census_route_review",
+      "final_value_reviewed_at": "2026-10-04",
+      "final_value_review": {
+        "card_number": "P-058",
+        "language": "zh-Hant",
+        "value_semantic_review": "pass",
+        "localization_sha256": "6310d675ab9bebceb9bd1900c19f733019f1269deafee5c8957bcfd113cbdf78",
+        "review_note": "保留我方回合、我方紅色馴獸師與可攻擊對方活動狀態數碼寶貝；名稱／角龍型與官方RB1繁中一致。 本紀錄綁定整份現行localization，包含推廣rarity與null框；未混入RB1獨有編號規則。",
+        "source_evidence": [
+          {
+            "url": "https://digimoncard.com/cards/?category=503901&search=true",
+            "locator": "P-058",
+            "verification": "Official JA P card text independently reopened."
+          },
+          {
+            "url": "https://hk.digimoncard.com/cardlist/?category=507017&search=true",
+            "locator": "RB1-006",
+            "verification": "Official Hant RB1 raw HTML independently fetched and card-detail wording inspected; only shared text/terminology used."
+          }
+        ]
+      }
+    }
+  }
+]

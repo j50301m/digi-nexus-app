@@ -1,0 +1,298 @@
+[
+  {
+    "card_number": "BT12-030",
+    "language": "en",
+    "parallel_id": 0,
+    "effect": "[Special Digivolution Condition] [Digivolve] 3 from [Paildramon] or [Dinobeemon]\n[When Digivolving] If this Digimon has a blue digivolution card, unsuspend this Digimon. If it has a green digivolution card, suspend 1 of your opponent's Digimon. [End of Attack] This Digimon may digivolve into a Digimon card with [Imperialdramon] in its name in your hand for the digivolution cost. When this Digimon would digivolve by this effect, reduce the digivolution cost by 2.",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT12-030",
+    "language": "en",
+    "parallel_id": 1,
+    "effect": "[Special Digivolution Condition] [Digivolve] [Paildramon]/[Dinobeemon]: Cost 3\n[When Digivolving] If this Digimon has a blue digivolution card, unsuspend it. If it has a green one, suspend 1 of your opponent's Digimon.[End of Attack] This Digimon may digivolve into a Digimon card with [Imperialdramon] in its name in your hand with the digivolution cost reduced by 2.",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT12-030",
+    "language": "ja",
+    "parallel_id": 0,
+    "effect": "[特殊進化] 〔進化〕「パイルドラモン」か「ディノビーモン」から3\n【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに進化できる。この効果で進化するとき、支払う進化コスト-2。【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに進化コストを支払って進化できる。この効果で進化するとき、支払う進化コスト-2。",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT12-030",
+    "language": "ja",
+    "parallel_id": 1,
+    "effect": "[特殊進化] 〔進化〕「パイルドラモン」/「ディノビーモン」:コスト3\n【進化時】このデジモンの進化元に、青のカードがあるなら、このデジモンをアクティブにする。緑のカードがあるなら、相手のデジモン1体をレストさせる。【アタック終了時】このデジモンを手札の名称に「インペリアルドラモン」を含むデジモンカードに支払う進化コスト-2で進化できる。",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT12-030",
+    "language": "zh-Hans",
+    "parallel_id": 0,
+    "effect": "进化：“机甲龙兽”或“恐蜂兽”起3\n【进化时】当此数码宝贝的进化源中存在蓝色卡牌时，将此数码宝贝转换为活跃状态。当存在绿色卡牌时，将对方的1只数码宝贝转换为休息状态。\n【攻击结束时】可以支付进化费用，将此数码宝贝进化成手牌中的名称中包含“帝皇龙甲兽”的数码宝贝卡牌。当通过此效果将要进化时，需支付的进化费用-2。\n※此卡属于名称中包含“龙兽”的数码宝贝",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT12-030",
+    "language": "zh-Hans",
+    "parallel_id": 1,
+    "effect": "进化：“机甲龙兽”或“恐蜂兽”起3\n【进化时】当此数码宝贝的进化源中存在蓝色卡牌时，将此数码宝贝转换为活跃状态。当存在绿色卡牌时，将对方的1只数码宝贝转换为休息状态。\n【攻击结束时】可以支付进化费用，将此数码宝贝进化成手牌中的名称中包含“帝皇龙甲兽”的数码宝贝卡牌。当通过此效果将要进化时，需支付的进化费用-2。\n※此卡属于名称中包含“龙兽”的数码宝贝",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT12-030",
+    "language": "zh-Hant",
+    "parallel_id": 0,
+    "effect": "進化:由「機甲龍獸」或「恐蜂獸」為3【進化時】此數碼寶貝的進化元中，有藍色卡片時，此數碼寶貝置為活動狀態。有綠色卡片時，使對方1隻數碼寶貝休息。【攻擊結束時】此數碼寶貝可以耗費進化消耗值進化成手牌中名稱包含「帝皇龍甲獸」的數碼寶貝卡。以此效果進化時，耗費進化消耗值-2。",
+    "inherited_effect": "-",
+    "security_effect": null
+  },
+  {
+    "card_number": "BT12-030",
+    "language": "zh-Hant",
+    "parallel_id": 1,
+    "effect": "進化:由「機甲龍獸」或「恐蜂獸」為3【進化時】此數碼寶貝的進化元中，有藍色卡片時，此數碼寶貝置為活動狀態。有綠色卡片時，使對方1隻數碼寶貝休息。【攻擊結束時】此數碼寶貝可以耗費進化消耗值進化成手牌中名稱包含「帝皇龍甲獸」的數碼寶貝卡。以此效果進化時，耗費進化消耗值-2。",
+    "inherited_effect": "-",
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "en",
+    "parallel_id": 0,
+    "effect": "[Special Digivolution Condition] [Digivolve] Lv.5 w/[Three Musketeers] in text or w/[TS] trait: Cost 3\n＜Blocker＞[When Digivolving] [When Attacking] [Once Per Turn] You may use 1 [Three Musketeers] or [TS] trait Option card from your hand or this Digimon's digivolution cards without paying the cost.[When Digivolving] [When Attacking] [Counter] [Once Per Turn] By trashing 1 Option card from any of your Digimon's digivolution cards or link cards, this Digimon unsuspends.\n[DUAL Effect] ＜Use Req. ([Three Musketeers] in text)＞ (Specified cards let you ignore color requirements.)[Main] Delete 1 of your opponent's highest level Digimon. Then, you may place 1 [Three Musketeers] trait card from your hand or trash as any of your Digimon's bottom digivolution card.\n[DUAL Rule] ＜Arts Digivolve＞ (Instead of trashing after use, your cards may digivolve into this card without paying the cost.)",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "en",
+    "parallel_id": 1,
+    "effect": "[Special Digivolution Condition] [Digivolve] Lv.5 w/[Three Musketeers] in text or w/[TS] trait: Cost 3\n＜Blocker＞[When Digivolving] [When Attacking] [Once Per Turn] You may use 1 [Three Musketeers] or [TS] trait Option card from your hand or this Digimon's digivolution cards without paying the cost.[When Digivolving] [When Attacking] [Counter] [Once Per Turn] By trashing 1 Option card from any of your Digimon's digivolution cards or link cards, this Digimon unsuspends.\n[DUAL Effect] ＜Use Req. ([Three Musketeers] in text)＞ (Specified cards let you ignore color requirements.)[Main] Delete 1 of your opponent's highest level Digimon. Then, you may place 1 [Three Musketeers] trait card from your hand or trash as any of your Digimon's bottom digivolution card.\n[DUAL Rule] ＜Arts Digivolve＞ (Instead of trashing after use, your cards may digivolve into this card without paying the cost.)",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "en",
+    "parallel_id": 2,
+    "effect": "[Special Digivolution Condition] [Digivolve] Lv.5 w/[Three Musketeers] in text or w/[TS] trait: Cost 3\n＜Blocker＞[When Digivolving] [When Attacking] [Once Per Turn] You may use 1 [Three Musketeers] or [TS] trait Option card from your hand or this Digimon's digivolution cards without paying the cost.[When Digivolving] [When Attacking] [Counter] [Once Per Turn] By trashing 1 Option card from any of your Digimon's digivolution cards or link cards, this Digimon unsuspends.\n[DUAL Effect] ＜Use Req. ([Three Musketeers] in text)＞ (Specified cards let you ignore color requirements.)[Main] Delete 1 of your opponent's highest level Digimon. Then, you may place 1 [Three Musketeers] trait card from your hand or trash as any of your Digimon's bottom digivolution card.\n[DUAL Rule] ＜Arts Digivolve＞ (Instead of trashing after use, your cards may digivolve into this card without paying the cost.)",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "ja",
+    "parallel_id": 0,
+    "effect": "[特殊進化] 〔進化〕「三銃士」の記述があるLv.5/特徴「TS」を持つLv.5:コスト3\n≪ブロッカー≫【進化時】【アタック時】[ターン1回]自分の手札かこのデジモンの進化元から、特徴「三銃士」/「TS」を持つオプションカード1枚をコストを支払わず使用できる。【進化時】【アタック時】【カウンター】[ターン1回]自分のデジモンの進化元かリンクカードから、オプションカード1枚を破棄することで、このデジモンをアクティブにする。\n[デュアル効果] ≪使用条件《「三銃士」の記述》≫（指定のカードで色条件を無視できる）【メイン】最もLv.の高い相手のデジモン1体を消滅させる。その後、自分の手札/トラッシュから、特徴「三銃士」を持つカード1枚を自分のデジモンの進化元の下に置ける。\n[デュアルルール] ≪アーツ進化≫（使用後、破棄する代わりに自分のカードをこのカードにコストを支払わず進化できる）",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "ja",
+    "parallel_id": 1,
+    "effect": "[特殊進化] 〔進化〕「三銃士」の記述があるLv.5/特徴「TS」を持つLv.5:コスト3\n≪ブロッカー≫【進化時】【アタック時】[ターン1回]自分の手札かこのデジモンの進化元から、特徴「三銃士」/「TS」を持つオプションカード1枚をコストを支払わず使用できる。【進化時】【アタック時】【カウンター】[ターン1回]自分のデジモンの進化元かリンクカードから、オプションカード1枚を破棄することで、このデジモンをアクティブにする。\n[デュアル効果] ≪使用条件《「三銃士」の記述》≫（指定のカードで色条件を無視できる）【メイン】最もLv.の高い相手のデジモン1体を消滅させる。その後、自分の手札/トラッシュから、特徴「三銃士」を持つカード1枚を自分のデジモンの進化元の下に置ける。\n[デュアルルール] ≪アーツ進化≫（使用後、破棄する代わりに自分のカードをこのカードにコストを支払わず進化できる）",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "ja",
+    "parallel_id": 2,
+    "effect": "[特殊進化] 〔進化〕「三銃士」の記述があるLv.5/特徴「TS」を持つLv.5:コスト3\n≪ブロッカー≫【進化時】【アタック時】[ターン1回]自分の手札かこのデジモンの進化元から、特徴「三銃士」/「TS」を持つオプションカード1枚をコストを支払わず使用できる。【進化時】【アタック時】【カウンター】[ターン1回]自分のデジモンの進化元かリンクカードから、オプションカード1枚を破棄することで、このデジモンをアクティブにする。\n[デュアル効果] ≪使用条件《「三銃士」の記述》≫（指定のカードで色条件を無視できる）【メイン】最もLv.の高い相手のデジモン1体を消滅させる。その後、自分の手札/トラッシュから、特徴「三銃士」を持つカード1枚を自分のデジモンの進化元の下に置ける。\n[デュアルルール] ≪アーツ進化≫（使用後、破棄する代わりに自分のカードをこのカードにコストを支払わず進化できる）",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "zh-Hans",
+    "parallel_id": 0,
+    "effect": "〔进化〕记述有“三枪手”的Lv.5/拥有“TS”特征的Lv.5：费用3\n《阻挡者》\n【进化时】【攻击时】[每回合1次]可以从我方手牌中或此数码宝贝的进化源中，不支付费用使用1张拥有“三枪手”/“TS”特征的选项卡牌。\n【进化时】【攻击时】【反击】[每回合1次]可从我方数码宝贝的进化源或链接卡牌中，丢弃1张选项卡牌，并将此数码宝贝转换为活跃状态。\n选项：苍蝇弹丸\n\n《使用条件《“三枪手”的记述》》（我方存在指定的卡牌也可以无视颜色条件）\n【主要】消灭对方1只Lv.数值最高的数码宝贝。此后，可以从我方的手牌/废弃区中，将1张拥有“三枪手”特征的卡牌置于我方数码宝贝的进化源最下方。\n【技艺进化】（使用后，可以将我方的卡牌不支付费用进化成此卡牌以代替丢弃）",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "zh-Hans",
+    "parallel_id": 1,
+    "effect": "〔进化〕记述有“三枪手”的Lv.5/拥有“TS”特征的Lv.5：费用3\n《阻挡者》\n【进化时】【攻击时】[每回合1次]可以从我方手牌中或此数码宝贝的进化源中，不支付费用使用1张拥有“三枪手”/“TS”特征的选项卡牌。\n【进化时】【攻击时】【反击】[每回合1次]可从我方数码宝贝的进化源或链接卡牌中，丢弃1张选项卡牌，并将此数码宝贝转换为活跃状态。\n选项：苍蝇弹丸\n\n《使用条件《“三枪手”的记述》》（我方存在指定的卡牌也可以无视颜色条件）\n【主要】消灭对方1只Lv.数值最高的数码宝贝。此后，可以从我方的手牌/废弃区中，将1张拥有“三枪手”特征的卡牌置于我方数码宝贝的进化源最下方。\n【技艺进化】（使用后，可以将我方的卡牌不支付费用进化成此卡牌以代替丢弃）",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "zh-Hans",
+    "parallel_id": 2,
+    "effect": "〔进化〕记述有“三枪手”的Lv.5/拥有“TS”特征的Lv.5：费用3\n《阻挡者》\n【进化时】【攻击时】[每回合1次]可以从我方手牌中或此数码宝贝的进化源中，不支付费用使用1张拥有“三枪手”/“TS”特征的选项卡牌。\n【进化时】【攻击时】【反击】[每回合1次]可从我方数码宝贝的进化源或链接卡牌中，丢弃1张选项卡牌，并将此数码宝贝转换为活跃状态。\n选项：苍蝇弹丸\n\n《使用条件《“三枪手”的记述》》（我方存在指定的卡牌也可以无视颜色条件）\n【主要】消灭对方1只Lv.数值最高的数码宝贝。此后，可以从我方的手牌/废弃区中，将1张拥有“三枪手”特征的卡牌置于我方数码宝贝的进化源最下方。\n【技艺进化】（使用后，可以将我方的卡牌不支付费用进化成此卡牌以代替丢弃）",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "zh-Hant",
+    "parallel_id": 0,
+    "effect": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "zh-Hant",
+    "parallel_id": 1,
+    "effect": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3《格擋》【進化時】【攻擊時】［每回合1次］從我方手牌中或從此數碼寶貝的進化元中，1張擁有「三槍手」/「TS」特徵的行動卡不需耗費消耗值即可使用。【進化時】【攻擊時】【反擊】［每回合1次］從我方數碼寶貝的進化元中或連線卡片中，廢除1張行動卡，並將此數碼寶貝置為活動狀態。\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT25-085",
+    "language": "zh-Hant",
+    "parallel_id": 2,
+    "effect": "〔進化〕有記載「三槍手」Lv.5/擁有「TS」特徵Lv.5:消耗值3《格擋》【進化時】【攻擊時】［每回合1次］從我方手牌中或從此數碼寶貝的進化元中，1張擁有「三槍手」/「TS」特徵的行動卡不需耗費消耗值即可使用。【進化時】【攻擊時】【反擊】［每回合1次］從我方數碼寶貝的進化元中或連線卡片中，廢除1張行動卡，並將此數碼寶貝置為活動狀態。\n[DUAL 顔色]紫[DUAL 消耗値]6《使用條件《「三槍手」特徵》》（以指定的卡片可以無視顏色條件）【主要】消滅對方1隻Lv.最高的數碼寶貝。之後，從我方手牌/廢卡區中，可將1張擁有「三槍手」特徵的卡片放置在我方數碼寶貝的進化元下面。《技藝進化》（使用後，我方卡片不需耗費消耗值即可進化成這張卡片，而非廢除）",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT7-090",
+    "language": "en",
+    "parallel_id": 0,
+    "effect": "[Start of Your Turn] If you have 2 memory or less, set your memory to 3. [On Play] Reveal the top 4 cards of your deck. Add 1 card with [X-Antibody] in its traits among them to your hand. Place the remaining cards at the bottom of your deck in any order.",
+    "inherited_effect": null,
+    "security_effect": "[Security] Play this card without paying its memory cost."
+  },
+  {
+    "card_number": "BT7-090",
+    "language": "en",
+    "parallel_id": 1,
+    "effect": "[Start of Your Turn] If you have 2 memory or less, set your memory to 3. [On Play] Reveal the top 4 cards of your deck. Add 1 card with [X-Antibody] in its traits among them to your hand. Place the remaining cards at the bottom of your deck in any order.",
+    "inherited_effect": null,
+    "security_effect": "[Security] Play this card without paying its memory cost."
+  },
+  {
+    "card_number": "BT7-090",
+    "language": "ja",
+    "parallel_id": 0,
+    "effect": "【自分のターン開始時】メモリーが2以下のとき、3にする。【登場時】自分のデッキの上から4枚オープンする。その中の特徴に「X抗体」を持つカード1枚を手札に加える。残ったカードは好きな順番でデッキの下に戻す。",
+    "inherited_effect": null,
+    "security_effect": "【セキュリティ】このカードをコストを支払わずに登場させる。"
+  },
+  {
+    "card_number": "BT7-090",
+    "language": "zh-Hans",
+    "parallel_id": 0,
+    "effect": "【我方的回合开始时】当内存值不多于2时，将内存值变为3。\n【登场时】翻开我方卡组最上方的4张卡牌。将其中1张拥有“X抗体”特征的卡牌加入手牌。剩余的卡牌可自选顺序放回到卡组最下方。",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "BT7-090",
+    "language": "zh-Hant",
+    "parallel_id": 0,
+    "effect": "【我方回合開始時】記憶體在2以下時，會變成3。【登場時】從我方卡組最上面翻開4張卡片。將其中1張擁有「X抗體」特徵的卡片加入手牌。其餘卡片依任意順序放回卡組下面。",
+    "inherited_effect": null,
+    "security_effect": "【安全區】不需耗費消耗值即可登場。"
+  },
+  {
+    "card_number": "EX10-016",
+    "language": "en",
+    "parallel_id": 0,
+    "effect": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[Your Turn] [Once Per Turn] When this Digimon gets linked, you may suspend 1 of your opponent's Digimon.\n[Link DP] +3000 DP\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 2 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Attacking] By trashing 1 of this Digimon's link cards, 1 of your opponent's Digimon gets -6000 DP for the turn.",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "EX10-016",
+    "language": "en",
+    "parallel_id": 1,
+    "effect": "[Special Digivolution Condition] [Digivolve] Lv.2 w/[Appmon] trait: Cost 0\n[Your Turn] [Once Per Turn] When this Digimon gets linked, you may suspend 1 of your opponent's Digimon.\n[Link DP] +3000 DP\n[Link Condition] ＜Link＞ [Appmon] trait: Cost 2 (Plug this card from the hand or battle area sideways into the specified Digimon in the battle area.)\n[Link Effect] [When Attacking] By trashing 1 of this Digimon's link cards, 1 of your opponent's Digimon gets -6000 DP for the turn.",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "EX10-016",
+    "language": "ja",
+    "parallel_id": 0,
+    "effect": "[特殊進化] 〔進化〕特徴に「アプモン」を持つLv.2:コスト0\n【自分のターン】[ターンに1回]このデジモンがリンクしたとき、相手のデジモン1体をレストできる。\n[リンクDP] DP+2000\n[リンク条件] 〈リンク〉特徴「アプモン」:コスト1（手札/バトルエリアから、このカードをバトルエリアの指定のデジモンに横向きで差し込む）\n[リンク中効果] 【アタック時】このデジモンのリンクカード1枚を破棄することで、相手のデジモン2体をレストさせる。",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "EX10-016",
+    "language": "ja",
+    "parallel_id": 1,
+    "effect": "[特殊進化] 〔進化〕特徴に「アプモン」を持つLv.2:コスト0\n【自分のターン】[ターンに1回]このデジモンがリンクしたとき、相手のデジモン1体をレストできる。\n[リンクDP] DP+2000\n[リンク条件] 〈リンク〉特徴「アプモン」:コスト1（手札/バトルエリアから、このカードをバトルエリアの指定のデジモンに横向きで差し込む）\n[リンク中効果] 【アタック時】このデジモンのリンクカード1枚を破棄することで、相手のデジモン2体をレストさせる。",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "EX10-016",
+    "language": "zh-Hans",
+    "parallel_id": 0,
+    "effect": "〔进化〕拥有“应用兽”特征的Lv.2：费用0\n【我方的回合】[每回合1次]当此数码宝贝进行链接时，可以将对方的1只数码宝贝转换为休息状态。\n〈链接〉特征“应用兽”：费用1（从手牌/战斗区中，将此卡牌以横向状态插入战斗区中指定的数码宝贝中）\n【DP+2000】\n【攻击时】可丢弃此数码宝贝的1张链接卡牌，并将对方的2只数码宝贝转换为休息状态。",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "EX10-016",
+    "language": "zh-Hans",
+    "parallel_id": 1,
+    "effect": "〔进化〕拥有“应用兽”特征的Lv.2：费用0\n【我方的回合】[每回合1次]当此数码宝贝进行链接时，可以将对方的1只数码宝贝转换为休息状态。\n〈链接〉特征“应用兽”：费用1（从手牌/战斗区中，将此卡牌以横向状态插入战斗区中指定的数码宝贝中）\n【DP+2000】\n【攻击时】可丢弃此数码宝贝的1张链接卡牌，并将对方的2只数码宝贝转换为休息状态。",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "EX10-016",
+    "language": "zh-Hant",
+    "parallel_id": 0,
+    "effect": "〔進化〕擁有「APP獸」特徵Lv.2:消耗值0【我方回合】［每回合1次］此數碼寶貝連線時，可使對方1隻數碼寶貝休息。\n〈連線〉特徵「APP獸」:消耗值1（從手牌/戰鬥區，將這張卡片以橫向插入戰鬥區指定的數碼寶貝）【攻擊時】廢除1張此數碼寶貝的連線卡片，並使對方2隻數碼寶貝休息。[連線狀態] DP+2000",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "EX10-016",
+    "language": "zh-Hant",
+    "parallel_id": 1,
+    "effect": "〔進化〕擁有「APP獸」特徵Lv.2:消耗值0【我方回合】［每回合1次］此數碼寶貝連線時，可使對方1隻數碼寶貝休息。\n〈連線〉特徵「APP獸」:消耗值1（從手牌/戰鬥區，將這張卡片以橫向插入戰鬥區指定的數碼寶貝）【攻擊時】廢除1張此數碼寶貝的連線卡片，並使對方2隻數碼寶貝休息。[連線狀態] DP+2000",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "LM-020",
+    "language": "ja",
+    "parallel_id": 0,
+    "effect": "【進化時】デジモン1体を持ち主のセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中から1枚を相手のデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンは宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "LM-020",
+    "language": "ja",
+    "parallel_id": 1,
+    "effect": "【進化時】デジモン1体をセキュリティの上に置くことで、相手のセキュリティ全てをオープンし、その中の1枚をデッキの上に置く。残りはシャッフルしてセキュリティに戻す。【相手のターン開始時】カードカテゴリー1つを宣言する。その後、相手のデッキの上から1枚オープンし、そのカードが宣言したカードカテゴリーなら、ターン終了まで、このデジモンはこのデジモン以外の、宣言したカードカテゴリーの効果を受けない。オープンしたカードは相手のデッキの上か下に戻す。",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "LM-020",
+    "language": "en",
+    "parallel_id": 1,
+    "effect": "[When Digivolving] By placing 1 Digimon as the top security card, reveal all of your opponent's security cards, and place 1 card among them on top of the deck. Shuffle the rest and return them to the security stack.[Start of Opponent's Turn] Declare 1 card category. Then, reveal the top card of your opponent's deck. If it's of that category, this Digimon isn't affected by that category's effects, other than this Digimon's effects, for the turn. Return the revealed cards to the top or bottom of your opponent's deck.",
+    "inherited_effect": null,
+    "security_effect": null
+  },
+  {
+    "card_number": "LM-020",
+    "language": "zh-Hans",
+    "parallel_id": 1,
+    "effect": "【进化时】可将1只数码宝贝置于其安防区最上方，并翻开对方的所有安防卡牌，将其中的1张卡牌置于其卡组最上方。切洗剩余的卡牌并放回其安防区。\n【对方的回合开始时】宣言1种卡牌类别。此后，翻开对方卡组最上方的1张卡牌，若该卡牌为宣言的卡牌类别，则直到回合结束为止，此数码宝贝不受到此数码宝贝以外的宣言的卡牌类别的效果影响。将翻开的卡牌放回到对方卡组的最上方或最下方。",
+    "inherited_effect": null,
+    "security_effect": null
+  }
+]

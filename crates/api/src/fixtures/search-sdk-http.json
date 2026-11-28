@@ -1,0 +1,1349 @@
+{
+  "cases": [
+    {
+      "path": "/v1/cards/search?sort=card_number%3Aasc&page=1&limit=100",
+      "status": 200,
+      "body": {
+        "hits": [
+          {
+            "id": "BT1-010",
+            "card_number": "BT1-010",
+            "colors": [
+              "red"
+            ],
+            "card_type": "digimon",
+            "level": 3,
+            "dp": 2000,
+            "play_cost": 2,
+            "attribute": "vaccine",
+            "form": "rookie",
+            "rarity": "R",
+            "number_text": "BT1-10 BT110 BT1-010 BT1010",
+            "search_text": "Shared flame Cub",
+            "langs": {
+              "en": {
+                "name": "Shared flame Cub",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "R"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "BT1-999",
+            "card_number": "BT1-999",
+            "colors": [
+              "green"
+            ],
+            "card_type": "tamer",
+            "level": null,
+            "dp": null,
+            "play_cost": 3,
+            "attribute": null,
+            "form": null,
+            "rarity": "R",
+            "number_text": "BT1-999 BT1999",
+            "search_text": "Coach Support",
+            "langs": {
+              "en": {
+                "name": "Coach Support",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "R"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "EX12-009",
+            "card_number": "EX12-009",
+            "colors": [
+              "red",
+              "blue"
+            ],
+            "card_type": "digimon",
+            "level": 4,
+            "dp": 5000,
+            "play_cost": 4,
+            "attribute": "data",
+            "form": "champion",
+            "rarity": "SR",
+            "number_text": "EX12-9 EX129 EX12-09 EX1209 EX12-009 EX12009",
+            "search_text": "Alt flame Dragon 共有の竜 共享火焰龙 共享火焰龍 測試效果 Shared flame Dragon Fixture effect",
+            "langs": {
+              "en": {
+                "name": "Shared flame Dragon",
+                "effect": "Fixture effect",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SR"
+                  },
+                  {
+                    "parallel_id": 1,
+                    "image_path": "test/en-1.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              },
+              "ja": {
+                "name": "共有の竜",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/ja-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/ja-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hans": {
+                "name": "共享火焰龙",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hans-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hans-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hant": {
+                "name": "共享火焰龍",
+                "effect": "測試效果",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hant-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hant-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "EX12-010",
+            "card_number": "EX12-010",
+            "colors": [
+              "red",
+              "green"
+            ],
+            "card_type": "digimon",
+            "level": 5,
+            "dp": 6000,
+            "play_cost": 6,
+            "attribute": "virus",
+            "form": "ultimate",
+            "rarity": "SEC",
+            "number_text": "EX12-10 EX1210 EX12-010 EX12010",
+            "search_text": "Shared Dragon",
+            "langs": {
+              "en": {
+                "name": "Shared Dragon",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "ST1-01",
+            "card_number": "ST1-01",
+            "colors": [
+              "blue"
+            ],
+            "card_type": "digi-egg",
+            "level": 2,
+            "dp": null,
+            "play_cost": null,
+            "attribute": "free",
+            "form": "in-training",
+            "rarity": "U",
+            "number_text": "ST1-1 ST11 ST1-01 ST101 ST1-001 ST1001",
+            "search_text": "Seed",
+            "langs": {
+              "en": {
+                "name": "Seed",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "U"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "ST1-07",
+            "card_number": "ST1-07",
+            "colors": [
+              "blue"
+            ],
+            "card_type": "option",
+            "level": null,
+            "dp": null,
+            "play_cost": 5,
+            "attribute": null,
+            "form": null,
+            "rarity": "C",
+            "number_text": "ST1-7 ST17 ST1-07 ST107 ST1-007 ST1007",
+            "search_text": "Control wave",
+            "langs": {
+              "zh-Hant": {
+                "name": "Control wave",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hant-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hant-0.webp",
+                    "rarity": "C"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "total": 6,
+        "page": 1,
+        "limit": 100
+      },
+      "name": "all"
+    },
+    {
+      "path": "/v1/cards/search?sort=card_number%3Aasc&page=1&limit=100&q=ex12+9",
+      "status": 200,
+      "body": {
+        "hits": [
+          {
+            "id": "EX12-009",
+            "card_number": "EX12-009",
+            "colors": [
+              "red",
+              "blue"
+            ],
+            "card_type": "digimon",
+            "level": 4,
+            "dp": 5000,
+            "play_cost": 4,
+            "attribute": "data",
+            "form": "champion",
+            "rarity": "SR",
+            "number_text": "EX12-9 EX129 EX12-09 EX1209 EX12-009 EX12009",
+            "search_text": "Alt flame Dragon 共有の竜 共享火焰龙 共享火焰龍 測試效果 Shared flame Dragon Fixture effect",
+            "langs": {
+              "en": {
+                "name": "Shared flame Dragon",
+                "effect": "Fixture effect",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SR"
+                  },
+                  {
+                    "parallel_id": 1,
+                    "image_path": "test/en-1.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              },
+              "ja": {
+                "name": "共有の竜",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/ja-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/ja-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hans": {
+                "name": "共享火焰龙",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hans-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hans-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hant": {
+                "name": "共享火焰龍",
+                "effect": "測試效果",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hant-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hant-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "EX12-010",
+            "card_number": "EX12-010",
+            "colors": [
+              "red",
+              "green"
+            ],
+            "card_type": "digimon",
+            "level": 5,
+            "dp": 6000,
+            "play_cost": 6,
+            "attribute": "virus",
+            "form": "ultimate",
+            "rarity": "SEC",
+            "number_text": "EX12-10 EX1210 EX12-010 EX12010",
+            "search_text": "Shared Dragon",
+            "langs": {
+              "en": {
+                "name": "Shared Dragon",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "total": 2,
+        "page": 1,
+        "limit": 100
+      },
+      "name": "number"
+    },
+    {
+      "path": "/v1/cards/search?sort=card_number%3Aasc&page=1&limit=100&q=%E7%81%AB%E7%84%B0%E9%BE%8D",
+      "status": 200,
+      "body": {
+        "hits": [
+          {
+            "id": "EX12-009",
+            "card_number": "EX12-009",
+            "colors": [
+              "red",
+              "blue"
+            ],
+            "card_type": "digimon",
+            "level": 4,
+            "dp": 5000,
+            "play_cost": 4,
+            "attribute": "data",
+            "form": "champion",
+            "rarity": "SR",
+            "number_text": "EX12-9 EX129 EX12-09 EX1209 EX12-009 EX12009",
+            "search_text": "Alt flame Dragon 共有の竜 共享火焰龙 共享火焰龍 測試效果 Shared flame Dragon Fixture effect",
+            "langs": {
+              "en": {
+                "name": "Shared flame Dragon",
+                "effect": "Fixture effect",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SR"
+                  },
+                  {
+                    "parallel_id": 1,
+                    "image_path": "test/en-1.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              },
+              "ja": {
+                "name": "共有の竜",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/ja-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/ja-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hans": {
+                "name": "共享火焰龙",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hans-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hans-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hant": {
+                "name": "共享火焰龍",
+                "effect": "測試效果",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hant-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hant-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "total": 1,
+        "page": 1,
+        "limit": 100
+      },
+      "name": "zh-Hant"
+    },
+    {
+      "path": "/v1/cards/search?sort=card_number%3Aasc&page=1&limit=100&q=%E5%85%B1%E6%9C%89",
+      "status": 200,
+      "body": {
+        "hits": [
+          {
+            "id": "EX12-009",
+            "card_number": "EX12-009",
+            "colors": [
+              "red",
+              "blue"
+            ],
+            "card_type": "digimon",
+            "level": 4,
+            "dp": 5000,
+            "play_cost": 4,
+            "attribute": "data",
+            "form": "champion",
+            "rarity": "SR",
+            "number_text": "EX12-9 EX129 EX12-09 EX1209 EX12-009 EX12009",
+            "search_text": "Alt flame Dragon 共有の竜 共享火焰龙 共享火焰龍 測試效果 Shared flame Dragon Fixture effect",
+            "langs": {
+              "en": {
+                "name": "Shared flame Dragon",
+                "effect": "Fixture effect",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SR"
+                  },
+                  {
+                    "parallel_id": 1,
+                    "image_path": "test/en-1.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              },
+              "ja": {
+                "name": "共有の竜",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/ja-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/ja-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hans": {
+                "name": "共享火焰龙",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hans-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hans-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hant": {
+                "name": "共享火焰龍",
+                "effect": "測試效果",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hant-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hant-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "total": 1,
+        "page": 1,
+        "limit": 100
+      },
+      "name": "ja"
+    },
+    {
+      "path": "/v1/cards/search?sort=card_number%3Aasc&page=1&limit=100&color=red%2Cblue",
+      "status": 200,
+      "body": {
+        "hits": [
+          {
+            "id": "EX12-009",
+            "card_number": "EX12-009",
+            "colors": [
+              "red",
+              "blue"
+            ],
+            "card_type": "digimon",
+            "level": 4,
+            "dp": 5000,
+            "play_cost": 4,
+            "attribute": "data",
+            "form": "champion",
+            "rarity": "SR",
+            "number_text": "EX12-9 EX129 EX12-09 EX1209 EX12-009 EX12009",
+            "search_text": "Alt flame Dragon 共有の竜 共享火焰龙 共享火焰龍 測試效果 Shared flame Dragon Fixture effect",
+            "langs": {
+              "en": {
+                "name": "Shared flame Dragon",
+                "effect": "Fixture effect",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SR"
+                  },
+                  {
+                    "parallel_id": 1,
+                    "image_path": "test/en-1.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              },
+              "ja": {
+                "name": "共有の竜",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/ja-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/ja-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hans": {
+                "name": "共享火焰龙",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hans-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hans-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hant": {
+                "name": "共享火焰龍",
+                "effect": "測試效果",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hant-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hant-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "total": 1,
+        "page": 1,
+        "limit": 100
+      },
+      "name": "colors_and"
+    },
+    {
+      "path": "/v1/cards/search?sort=card_number%3Aasc&page=1&limit=100&type=tamer%2Coption&rarity=R%2CC",
+      "status": 200,
+      "body": {
+        "hits": [
+          {
+            "id": "BT1-999",
+            "card_number": "BT1-999",
+            "colors": [
+              "green"
+            ],
+            "card_type": "tamer",
+            "level": null,
+            "dp": null,
+            "play_cost": 3,
+            "attribute": null,
+            "form": null,
+            "rarity": "R",
+            "number_text": "BT1-999 BT1999",
+            "search_text": "Coach Support",
+            "langs": {
+              "en": {
+                "name": "Coach Support",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "R"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "ST1-07",
+            "card_number": "ST1-07",
+            "colors": [
+              "blue"
+            ],
+            "card_type": "option",
+            "level": null,
+            "dp": null,
+            "play_cost": 5,
+            "attribute": null,
+            "form": null,
+            "rarity": "C",
+            "number_text": "ST1-7 ST17 ST1-07 ST107 ST1-007 ST1007",
+            "search_text": "Control wave",
+            "langs": {
+              "zh-Hant": {
+                "name": "Control wave",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hant-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hant-0.webp",
+                    "rarity": "C"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "total": 2,
+        "page": 1,
+        "limit": 100
+      },
+      "name": "types_and_rarities"
+    },
+    {
+      "path": "/v1/cards/search?sort=card_number%3Aasc&page=1&limit=100&level=3%2C4&cost=2%2C4",
+      "status": 200,
+      "body": {
+        "hits": [
+          {
+            "id": "BT1-010",
+            "card_number": "BT1-010",
+            "colors": [
+              "red"
+            ],
+            "card_type": "digimon",
+            "level": 3,
+            "dp": 2000,
+            "play_cost": 2,
+            "attribute": "vaccine",
+            "form": "rookie",
+            "rarity": "R",
+            "number_text": "BT1-10 BT110 BT1-010 BT1010",
+            "search_text": "Shared flame Cub",
+            "langs": {
+              "en": {
+                "name": "Shared flame Cub",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "R"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "EX12-009",
+            "card_number": "EX12-009",
+            "colors": [
+              "red",
+              "blue"
+            ],
+            "card_type": "digimon",
+            "level": 4,
+            "dp": 5000,
+            "play_cost": 4,
+            "attribute": "data",
+            "form": "champion",
+            "rarity": "SR",
+            "number_text": "EX12-9 EX129 EX12-09 EX1209 EX12-009 EX12009",
+            "search_text": "Alt flame Dragon 共有の竜 共享火焰龙 共享火焰龍 測試效果 Shared flame Dragon Fixture effect",
+            "langs": {
+              "en": {
+                "name": "Shared flame Dragon",
+                "effect": "Fixture effect",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SR"
+                  },
+                  {
+                    "parallel_id": 1,
+                    "image_path": "test/en-1.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              },
+              "ja": {
+                "name": "共有の竜",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/ja-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/ja-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hans": {
+                "name": "共享火焰龙",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hans-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hans-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hant": {
+                "name": "共享火焰龍",
+                "effect": "測試效果",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hant-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hant-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "total": 2,
+        "page": 1,
+        "limit": 100
+      },
+      "name": "numeric_facets"
+    },
+    {
+      "path": "/v1/cards/search?sort=level%3Adesc&page=1&limit=100&color=red",
+      "status": 200,
+      "body": {
+        "hits": [
+          {
+            "id": "EX12-010",
+            "card_number": "EX12-010",
+            "colors": [
+              "red",
+              "green"
+            ],
+            "card_type": "digimon",
+            "level": 5,
+            "dp": 6000,
+            "play_cost": 6,
+            "attribute": "virus",
+            "form": "ultimate",
+            "rarity": "SEC",
+            "number_text": "EX12-10 EX1210 EX12-010 EX12010",
+            "search_text": "Shared Dragon",
+            "langs": {
+              "en": {
+                "name": "Shared Dragon",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "EX12-009",
+            "card_number": "EX12-009",
+            "colors": [
+              "red",
+              "blue"
+            ],
+            "card_type": "digimon",
+            "level": 4,
+            "dp": 5000,
+            "play_cost": 4,
+            "attribute": "data",
+            "form": "champion",
+            "rarity": "SR",
+            "number_text": "EX12-9 EX129 EX12-09 EX1209 EX12-009 EX12009",
+            "search_text": "Alt flame Dragon 共有の竜 共享火焰龙 共享火焰龍 測試效果 Shared flame Dragon Fixture effect",
+            "langs": {
+              "en": {
+                "name": "Shared flame Dragon",
+                "effect": "Fixture effect",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SR"
+                  },
+                  {
+                    "parallel_id": 1,
+                    "image_path": "test/en-1.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              },
+              "ja": {
+                "name": "共有の竜",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/ja-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/ja-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hans": {
+                "name": "共享火焰龙",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hans-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hans-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hant": {
+                "name": "共享火焰龍",
+                "effect": "測試效果",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hant-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hant-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "BT1-010",
+            "card_number": "BT1-010",
+            "colors": [
+              "red"
+            ],
+            "card_type": "digimon",
+            "level": 3,
+            "dp": 2000,
+            "play_cost": 2,
+            "attribute": "vaccine",
+            "form": "rookie",
+            "rarity": "R",
+            "number_text": "BT1-10 BT110 BT1-010 BT1010",
+            "search_text": "Shared flame Cub",
+            "langs": {
+              "en": {
+                "name": "Shared flame Cub",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "R"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "total": 3,
+        "page": 1,
+        "limit": 100
+      },
+      "name": "sort_level"
+    },
+    {
+      "path": "/v1/cards/search?sort=card_number%3Aasc&page=2&limit=2",
+      "status": 200,
+      "body": {
+        "hits": [
+          {
+            "id": "EX12-009",
+            "card_number": "EX12-009",
+            "colors": [
+              "red",
+              "blue"
+            ],
+            "card_type": "digimon",
+            "level": 4,
+            "dp": 5000,
+            "play_cost": 4,
+            "attribute": "data",
+            "form": "champion",
+            "rarity": "SR",
+            "number_text": "EX12-9 EX129 EX12-09 EX1209 EX12-009 EX12009",
+            "search_text": "Alt flame Dragon 共有の竜 共享火焰龙 共享火焰龍 測試效果 Shared flame Dragon Fixture effect",
+            "langs": {
+              "en": {
+                "name": "Shared flame Dragon",
+                "effect": "Fixture effect",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SR"
+                  },
+                  {
+                    "parallel_id": 1,
+                    "image_path": "test/en-1.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              },
+              "ja": {
+                "name": "共有の竜",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/ja-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/ja-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hans": {
+                "name": "共享火焰龙",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hans-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hans-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              },
+              "zh-Hant": {
+                "name": "共享火焰龍",
+                "effect": "測試效果",
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/zh-Hant-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/zh-Hant-0.webp",
+                    "rarity": "SR"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "EX12-010",
+            "card_number": "EX12-010",
+            "colors": [
+              "red",
+              "green"
+            ],
+            "card_type": "digimon",
+            "level": 5,
+            "dp": 6000,
+            "play_cost": 6,
+            "attribute": "virus",
+            "form": "ultimate",
+            "rarity": "SEC",
+            "number_text": "EX12-10 EX1210 EX12-010 EX12010",
+            "search_text": "Shared Dragon",
+            "langs": {
+              "en": {
+                "name": "Shared Dragon",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "SEC"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "total": 6,
+        "page": 2,
+        "limit": 2
+      },
+      "name": "page_two"
+    },
+    {
+      "path": "/v1/cards/search?sort=card_number%3Aasc&page=0&limit=0",
+      "status": 200,
+      "body": {
+        "hits": [
+          {
+            "id": "BT1-010",
+            "card_number": "BT1-010",
+            "colors": [
+              "red"
+            ],
+            "card_type": "digimon",
+            "level": 3,
+            "dp": 2000,
+            "play_cost": 2,
+            "attribute": "vaccine",
+            "form": "rookie",
+            "rarity": "R",
+            "number_text": "BT1-10 BT110 BT1-010 BT1010",
+            "search_text": "Shared flame Cub",
+            "langs": {
+              "en": {
+                "name": "Shared flame Cub",
+                "effect": null,
+                "inherited_effect": null,
+                "security_effect": null,
+                "digi_types": [
+                  "Fixture"
+                ],
+                "image_path": "test/en-0.webp",
+                "arts": [
+                  {
+                    "parallel_id": 0,
+                    "image_path": "test/en-0.webp",
+                    "rarity": "R"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "total": 6,
+        "page": 1,
+        "limit": 1
+      },
+      "name": "clamp"
+    },
+    {
+      "path": "/v1/cards/search?sort=card_number%3Aasc&page=999&limit=2",
+      "status": 200,
+      "body": {
+        "hits": [],
+        "total": 6,
+        "page": 999,
+        "limit": 2
+      },
+      "name": "past_end"
+    },
+    {
+      "path": "/v1/cards/search?sort=card_number%3Aasc&page=1&limit=100&q=no-result-marker-622",
+      "status": 200,
+      "body": {
+        "hits": [],
+        "total": 0,
+        "page": 1,
+        "limit": 100
+      },
+      "name": "empty"
+    },
+    {
+      "path": "/v1/cards/search?sort=not_sortable%3Aasc",
+      "status": 500,
+      "body": {
+        "error": "meilisearch error: Meilisearch invalid_request: invalid_search_sort: Index `cards`: Attribute `not_sortable` is not sortable. Available sortable attributes are: `card_number, dp, level, play_cost`.. https://docs.meilisearch.com/errors#invalid_search_sort"
+      },
+      "name": "invalid_sort"
+    }
+  ]
+}

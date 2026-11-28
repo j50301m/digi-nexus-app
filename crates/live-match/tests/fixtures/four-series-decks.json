@@ -1,0 +1,289 @@
+{
+  "kind": "hand-built regression decks; not official recommendations",
+  "decks": [
+    {
+      "id": "lm-gammamon",
+      "deck": {
+        "name": "lm-gammamon",
+        "language": "en",
+        "icon": null,
+        "deck": [
+          {
+            "number": "P-058",
+            "count": 4
+          },
+          {
+            "number": "P-059",
+            "count": 4
+          },
+          {
+            "number": "P-065",
+            "count": 4
+          },
+          {
+            "number": "BT26-011",
+            "count": 4
+          },
+          {
+            "number": "P-189",
+            "count": 4
+          },
+          {
+            "number": "P-072",
+            "count": 4
+          },
+          {
+            "number": "BT26-014",
+            "count": 4
+          },
+          {
+            "number": "LM-001",
+            "count": 4
+          },
+          {
+            "number": "LM-027",
+            "count": 4
+          },
+          {
+            "number": "LM-033",
+            "count": 4
+          },
+          {
+            "number": "LM-051",
+            "count": 4
+          },
+          {
+            "number": "LM-055",
+            "count": 2
+          },
+          {
+            "number": "P-062",
+            "count": 4
+          }
+        ],
+        "sideboard": [],
+        "digi-eggs": [
+          {
+            "number": "BT26-001",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "p-greymon",
+      "deck": {
+        "name": "p-greymon",
+        "language": "en",
+        "icon": null,
+        "deck": [
+          {
+            "number": "P-001",
+            "count": 4
+          },
+          {
+            "number": "P-009",
+            "count": 4
+          },
+          {
+            "number": "P-079",
+            "count": 4
+          },
+          {
+            "number": "P-010",
+            "count": 4
+          },
+          {
+            "number": "P-029",
+            "count": 1
+          },
+          {
+            "number": "P-072",
+            "count": 4
+          },
+          {
+            "number": "P-102",
+            "count": 2
+          },
+          {
+            "number": "P-050",
+            "count": 4
+          },
+          {
+            "number": "BT4-113",
+            "count": 2
+          },
+          {
+            "number": "P-035",
+            "count": 4
+          },
+          {
+            "number": "P-103",
+            "count": 4
+          },
+          {
+            "number": "P-024",
+            "count": 4
+          },
+          {
+            "number": "BT1-085",
+            "count": 2
+          },
+          {
+            "number": "P-066",
+            "count": 4
+          },
+          {
+            "number": "P-189",
+            "count": 3
+          }
+        ],
+        "sideboard": [],
+        "digi-eggs": [
+          {
+            "number": "BT26-001",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "bt26-chrono",
+      "deck": {
+        "name": "bt26-chrono",
+        "language": "en",
+        "icon": null,
+        "deck": [
+          {
+            "number": "BT26-008",
+            "count": 4
+          },
+          {
+            "number": "BT26-009",
+            "count": 4
+          },
+          {
+            "number": "BT26-010",
+            "count": 4
+          },
+          {
+            "number": "BT26-011",
+            "count": 4
+          },
+          {
+            "number": "BT26-012",
+            "count": 4
+          },
+          {
+            "number": "BT26-013",
+            "count": 4
+          },
+          {
+            "number": "BT26-014",
+            "count": 4
+          },
+          {
+            "number": "BT26-015",
+            "count": 4
+          },
+          {
+            "number": "BT26-016",
+            "count": 4
+          },
+          {
+            "number": "BT26-017",
+            "count": 4
+          },
+          {
+            "number": "BT26-060",
+            "count": 2
+          },
+          {
+            "number": "BT26-087",
+            "count": 4
+          },
+          {
+            "number": "BT26-088",
+            "count": 4
+          }
+        ],
+        "sideboard": [],
+        "digi-eggs": [
+          {
+            "number": "BT26-001",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex13-royal",
+      "deck": {
+        "name": "ex13-royal",
+        "language": "en",
+        "icon": null,
+        "deck": [
+          {
+            "number": "EX13-007",
+            "count": 4
+          },
+          {
+            "number": "EX13-008",
+            "count": 4
+          },
+          {
+            "number": "EX13-009",
+            "count": 4
+          },
+          {
+            "number": "EX13-010",
+            "count": 4
+          },
+          {
+            "number": "EX13-011",
+            "count": 4
+          },
+          {
+            "number": "EX13-012",
+            "count": 4
+          },
+          {
+            "number": "EX13-013",
+            "count": 4
+          },
+          {
+            "number": "EX13-014",
+            "count": 4
+          },
+          {
+            "number": "EX13-015",
+            "count": 4
+          },
+          {
+            "number": "EX13-067",
+            "count": 4
+          },
+          {
+            "number": "EX13-068",
+            "count": 4
+          },
+          {
+            "number": "LM-027",
+            "count": 4
+          },
+          {
+            "number": "LM-033",
+            "count": 2
+          }
+        ],
+        "sideboard": [],
+        "digi-eggs": [
+          {
+            "number": "EX13-001",
+            "count": 4
+          }
+        ]
+      }
+    }
+  ]
+}

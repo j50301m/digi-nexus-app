@@ -1,0 +1,1081 @@
+{
+  "source": "Official source evidence read 2026-10-04. Only the second ordinary Appmon form/grade circle is transcribed. No card effects copied. JA source is the independently read Japanese circle manifest; EN 43 HTML rows + 2 card images; zh-Hant 45 card images; zh-Hans 44 card images + 1 official JSON clause.",
+  "transcription": "Whitespace joins vertically printed grade and numeric cost. Card images show an all-color ring; no color word is invented when none is printed. HTML sources retain their wording (English Multicolor is the website label for the all-color icon, not a requirement that a source card have multiple colors).",
+  "grade_terms": {
+    "en": [
+      "Stnd.",
+      "Sup.",
+      "Ult."
+    ],
+    "ja": [
+      "並",
+      "超",
+      "極"
+    ],
+    "zh-Hant": [
+      "並",
+      "超",
+      "極"
+    ],
+    "zh-Hans": [
+      "普",
+      "超",
+      "极"
+    ]
+  },
+  "source_discrepancies": [
+    {
+      "card": "EX10-017",
+      "language": "en",
+      "html_circle2": null,
+      "resolution": "Official image shows Stnd. 3; use image text."
+    },
+    {
+      "card": "BT24-036",
+      "language": "en",
+      "html_circle2": "Multicolor 2 from 並Stnd.",
+      "resolution": "Official image shows Stnd. 2; use image text."
+    },
+    {
+      "cards": [
+        "BT24-036",
+        "BT24-038",
+        "AD1-005"
+      ],
+      "language": "zh-Hans",
+      "api_grade_costs": [
+        5,
+        5,
+        5
+      ],
+      "image_grade_costs": [
+        2,
+        4,
+        4
+      ],
+      "resolution": "Official image overrides incorrect API numeric value."
+    },
+    {
+      "card": "ST22-12",
+      "language": "zh-Hans",
+      "api_circle2": null,
+      "resolution": "Official image shows 普 3."
+    },
+    {
+      "language": "zh-Hant",
+      "resolution": "Use all 45 official images: HTML frequently omits the grade route, repeats a Lv. route, uses 普 instead of printed 並, or has wrong cost (BT24-071 HTML 2, image 3)."
+    }
+  ],
+  "cards": [
+    {
+      "card": "AD1-005",
+      "texts": {
+        "en": "Multicolor 4 from Ult.",
+        "ja": "全 極から4",
+        "zh-Hant": "極 4",
+        "zh-Hans": "极 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=AD1-005&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503037&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/AD1-005.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1773373274762AD1-005.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT21-018",
+      "texts": {
+        "en": "Multicolor 3 from Stnd.",
+        "ja": "全 並から3",
+        "zh-Hant": "並 3",
+        "zh-Hans": "普 3"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT21-018&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503030&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT21-018.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1743645497647BT21-018.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT21-023",
+      "texts": {
+        "en": "Multicolor 4 from Sup.",
+        "ja": "全 超から4",
+        "zh-Hant": "超 4",
+        "zh-Hans": "超 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT21-023&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503030&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT21-023.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1743645497648BT21-023.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT21-043",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT21-043&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503030&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT21-043.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1743645497651BT21-043.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT21-059",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT21-059&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503030&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT21-059.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1743645497656BT21-059.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT21-070",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT21-070&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503030&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT21-070.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1743645497658BT21-070.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT21-071",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT21-071&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503030&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT21-071.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1743645497658BT21-071.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT21-073",
+      "texts": {
+        "en": "Multicolor 4 from Sup.",
+        "ja": "全 超から4",
+        "zh-Hant": "超 4",
+        "zh-Hans": "超 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT21-073&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503030&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT21-073.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1743645497658BT21-073.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT21-074",
+      "texts": {
+        "en": "Multicolor 4 from Sup.",
+        "ja": "全 超から4",
+        "zh-Hant": "超 4",
+        "zh-Hans": "超 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT21-074&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503030&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT21-074.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1743645497658BT21-074.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT21-101",
+      "texts": {
+        "en": "Multicolor 5 from Ult.",
+        "ja": "全 極から5",
+        "zh-Hant": "極 5",
+        "zh-Hans": "极 5"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT21-101&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503030&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT21-101.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1743645497667BT21-101.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT22-009",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT22-009&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503032&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT22-009.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1751596865333BT22-009.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT22-033",
+      "texts": {
+        "en": "Multicolor 3 from Stnd.",
+        "ja": "全 並から3",
+        "zh-Hant": "並 3",
+        "zh-Hans": "普 3"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT22-033&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503032&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT22-033.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1751596865342BT22-033.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT22-035",
+      "texts": {
+        "en": "Multicolor 4 from Sup.",
+        "ja": "全 超から4",
+        "zh-Hant": "超 4",
+        "zh-Hans": "超 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT22-035&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503032&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT22-035.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1751596865342BT22-035.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT22-039",
+      "texts": {
+        "en": "Multicolor 4 from Ult.",
+        "ja": "全 極から4",
+        "zh-Hant": "極 4",
+        "zh-Hans": "极 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT22-039&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503032&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT22-039.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1751596865343BT22-039.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT22-050",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "所有颜色普起2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT22-050&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503032&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT22-050.png?260529",
+        "zh-Hans": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=3&limit=1000"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_JSON_envolutionConsumeOne_grade_clause_image_request_timed_out"
+      }
+    },
+    {
+      "card": "BT22-058",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT22-058&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503032&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT22-058.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1751596865348BT22-058.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT22-075",
+      "texts": {
+        "en": "Multicolor 4 from Sup.",
+        "ja": "全 超から4",
+        "zh-Hant": "超 4",
+        "zh-Hans": "超 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT22-075&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503032&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT22-075.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1751596865354BT22-075.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT23-009",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT23-009&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503034&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT23-009.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1759213349862BT23-009.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT23-021",
+      "texts": {
+        "en": "Multicolor 3 from Stnd.",
+        "ja": "全 並から3",
+        "zh-Hant": "並 3",
+        "zh-Hans": "普 3"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT23-021&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503034&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT23-021.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1759213349864BT23-021.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT23-022",
+      "texts": {
+        "en": "Multicolor 4 from Sup.",
+        "ja": "全 超から4",
+        "zh-Hant": "超 4",
+        "zh-Hans": "超 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT23-022&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503034&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT23-022.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1759213349864BT23-022.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT23-024",
+      "texts": {
+        "en": "Multicolor 4 from Ult.",
+        "ja": "全 極から4",
+        "zh-Hant": "極 4",
+        "zh-Hans": "极 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT23-024&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503034&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT23-024.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1759213349865BT23-024.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT23-028",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT23-028&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503034&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT23-028.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1759213349868BT23-028.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT23-033",
+      "texts": {
+        "en": "Multicolor 4 from Sup.",
+        "ja": "全 超から4",
+        "zh-Hant": "超 4",
+        "zh-Hans": "超 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT23-033&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503034&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT23-033.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1759213349870BT23-033.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT23-052",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT23-052&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503034&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT23-052.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1759213349875BT23-052.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT24-036",
+      "texts": {
+        "en": "Stnd. 2",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/images/cardlist/card/BT24-036.png?260529",
+        "ja": "https://digimoncard.com/cards/?category=503035&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT24-036.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1766737090953BT24-036.png"
+      },
+      "evidence": {
+        "en": "official_card_image_circle_visual_transcription",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT24-038",
+      "texts": {
+        "en": "Multicolor 4 from Sup.",
+        "ja": "全 超から4",
+        "zh-Hant": "超 4",
+        "zh-Hans": "超 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT24-038&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503035&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT24-038.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1766737090954BT24-038.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT24-056",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT24-056&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503035&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT24-056.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1766737090962BT24-056.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT24-057",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT24-057&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503035&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT24-057.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1766737090962BT24-057.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT24-071",
+      "texts": {
+        "en": "Multicolor 3 from Stnd.",
+        "ja": "全 並から3",
+        "zh-Hant": "並 3",
+        "zh-Hans": "普 3"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT24-071&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503035&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT24-071.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1766737090965BT24-071.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT24-077",
+      "texts": {
+        "en": "Multicolor 4 from Sup.",
+        "ja": "全 超から4",
+        "zh-Hant": "超 4",
+        "zh-Hans": "超 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT24-077&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503035&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT24-077.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1766737090966BT24-077.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT24-079",
+      "texts": {
+        "en": "Multicolor 4 from Ult.",
+        "ja": "全 極から4",
+        "zh-Hant": "極 4",
+        "zh-Hans": "极 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT24-079&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503035&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT24-079.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1766737090966BT24-079.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT25-036",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT25-036&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503038&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT25-036.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1777626642715BT25-036.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT25-052",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT25-052&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503038&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT25-052.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1777626642722BT25-052.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT25-056",
+      "texts": {
+        "en": "Multicolor 3 from Sup.",
+        "ja": "全 超から3",
+        "zh-Hant": "超 3",
+        "zh-Hans": "超 3"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT25-056&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503038&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT25-056.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1777626642723BT25-056.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT25-060",
+      "texts": {
+        "en": "Multicolor 4 from Ult.",
+        "ja": "全 極から4",
+        "zh-Hant": "極 4",
+        "zh-Hans": "极 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT25-060&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503038&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT25-060.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1777626642724BT25-060.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT25-070",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT25-070&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503038&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT25-070.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1777626642726BT25-070.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT25-072",
+      "texts": {
+        "en": "Multicolor 3 from Sup.",
+        "ja": "全 超から3",
+        "zh-Hant": "超 3",
+        "zh-Hans": "超 3"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=BT25-072&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503038&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT25-072.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1777626642726BT25-072.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "EX10-014",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=EX10-014&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503033&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/EX10-014.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1756973659388EX10-014.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "EX10-017",
+      "texts": {
+        "en": "Stnd. 3",
+        "ja": "全 並から3",
+        "zh-Hant": "並 3",
+        "zh-Hans": "普 3"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/images/cardlist/card/EX10-017.png?260529",
+        "ja": "https://digimoncard.com/cards/?category=503033&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/EX10-017.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1756973659389EX10-017.png"
+      },
+      "evidence": {
+        "en": "official_card_image_circle_visual_transcription",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "EX10-019",
+      "texts": {
+        "en": "Multicolor 4 from Sup.",
+        "ja": "全 超から4",
+        "zh-Hant": "超 4",
+        "zh-Hans": "超 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=EX10-019&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503033&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/EX10-019.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1756973659390EX10-019.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "EX10-029",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=EX10-029&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503033&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/EX10-029.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1756973659395EX10-029.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "EX10-030",
+      "texts": {
+        "en": "Multicolor 4 from Sup.",
+        "ja": "全 超から4",
+        "zh-Hant": "超 4",
+        "zh-Hans": "超 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=EX10-030&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503033&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/EX10-030.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1756973659395EX10-030.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "EX10-043",
+      "texts": {
+        "en": "Multicolor 2 from Stnd.",
+        "ja": "全 並から2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=EX10-043&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503033&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/EX10-043.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1756973659400EX10-043.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "EX10-073",
+      "texts": {
+        "en": "Multicolor 5 from Ult.",
+        "ja": "全 極から5",
+        "zh-Hant": "極 5",
+        "zh-Hans": "极 5"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=EX10-073&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503033&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/EX10-073.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1756973659413EX10-073.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "ST22-12",
+      "texts": {
+        "en": "Multicolor 3 from Stnd.",
+        "ja": "全 並から3",
+        "zh-Hant": "並 3",
+        "zh-Hans": "普 3"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/cards/?card_no=ST22-12&search=true",
+        "ja": "https://digimoncard.com/cards/?category=503122&search=true",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/ST22-12.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1763702092793ST22-12.png"
+      },
+      "evidence": {
+        "en": "official_html_Digivolve_Cost_2",
+        "ja": "official_html_進化条件2_from_appmon_ordinary_form_routes",
+        "zh-Hant": "official_card_image_circle_visual_transcription",
+        "zh-Hans": "official_card_image_circle_visual_transcription"
+      }
+    },
+    {
+      "card": "BT26-028",
+      "texts": {
+        "en": "Stnd. 2",
+        "ja": "並 2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/images/cardlist/card/BT26-028.png",
+        "ja": "https://digimoncard.com/images/cardlist/card/BT26-028.png",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT26-028.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1787036566160BT26-028.png"
+      },
+      "evidence": {
+        "en": "official English printed image circle",
+        "ja": "official Japanese printed image circle",
+        "zh-Hant": "official HK image is Japanese; read actual 並2, do not invent Chinese official text",
+        "zh-Hans": "official Chinese printed image circle and API"
+      },
+      "independent_review": "Independent source circle review"
+    },
+    {
+      "card": "BT26-037",
+      "texts": {
+        "en": "Stnd. 2",
+        "ja": "並 2",
+        "zh-Hant": "並 2",
+        "zh-Hans": "普 2"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/images/cardlist/card/BT26-037.png",
+        "ja": "https://digimoncard.com/images/cardlist/card/BT26-037.png",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT26-037.png?260529",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1787036566164BT26-037.png"
+      },
+      "evidence": {
+        "en": "official English printed image circle",
+        "ja": "official Japanese printed image circle",
+        "zh-Hant": "official HK image is Japanese; read actual 並2, do not invent Chinese official text",
+        "zh-Hans": "official Chinese printed image circle and API"
+      },
+      "independent_review": "Independent source circle review"
+    },
+    {
+      "card": "BT26-086",
+      "texts": {
+        "en": "God 4",
+        "ja": "神 4",
+        "zh-Hant": "神 4",
+        "zh-Hans": "神 4"
+      },
+      "urls": {
+        "en": "https://world.digimoncard.com/images/cardlist/card/BT26-086.png",
+        "ja": "https://digimoncard.com/images/cardlist/card/BT26-086.png",
+        "zh-Hant": "https://hk.digimoncard.com/images/cardlist/card/BT26-086.png",
+        "zh-Hans": "https://source.windoent.com/dtcg/Picture/1787036566175BT26-086.png"
+      },
+      "evidence": {
+        "en": "Official English card image, rainbow circle: God above 4",
+        "ja": "Official Japanese card image, rainbow circle: 神 above 4",
+        "zh-Hant": "HK source supplies the Japanese print; read actual 神 4, no invented traditional-Chinese card image",
+        "zh-Hans": "Official Chinese image and API envolutionConsumeOne 任意颜色神起4"
+      }
+    }
+  ]
+}

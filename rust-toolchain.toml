@@ -1,0 +1,5 @@
+[toolchain]
+# Pinned, not "stable": rustfmt's output changes between releases, so an unpinned
+# toolchain makes every contributor's PR carry a reformat of code they never touched.
+channel = "1.97.1"
+components = ["rustfmt", "clippy"]

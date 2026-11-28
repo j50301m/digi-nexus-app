@@ -1,0 +1,222 @@
+//! BT4-028 Piranimon（ピラニモン） — Blue Digimon, Lv.5, DP 7000, play cost 6, Ultimate, [Sea Animal], Virus,
+//! rarity U.
+//! Digivolve: Blue Lv.4: Cost 3.
+//! Effect: (none)
+//! Inherited: [When Attacking] Trash the top digivolution card of 1 of your opponent's Digimon.
+//! Security: (none)
+
+use crate::cards::prelude::*;
+
+use crate::decision::prompt::catalog::bt4_028::TRASH_PICK;
+
+/// Any of the opponent's Digimon may be chosen, one without digivolution cards included (Q2007); the trash then simply does nothing.
+fn opp_with_digivolution(ctx: &Ctx) -> Vec<Iid> {
+    ctx.all_digimons(Filter::opponent_digimon())
+        .into_iter()
+        .collect()
+}
+
+fn inherited_attack_trash_top(ctx: &Ctx) -> RunResult {
+    let cands = opp_with_digivolution(ctx);
+    if cands.is_empty() {
+        return Ok(Outcome::Nothing);
+    }
+    match ctx.pick_from_iids_prompt(cands, 1, 1, &TRASH_PICK)?.first() {
+        Some(iid) => Ok(Outcome::Sequence(vec![Op::TrashTopDigivolution {
+            iid: iid.clone(),
+            count: 1,
+        }])),
+        None => Ok(Outcome::Nothing),
+    }
+}
+
+pub static CARD: CardDef = CardDef {
+    number: "BT4-028",
+    name: "ピラニモン",
+    card_type: CardType::Digimon,
+    colors: &[Color::Blue],
+    attribute: Attribute::Virus,
+    form: Form::Ultimate,
+    level: CardNumber::new(5),
+    dp: CardNumber::new(7000),
+    play_cost: CardNumber::new(6),
+    digivolve: &[DigivolveReq {
+        colors: &[Color::Blue],
+        level: Some(4),
+        cost: 3,
+        traits: &[],
+        trait_fragments: &[],
+        name: None,
+        name_exact: None,
+        under_name: None,
+        prints_save: false,
+        source_play_cost: None,
+        in_text: None,
+    }],
+    traits: &[crate::TypeTrait::AQUATIC],
+    effect_texts: &[EffectText {
+        passive: &[],
+        id: "inherited-1",
+        registrations: &[0],
+        section: EffectSection::Inherited,
+        heading: Some(PromptText::new(
+            "[When Attacking]",
+            "【アタック時】",
+            "【攻擊時】",
+            "【攻击时】",
+        )),
+        text: PromptText::new(
+            "[When Attacking] Trash the top digivolution card of 1 of your opponent's Digimon.",
+            "【アタック時】相手のデジモン1体の進化元を、上から1枚破棄する。",
+            "【攻擊時】從最上面廢除對方1隻數碼寶貝的進化元卡1張。",
+            "【攻击时】丢弃对方1只数码宝贝最上方的1张进化源。",
+        ),
+    }],
+    effects: &[Effect::new(
+        When::WhenAttacking,
+        EffectBox {
+            turn: TurnScope::Unmarked,
+            active_at: EffectLocation::Inherited,
+            uses_per_turn: 0,
+            condition: None,
+            run: |ctx| inherited_attack_trash_top(ctx),
+        },
+    )],
+    ..CardDef::EMPTY
+};
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    static ATK: CardDef = CardDef {
+        number: "T-ATK",
+        name: "Attackmon",
+        card_type: CardType::Digimon,
+        colors: &[Color::Blue],
+        level: CardNumber::new(6),
+        dp: CardNumber::new(11000),
+        play_cost: CardNumber::new(11),
+        ..CardDef::EMPTY
+    };
+    static OPP: CardDef = CardDef {
+        number: "T-OPP",
+        name: "Oppmon",
+        card_type: CardType::Digimon,
+        colors: &[Color::Red],
+        level: CardNumber::new(4),
+        dp: CardNumber::new(4000),
+        play_cost: CardNumber::new(4),
+        ..CardDef::EMPTY
+    };
+    static UNDER: CardDef = CardDef {
+        number: "T-UNDER",
+        name: "Undermon",
+        card_type: CardType::Digimon,
+        colors: &[Color::Red],
+        level: CardNumber::new(3),
+        dp: CardNumber::new(2000),
+        play_cost: CardNumber::new(3),
+        ..CardDef::EMPTY
+    };
+    static FILL: CardDef = CardDef {
+        number: "T-FILL",
+        name: "Fillmon",
+        card_type: CardType::Option,
+        colors: &[Color::Blue],
+        play_cost: CardNumber::new(0),
+        ..CardDef::EMPTY
+    };
+
+    fn stack_of(iid: crate::Iid, cards: &[&str]) -> Instance {
+        Instance::new(iid, cards.iter().map(|c| c.to_string()).collect())
+    }
+
+    #[test]
+    fn inherited_trashes_opponent_top_digivolution() {
+        let reg = Registry::new(vec![&CARD, &ATK, &OPP, &UNDER, &FILL]);
+        let mut g = Game::new();
+        g.turn = 0;
+        g.phase = Phase::Main;
+        g.turn_count = 2;
+        // Piranimon under the attacker ⇒ inherited [When Attacking].
+        g.players[0].battle.push(stack_of(1, &["BT4-028", "T-ATK"]));
+        // Opponent Digimon with one digivolution card (UNDER below OPP).
+        g.players[1]
+            .battle
+            .push(stack_of(10, &["T-UNDER", "T-OPP"]));
+        g.players[1].security = vec!["T-FILL".into()];
+        let mut e = Engine::new(g, &reg);
+        let mut r = e.act(Action::Attack {
+            attacker: 1,
+            target: crate::AttackTargetData::Player,
+        });
+        assert_eq!(r, StepResult::AwaitDecision);
+        r = e.answer_choice(Answer::Iids(vec![10]));
+        while r == StepResult::AwaitDecision {
+            r = e.answer_choice(Answer::Bool(true));
+        }
+        assert_eq!(r, StepResult::Idle);
+        let c = e.committed();
+        let opp = c.players[1].battle.iter().find(|i| i.iid == 10).unwrap();
+        assert_eq!(
+            opp.stack(),
+            vec!["T-OPP".to_string()],
+            "top digivolution card trashed"
+        );
+        assert!(c.players[1].trash.iter().any(|x| x == "T-UNDER"));
+    }
+
+    #[test]
+    fn a_bare_opponent_is_offered_and_nothing_is_trashed() {
+        let reg = Registry::new(vec![&CARD, &ATK, &OPP, &FILL]);
+        let mut g = Game::new();
+        g.turn = 0;
+        g.phase = Phase::Main;
+        g.turn_count = 2;
+        g.players[0].battle.push(stack_of(1, &["BT4-028", "T-ATK"]));
+        g.players[1].battle.push(stack_of(10, &["T-OPP"])); // no digivolution card
+        g.players[1].security = vec!["T-FILL".into()];
+        let mut e = Engine::new(g, &reg);
+        // No eligible target ⇒ the inherited box raises no pick; the attack proceeds.
+        let mut r = e.act(Action::Attack {
+            attacker: 1,
+            target: crate::AttackTargetData::Player,
+        });
+        let mut guard = 0;
+        while r == StepResult::AwaitDecision && guard < 20 {
+            guard += 1;
+            r = match e.decision().expect("d").kind.selection_kind().clone() {
+                DecisionKind::ChooseDigimon { options, .. } => {
+                    assert_eq!(options, vec![10], "a bare Digimon is still offered (Q2007)");
+                    e.answer_choice(Answer::Iids(vec![10]))
+                }
+                _ => e.answer_choice(Answer::Bool(true)),
+            };
+        }
+        assert_eq!(r, StepResult::Idle);
+        let c = e.committed();
+        assert_eq!(c.players[1].security.len(), 0);
+        assert_eq!(
+            c.players[1].battle[0].stack(),
+            vec!["T-OPP".to_string()],
+            "untouched"
+        );
+    }
+
+    /// The Japanese face prints 「水棲型」; the English face mistranslates it as [Sea Animal], so a
+    /// requirement line written from the English face missed this card.
+    #[test]
+    fn a_line_requiring_the_printed_type_accepts_this_card() {
+        let line = DigivolveReq {
+            traits: &["水棲型"],
+            ..DigivolveReq::EMPTY
+        };
+        assert!(
+            line.traits
+                .iter()
+                .all(|t| crate::TraitRef::test_exact(t).matches(&crate::LiveCard::loose(&CARD)))
+        );
+        assert!(!crate::TraitRef::test_exact("Sea Animal").matches(&crate::LiveCard::loose(&CARD)));
+    }
+}

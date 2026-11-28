@@ -1,0 +1,164 @@
+{
+  "EX12-Kotenken": {
+    "en": "Kotenken",
+    "ja": "コウテンケン",
+    "zh-Hant": "哮天犬",
+    "zh-Hans": "哮天犬"
+  },
+  "EX12-Paishu": {
+    "en": "Paishu",
+    "ja": "パイシュー",
+    "zh-Hant": "白鼠",
+    "zh-Hans": "白鼠"
+  },
+  "BT2-Diaboromon-Token": {
+    "en": "Diaboromon",
+    "ja": "ディアボロモン",
+    "zh-Hant": "超惡魔獸",
+    "zh-Hans": "超恶魔兽"
+  },
+  "EX1-DiaboromonToken": {
+    "en": "Diaboromon",
+    "ja": "ディアボロモン",
+    "zh-Hant": "超惡魔獸",
+    "zh-Hans": "超恶魔兽"
+  },
+  "EX6-DiaboromonToken": {
+    "en": "Diaboromon",
+    "ja": "ディアボロモン",
+    "zh-Hant": "超惡魔獸",
+    "zh-Hans": "超恶魔兽"
+  },
+  "BT22-Diaboromon-Token": {
+    "en": "Diaboromon",
+    "ja": "ディアボロモン",
+    "zh-Hant": "超惡魔獸",
+    "zh-Hans": "超恶魔兽"
+  },
+  "BT24-DiaboromonToken": {
+    "en": "Diaboromon",
+    "ja": "ディアボロモン",
+    "zh-Hant": "超惡魔獸",
+    "zh-Hans": "超恶魔兽"
+  },
+  "EX7-VoleeZerdrucken": {
+    "en": "Volée & Zerdrücken",
+    "ja": "ヴォーレ＆ツェードルゥケン",
+    "zh-Hant": "Volée＆Zerdrücken",
+    "zh-Hans": "突袭＆粉碎"
+  },
+  "EX5-FujitsumonToken": {
+    "en": "Fujitsumon",
+    "ja": "フジツモン",
+    "zh-Hant": "藤壺獸",
+    "zh-Hans": "藤壶兽"
+  },
+  "EX8-UkaNoMitamaToken": {
+    "en": "Uka no Mitama",
+    "ja": "宇迦之御魂",
+    "zh-Hant": "宇迦之御魂",
+    "zh-Hans": "宇迦之御魂"
+  },
+  "ST22-TOKEN02": {
+    "en": "Uka no Mitama",
+    "ja": "宇迦之御魂",
+    "zh-Hant": "宇迦之御魂",
+    "zh-Hans": "宇迦之御魂"
+  },
+  "ST19-Familiar": {
+    "en": "Familiar",
+    "ja": "使い魔",
+    "zh-Hant": "使役魔",
+    "zh-Hans": "使魔"
+  },
+  "BT22-Familiar-Token": {
+    "en": "Familiar",
+    "ja": "使い魔",
+    "zh-Hant": "使役魔",
+    "zh-Hans": "使魔"
+  },
+  "BT23-Hinukamuy": {
+    "en": "Hinukamuy",
+    "ja": "ヒヌカムイ",
+    "zh-Hant": "火神威",
+    "zh-Hans": "火神威"
+  },
+  "BT14-AmonOfCrimsonFlame": {
+    "en": "Amon of Crimson Flame",
+    "ja": "紅炎のアモン",
+    "zh-Hant": "紅炎阿獸",
+    "zh-Hans": "红炎之阿兽"
+  },
+  "BT14-UmonOfBlueThunder": {
+    "en": "Umon of Blue Thunder",
+    "ja": "蒼雷のウモン",
+    "zh-Hant": "蒼雷吽獸",
+    "zh-Hans": "苍雷之吽兽"
+  },
+  "ST22-TOKEN01": {
+    "en": "Pipe Fox",
+    "ja": "管狐",
+    "zh-Hant": "管狐",
+    "zh-Hans": "管狐"
+  },
+  "BT19-PipeFox": {
+    "en": "Pipe Fox",
+    "ja": "管狐",
+    "zh-Hant": "管狐",
+    "zh-Hans": "管狐"
+  },
+  "BT20-AthoReneAndPor": {
+    "en": "Atho, René & Por",
+    "ja": "アト＆ルネ＆ポル",
+    "zh-Hant": "阿多＆勒內＆波爾",
+    "zh-Hans": "阿多&勒内&波尔"
+  },
+  "BT16-KoHagurumon": {
+    "en": "KoHagurumon",
+    "ja": "コハグルモン",
+    "zh-Hant": "小齒輪獸",
+    "zh-Hans": "小齿轮兽"
+  },
+  "BT21-Petrification-Token": {
+    "en": "Petrification",
+    "ja": "石化",
+    "zh-Hant": "石化",
+    "zh-Hans": "石化"
+  },
+  "BT19-TaomonToken": {
+    "en": "Taomon",
+    "ja": "タオモン",
+    "zh-Hant": "祭師獸",
+    "zh-Hans": "道士兽"
+  },
+  "BT19-RapidmonToken": {
+    "en": "Rapidmon",
+    "ja": "ラピッドモン",
+    "zh-Hant": "拉比獸",
+    "zh-Hans": "拉比兽"
+  },
+  "BT19-WarGrowlmonToken": {
+    "en": "WarGrowlmon",
+    "ja": "メガログラウモン",
+    "zh-Hant": "大古拉獸",
+    "zh-Hans": "大古拉兽"
+  },
+  "オメガモン": {
+    "en": "Omnimon",
+    "ja": "オメガモン",
+    "zh-Hant": "奧米加獸",
+    "zh-Hans": "奥米加兽"
+  },
+  "LM-GyuukimonToken": {
+    "en": "Gyuukimon",
+    "ja": "ギュウキモン",
+    "zh-Hant": "牛鬼獸",
+    "zh-Hans": "牛鬼兽"
+  },
+  "EX13-AthoRenePorToken": {
+    "en": "Atho, René & Por",
+    "ja": "アト＆ルネ＆ポル",
+    "zh-Hant": "阿多＆勒內＆波爾",
+    "zh-Hans": "阿多&勒内&波尔"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "reviewer": "census_p",
+  "reviewed_at": "2026-10-04",
+  "patches": [
+    {
+      "card_number": "P-058",
+      "path": [
+        "localizations",
+        "en",
+        "effect"
+      ],
+      "value_semantic_review": "pass",
+      "review_note": "與官方 EN 卡面逐字相符；官方EN表仍誤植P047效果，不能採錯誤表文；正確原文 SHA=e5dad3b16438dedbd879b4603694833bca3c886ca05db10d8fe7ec1cb7cf5ecb。",
+      "patch_value_sha256": "1b3566ab33ed4806ae72a2c6b21f819972ee5d541dfe317462795a58f33a1819",
+      "source_evidence": [
+        {
+          "url": "https://world.digimoncard.com/images/cardlist/card/P-058.png"
+        }
+      ]
+    },
+    {
+      "card_number": "LM-020",
+      "path": [
+        "localizations",
+        "ja",
+        "effect"
+      ],
+      "value_semantic_review": "pass",
+      "review_note": "官方 Q4003 2024/08/01 更文精確增加『このデジモン以外の、』；Q4011 確認亦排除其他我方該類別來源效果，自身效果保留。進化時框未改。",
+      "patch_value_sha256": "6f4169bf89a6ee8fd7d4cbb9345c03a124bfad2cef648beba997966e7032ef91",
+      "source_evidence": [
+        {
+          "url": "https://digimoncard.com/rule/?card_no=LM-020",
+          "q_numbers": [
+            "Q4003",
+            "Q4011"
+          ]
+        }
+      ]
+    },
+    {
+      "card_number": "LM-013",
+      "path": [
+        "localizations",
+        "en",
+        "effect"
+      ],
+      "value_semantic_review": "pass",
+      "review_note": "官方EN errata 2025/04/25 精確增加next。其餘原文字句與Overflow提醒保留，未混入無關改文；next end的語義是下一次該終了時點，不能翻成固定延後一整個對方回合。",
+      "patch_value_sha256": "55eb8d6e0c65ae6653f4b03ceff818afd86b0cf94ef977812aafb1e6286349fc",
+      "source_evidence": [
+        {
+          "url": "https://world.digimoncard.com/rule/errata_card/",
+          "date": "2025-04-25"
+        }
+      ]
+    },
+    {
+      "card_number": "P-190",
+      "path": [
+        "localizations",
+        "en",
+        "effect"
+      ],
+      "value_semantic_review": "pass",
+      "review_note": "恰好移除尾段重複Link條件／Link時抽1，保留特殊進化、登場抽1、Link DP2000以及各一組Link條件／效果；沒有生成inherited/Rule。",
+      "patch_value_sha256": "2501db34c41207efa37a3909436354a7a945b7b3e4d7ec7fbad59a86e2c750ea",
+      "source_evidence": [
+        {
+          "url": "https://world.digimoncard.com/cards/?category=522901&search=true"
+        }
+      ]
+    },
+    {
+      "card_number": "LM-020",
+      "path": [
+        "localizations",
+        "en",
+        "effect"
+      ],
+      "value_semantic_review": "pass",
+      "patch_value_sha256": "1341e4a0da96e4d7731b33f8366788d7caa9ec8f2354691a5ee2e1e5176c0194",
+      "review_note": "Q4003有效文句排除此數碼寶貝自身；Q4011仍排除其他我方來源，未增加對手限定。三語均保留原第一框及其他句意，新增片段正確表達自身排除。Q4005／4006區分效果宿主與印刷來源，未把取得進化元效果取消。",
+      "source_evidence": [
+        {
+          "url": "https://digimoncard.com/rule/?card_no=LM-020",
+          "locators": [
+            "Q4003",
+            "Q4005",
+            "Q4006",
+            "Q4011"
+          ],
+          "verification": "Official JA Q&A independently reopened on review date."
+        }
+      ],
+      "reviewer": "census_route_review",
+      "reviewed_at": "2026-10-04"
+    },
+    {
+      "card_number": "LM-020",
+      "path": [
+        "localizations",
+        "zh-Hant",
+        "effect"
+      ],
+      "value_semantic_review": "pass",
+      "patch_value_sha256": "5c88cfa17ff8fa4dc1e5e3d3c7379b2d1ed83ac4bf20fe3f4e83c90696e22ade",
+      "review_note": "Q4003有效文句排除此數碼寶貝自身；Q4011仍排除其他我方來源，未增加對手限定。三語均保留原第一框及其他句意，新增片段正確表達自身排除。Q4005／4006區分效果宿主與印刷來源，未把取得進化元效果取消。",
+      "source_evidence": [
+        {
+          "url": "https://digimoncard.com/rule/?card_no=LM-020",
+          "locators": [
+            "Q4003",
+            "Q4005",
+            "Q4006",
+            "Q4011"
+          ],
+          "verification": "Official JA Q&A independently reopened on review date."
+        }
+      ],
+      "reviewer": "census_route_review",
+      "reviewed_at": "2026-10-04"
+    },
+    {
+      "card_number": "LM-020",
+      "path": [
+        "localizations",
+        "zh-Hans",
+        "effect"
+      ],
+      "value_semantic_review": "pass",
+      "patch_value_sha256": "bb15312cb9285236334cbe372a8d01f594cc02125858858becea4621fb5ecd60",
+      "review_note": "Q4003有效文句排除此數碼寶貝自身；Q4011仍排除其他我方來源，未增加對手限定。三語均保留原第一框及其他句意，新增片段正確表達自身排除。Q4005／4006區分效果宿主與印刷來源，未把取得進化元效果取消。",
+      "source_evidence": [
+        {
+          "url": "https://digimoncard.com/rule/?card_no=LM-020",
+          "locators": [
+            "Q4003",
+            "Q4005",
+            "Q4006",
+            "Q4011"
+          ],
+          "verification": "Official JA Q&A independently reopened on review date."
+        }
+      ],
+      "reviewer": "census_route_review",
+      "reviewed_at": "2026-10-04"
+    },
+    {
+      "card_number": "P-072",
+      "path": [
+        "localizations",
+        "zh-Hant",
+        "inherited_effect"
+      ],
+      "value_semantic_review": "pass",
+      "patch_value_sha256": "6627c19b13273b515ff184233cfdbcc94c93d353d6da88adefbdf228e6a83f86",
+      "review_note": "官方JA與EN P-072進化元框均未限制效果控制者。刪除繁中「對方的」正確，名稱包含條件、相同Lv兩張付款與防消滅／返手／返牌庫皆保留。未擴大到戰鬥消滅。",
+      "source_evidence": [
+        {
+          "url": "https://digimoncard.com/cards/?category=503901&search=true",
+          "locator": "P-072 inherited effect",
+          "verification": "Official JA card table independently reopened."
+        },
+        {
+          "url": "https://world.digimoncard.com/cards/?category=522901&search=true",
+          "locator": "P-072 inherited effect",
+          "verification": "Official EN card table independently reopened."
+        },
+        {
+          "url": "https://digimoncard.com/rule/?card_no=P-072",
+          "locator": "Q4172",
+          "verification": "Official JA Q&A independently reopened; same-level payment interpretation retained."
+        }
+      ],
+      "reviewer": "census_route_review",
+      "reviewed_at": "2026-10-04"
+    }
+  ],
+  "semantic_note_review": {
+    "result": "pass",
+    "date": "2026-04-17",
+    "source": "https://digimoncard.com/rule/revised/",
+    "q_numbers": [
+      "Q4173",
+      "Q4175",
+      "Q4186"
+    ]
+  }
+}

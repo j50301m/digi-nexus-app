@@ -1,0 +1,565 @@
+/* Phase cut-in transitions (Slash / Impact / Letterbox / Glitch) + stage shake.
+   Ported from web-design/ver2 (cutins.tsx / cutins.html). Per-fire colour `--c` resolves to a
+   token via a phase class (.ci--you / --opp / --danger / --accent2 / --purple); `--hold` (the
+   on-screen dwell, in seconds) is the only runtime-numeric inline var.
+
+   The literal #fff flashes and near-black band internals below are cinematic effect-internals
+   (like the rgba(0,0,0,…) shadows used throughout) — not themeable UI surface colours. */
+
+@layer components {
+  /* The board stage: a positioning + shake host for the cut-in layer. The layer self-clips so
+     the huge impact rays never spill, without clipping protruding board badges / hover lifts. */
+  .stage {
+    position: relative;
+  }
+  .stage.is-shake {
+    animation: ci-stage-shake 0.42s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+  }
+  /* The shake keyframes must carry the stage's fit-scale (battle-board.css): an animation
+     transform REPLACES the base one, so a bare translate would snap a scaled-down board back
+     to 100% for the shake's duration. */
+  @keyframes ci-stage-shake {
+    10%, 90% {
+      transform: translate(-1px, 0) scale(var(--stage-scale, 1));
+    }
+    20%, 80% {
+      transform: translate(2px, -1px) scale(var(--stage-scale, 1));
+    }
+    30%, 50%, 70% {
+      transform: translate(-4px, 1px) scale(var(--stage-scale, 1));
+    }
+    40%, 60% {
+      transform: translate(4px, -1px) scale(var(--stage-scale, 1));
+    }
+  }
+
+  /* Portalled to <body> and pinned over the board via --ci-* (set at fire time).
+     Inside `.stage` its z-index was trapped by the stage's transform-created stacking
+     context, so every fixed board overlay (attack lines z-40/55, move ghosts z-45) painted
+     OVER the cut-in. Body-level fixed z-58 = above those, below the decision panel (z-60). */
+  .cutin-layer {
+    @apply pointer-events-none fixed overflow-hidden;
+    left: var(--ci-x, 0px);
+    top: var(--ci-y, 0px);
+    width: var(--ci-w, 100vw);
+    height: var(--ci-h, 100vh);
+    z-index: 58;
+  }
+
+  /* Base (incl. the --c fallback) FIRST: the per-phase colour variants below must win the
+     same-specificity source-order tiebreak — with .ci last, EVERY cut-in rendered accent. */
+  .ci {
+    @apply absolute inset-0;
+    --c: var(--accent);
+  }
+
+  /* Per-phase colour → --c token. */
+  .ci--you {
+    --c: var(--you);
+  }
+  .ci--opp {
+    --c: var(--opp);
+  }
+  .ci--danger {
+    --c: var(--danger);
+  }
+  .ci--accent2 {
+    --c: var(--accent-2);
+  }
+  .ci--purple {
+    --c: var(--color-card-purple);
+  }
+
+  /* ---------- 1. SLASH BAND ---------- */
+  .ci-slash .band {
+    position: absolute;
+    left: -12%;
+    right: -12%;
+    top: 50%;
+    height: 25%;
+    transform: translateY(-50%) translateX(-135%) skewX(-15deg);
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      color-mix(in srgb, var(--c) 16%, #070b12) 14%,
+      color-mix(in srgb, var(--c) 32%, #070b12) 50%,
+      color-mix(in srgb, var(--c) 16%, #070b12) 86%,
+      transparent 100%
+    );
+    border-top: 2px solid var(--c);
+    border-bottom: 2px solid var(--c);
+    box-shadow: 0 0 46px color-mix(in srgb, var(--c) 50%, transparent), inset 0 0 60px color-mix(in srgb, var(--c) 18%, transparent);
+    animation: ci-slash-in 0.42s cubic-bezier(0.14, 0.85, 0.25, 1) forwards,
+      ci-slash-out 0.46s cubic-bezier(0.6, 0, 0.85, 0.25) var(--hold) forwards;
+  }
+  .ci-slash .band::after {
+    content: "";
+    position: absolute;
+    top: -2px;
+    bottom: -2px;
+    right: 0;
+    width: 5px;
+    background: #fff;
+    box-shadow: 0 0 24px 6px var(--c);
+  }
+  .ci-slash .txt {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    transform: skewX(-15deg);
+  }
+  .ci-slash .label {
+    font-size: clamp(38px, 8.2vw, 116px);
+    font-weight: 900;
+    line-height: 0.96;
+    letter-spacing: 0.02em;
+    color: #fff;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.6), 0 0 30px color-mix(in srgb, var(--c) 60%, transparent);
+    transform: translateX(60px);
+    opacity: 0;
+    animation: ci-slash-text-in 0.5s cubic-bezier(0.14, 0.85, 0.25, 1) 0.12s forwards,
+      ci-slash-text-out 0.4s ease-in var(--hold) forwards;
+  }
+  .ci-slash .sub {
+    margin-top: 10px;
+    font-family: var(--font-mono);
+    font-weight: 800;
+    font-size: clamp(12px, 1.5vw, 19px);
+    letter-spacing: 0.34em;
+    text-transform: uppercase;
+    color: var(--c);
+    opacity: 0;
+    transform: translateX(40px);
+    animation: ci-slash-text-in 0.5s cubic-bezier(0.14, 0.85, 0.25, 1) 0.2s forwards,
+      ci-slash-text-out 0.4s ease-in var(--hold) forwards;
+  }
+  @keyframes ci-slash-in {
+    to {
+      transform: translateY(-50%) translateX(0) skewX(-15deg);
+    }
+  }
+  @keyframes ci-slash-out {
+    to {
+      transform: translateY(-50%) translateX(135%) skewX(-15deg);
+    }
+  }
+  @keyframes ci-slash-text-in {
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  @keyframes ci-slash-text-out {
+    to {
+      transform: translateX(-50px);
+      opacity: 0;
+    }
+  }
+
+  /* ---------- 2. IMPACT BURST ---------- */
+  .ci-impact .flash {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 50%, #fff, color-mix(in srgb, var(--c) 60%, #fff) 40%, transparent 70%);
+    opacity: 0;
+    animation: ci-flash-pop 0.5s ease-out forwards;
+  }
+  .ci-impact .lines {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 220vmax;
+    height: 220vmax;
+    transform: translate(-50%, -50%) scale(0.4);
+    transform-origin: center;
+    background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--c) 70%, transparent) 0deg 0.5deg, transparent 0.5deg 3.2deg);
+    -webkit-mask: radial-gradient(circle, transparent 22%, #000 34%, #000 50%, transparent 62%);
+    mask: radial-gradient(circle, transparent 22%, #000 34%, #000 50%, transparent 62%);
+    opacity: 0;
+    animation: ci-lines-pop 0.7s cubic-bezier(0.1, 0.7, 0.3, 1) forwards, ci-lines-spin 2.2s linear forwards,
+      ci-fade-out 0.4s ease-in var(--hold) forwards;
+  }
+  .ci-impact .txt {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    text-align: center;
+  }
+  .ci-impact .label {
+    font-size: clamp(44px, 9vw, 132px);
+    font-weight: 900;
+    line-height: 0.94;
+    letter-spacing: 0.01em;
+    color: #fff;
+    text-shadow: 0 0 4px var(--c), 0 0 34px color-mix(in srgb, var(--c) 80%, transparent), 0 6px 22px rgba(0, 0, 0, 0.7);
+    transform: scale(2.4);
+    opacity: 0;
+    filter: blur(8px);
+    animation: ci-impact-text 0.42s cubic-bezier(0.2, 0.9, 0.25, 1) forwards,
+      ci-impact-text-out 0.42s ease-in var(--hold) forwards;
+  }
+  .ci-impact .sub {
+    margin-top: 12px;
+    font-family: var(--font-mono);
+    font-weight: 800;
+    font-size: clamp(12px, 1.5vw, 20px);
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--c);
+    opacity: 0;
+    animation: ci-sub-fade 0.4s ease-out 0.26s forwards, ci-fade-out 0.35s ease-in var(--hold) forwards;
+  }
+  @keyframes ci-flash-pop {
+    0% {
+      opacity: 0;
+    }
+    18% {
+      opacity: 0.85;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+  @keyframes ci-lines-pop {
+    0% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.4);
+    }
+    30% {
+      opacity: 0.9;
+    }
+    100% {
+      opacity: 0.5;
+      transform: translate(-50%, -50%) scale(1);
+    }
+  }
+  @keyframes ci-lines-spin {
+    to {
+      rotate: 26deg;
+    }
+  }
+  @keyframes ci-impact-text {
+    0% {
+      transform: scale(2.4);
+      opacity: 0;
+      filter: blur(8px);
+    }
+    55% {
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+      filter: blur(0);
+    }
+  }
+  @keyframes ci-impact-text-out {
+    to {
+      transform: scale(1.12);
+      opacity: 0;
+      filter: blur(2px);
+    }
+  }
+  @keyframes ci-sub-fade {
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes ci-fade-out {
+    to {
+      opacity: 0;
+    }
+  }
+
+  /* ---------- 3. LETTERBOX REVEAL ---------- */
+  .ci-letter .bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 34%;
+    background: linear-gradient(#070b12, #05080e);
+  }
+  .ci-letter .bar.top {
+    top: 0;
+    transform: translateY(-100%);
+    border-bottom: 2px solid color-mix(in srgb, var(--c) 70%, transparent);
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.6);
+    animation: ci-bar-down 0.4s cubic-bezier(0.16, 0.8, 0.3, 1) forwards,
+      ci-bar-up 0.42s cubic-bezier(0.6, 0, 0.8, 0.2) var(--hold) forwards;
+  }
+  .ci-letter .bar.bot {
+    bottom: 0;
+    transform: translateY(100%);
+    border-top: 2px solid color-mix(in srgb, var(--c) 70%, transparent);
+    box-shadow: 0 -6px 22px rgba(0, 0, 0, 0.6);
+    animation: ci-bar-up2 0.4s cubic-bezier(0.16, 0.8, 0.3, 1) forwards,
+      ci-bar-down2 0.42s cubic-bezier(0.6, 0, 0.8, 0.2) var(--hold) forwards;
+  }
+  .ci-letter .line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 2px;
+    transform: translateY(-50%) scaleX(0);
+    transform-origin: center;
+    background: linear-gradient(90deg, transparent, var(--c) 20%, #fff 50%, var(--c) 80%, transparent);
+    box-shadow: 0 0 14px 1px var(--c);
+    animation: ci-line-draw 0.5s cubic-bezier(0.16, 0.8, 0.3, 1) 0.18s forwards,
+      ci-fade-out 0.35s ease-in var(--hold) forwards;
+  }
+  .ci-letter .txt {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    text-align: center;
+  }
+  .ci-letter .label {
+    font-size: clamp(34px, 6.6vw, 92px);
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 0 0 22px color-mix(in srgb, var(--c) 55%, transparent);
+    opacity: 0;
+    transform: translateY(16px);
+    letter-spacing: 0.26em;
+    animation: ci-letter-text-in 0.55s cubic-bezier(0.16, 0.8, 0.3, 1) 0.26s forwards,
+      ci-letter-text-out 0.35s ease-in var(--hold) forwards;
+  }
+  .ci-letter .sub {
+    margin-top: 12px;
+    font-family: var(--font-mono);
+    font-weight: 800;
+    font-size: clamp(11px, 1.3vw, 17px);
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+    color: var(--c);
+    opacity: 0;
+    animation: ci-sub-fade 0.5s ease-out 0.5s forwards, ci-fade-out 0.3s ease-in var(--hold) forwards;
+  }
+  @keyframes ci-bar-down {
+    to {
+      transform: translateY(0);
+    }
+  }
+  @keyframes ci-bar-up2 {
+    to {
+      transform: translateY(0);
+    }
+  }
+  @keyframes ci-bar-up {
+    to {
+      transform: translateY(-100%);
+    }
+  }
+  @keyframes ci-bar-down2 {
+    to {
+      transform: translateY(100%);
+    }
+  }
+  @keyframes ci-line-draw {
+    to {
+      transform: translateY(-50%) scaleX(1);
+    }
+  }
+  @keyframes ci-letter-text-in {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+      letter-spacing: 0.14em;
+    }
+  }
+  @keyframes ci-letter-text-out {
+    to {
+      opacity: 0;
+      transform: translateY(-12px);
+    }
+  }
+
+  /* ---------- 4. GLITCH / TECH ---------- */
+  .ci-glitch .frame {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+  }
+  .ci-glitch .hud {
+    position: absolute;
+    inset: 12% 9%;
+  }
+  .ci-glitch .hud span {
+    position: absolute;
+    width: 46px;
+    height: 46px;
+    border: 2px solid var(--c);
+    opacity: 0;
+    box-shadow: 0 0 12px color-mix(in srgb, var(--c) 50%, transparent);
+    animation: ci-hud-in 0.3s ease-out 0.05s forwards, ci-fade-out 0.3s ease-in var(--hold) forwards;
+  }
+  .ci-glitch .hud .c1 {
+    top: 0;
+    left: 0;
+    border-right: 0;
+    border-bottom: 0;
+  }
+  .ci-glitch .hud .c2 {
+    top: 0;
+    right: 0;
+    border-left: 0;
+    border-bottom: 0;
+  }
+  .ci-glitch .hud .c3 {
+    bottom: 0;
+    left: 0;
+    border-right: 0;
+    border-top: 0;
+  }
+  .ci-glitch .hud .c4 {
+    bottom: 0;
+    right: 0;
+    border-left: 0;
+    border-top: 0;
+  }
+  .ci-glitch .scan {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 4px);
+    -webkit-mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+    mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+    animation: ci-sub-fade 0.25s ease-out forwards, ci-fade-out 0.3s ease-in var(--hold) forwards;
+  }
+  .ci-glitch .label {
+    position: relative;
+    font-size: clamp(40px, 8.4vw, 120px);
+    font-weight: 900;
+    letter-spacing: 0.03em;
+    color: #fff;
+    text-transform: uppercase;
+    text-shadow: 0 0 26px color-mix(in srgb, var(--c) 50%, transparent);
+    animation: ci-glitch-in 0.42s steps(2) forwards, ci-glitch-anim 1.1s steps(1) 0.42s 1,
+      ci-fade-out 0.3s ease-in var(--hold) forwards;
+  }
+  .ci-glitch .label::before,
+  .ci-glitch .label::after {
+    content: attr(data-t);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    clip-path: inset(0 0 0 0);
+  }
+  .ci-glitch .label::before {
+    color: var(--opp);
+    transform: translate(-3px, 0);
+    mix-blend-mode: screen;
+    animation: ci-glx1 1.1s steps(1) 0.42s 1;
+  }
+  .ci-glitch .label::after {
+    color: var(--accent);
+    transform: translate(3px, 0);
+    mix-blend-mode: screen;
+    animation: ci-glx2 1.1s steps(1) 0.42s 1;
+  }
+  .ci-glitch .sub {
+    text-align: center;
+    margin-top: 14px;
+    font-family: var(--font-mono);
+    font-weight: 800;
+    font-size: clamp(11px, 1.4vw, 18px);
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--c);
+    opacity: 0;
+    animation: ci-sub-fade 0.3s ease-out 0.4s forwards, ci-fade-out 0.3s ease-in var(--hold) forwards;
+  }
+  @keyframes ci-hud-in {
+    from {
+      opacity: 0;
+      transform: scale(1.4);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @keyframes ci-glitch-in {
+    from {
+      opacity: 0;
+      transform: translateX(-10px) skewX(8deg);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes ci-glitch-anim {
+    0%, 100% {
+      clip-path: inset(0 0 0 0);
+    }
+    8% {
+      clip-path: inset(20% 0 60% 0);
+      transform: translateX(-4px);
+    }
+    16% {
+      clip-path: inset(70% 0 8% 0);
+      transform: translateX(3px);
+    }
+    24% {
+      clip-path: inset(0 0 0 0);
+      transform: none;
+    }
+  }
+  @keyframes ci-glx1 {
+    0%, 100% {
+      opacity: 0;
+    }
+    6% {
+      opacity: 0.9;
+      clip-path: inset(15% 0 55% 0);
+    }
+    14% {
+      opacity: 0.9;
+      clip-path: inset(62% 0 10% 0);
+    }
+    22% {
+      opacity: 0;
+    }
+  }
+  @keyframes ci-glx2 {
+    0%, 100% {
+      opacity: 0;
+    }
+    9% {
+      opacity: 0.9;
+      clip-path: inset(40% 0 30% 0);
+    }
+    18% {
+      opacity: 0.9;
+      clip-path: inset(5% 0 70% 0);
+    }
+    26% {
+      opacity: 0;
+    }
+  }
+
+  /* Brisk variant for the ANNOUNCING fires (Breeding / Main / Attack) — all of them slash-style,
+     all firing several times a turn on both sides; at the cinematic pace they ate ~8s of a turn
+     cycle. Same choreography, compressed so the whole beat fits CutInLayer's BRISK_DUR_MS
+     (900ms): the in/out durations here must stay in step with its IN_OUT_MS.quick (440ms), which
+     is what `--hold` (when the out animation STARTS) is derived from — otherwise a banner starts
+     leaving before it finished entering. The verdict keeps the full timing. */
+  .ci--quick .band {
+    animation-duration: 0.26s, 0.3s;
+  }
+  .ci--quick .label,
+  .ci--quick .sub {
+    animation-duration: 0.26s, 0.26s;
+    animation-delay: 0.04s, var(--hold);
+  }
+}

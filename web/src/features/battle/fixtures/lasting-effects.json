@@ -1,0 +1,2842 @@
+{
+  "en": {
+    "p029": {
+      "inst": {
+        "effective_dp": 13000,
+        "iid": 1,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 0,
+                "turn_count": 4
+              }
+            },
+            "granted_effect": null,
+            "kind": {
+              "Processing": {
+                "en": "Delete this Digimon",
+                "ja": "このデジモンを消滅",
+                "zh_hans": "消灭此数码宝贝",
+                "zh_hant": "消滅此數碼寶貝"
+              }
+            },
+            "modifiers": [],
+            "origin": {
+              "actor": 1,
+              "card": "P-029",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-029",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 1
+            },
+            "repeated": true,
+            "state": "Scheduled"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Keyword": {
+              "name": "SecurityAttack",
+              "value": 1
+            }
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "P-029",
+                "face_down": false
+              },
+              {
+                "card": "BT4-113",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": true
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "BT4-113": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 13000,
+          "effect": "[Your Turn] For each Digimon card in this Digimon's digivolution cards with [Greymon] in its name (other than [DoruGreymon], [BurningGreymon], or [DexDoruGreymon]) or [Hybrid] in its form, this Digimon gains ＜Security Attack +1＞. (This Digimon checks 1 additional security card.)[On Deletion] You may play 1 red level 4 or lower Digimon card with [Hybrid] in its form from your hand without paying its memory cost.",
+          "effect_texts": {
+            "main-2": {
+              "heading": "[On Deletion]",
+              "origin": null,
+              "text": "[On Deletion] You may play 1 red level 4 or lower Digimon card with [Hybrid] in its form from your hand without paying its memory cost."
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "AncientGreymon",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-029": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": "[When Attacking] This Digimon can digivolve into an [AncientGreymon] in your hand for a memory cost of 2, ignoring its digivolution requirements. If it does, delete this Digimon at the end of the turn.",
+          "effect_texts": {
+            "inherited-1": {
+              "heading": "[Your Turn]",
+              "origin": null,
+              "text": "[Your Turn] When digivolving this Digimon into an [AncientGreymon] in your hand, reduce its digivolution cost by 2."
+            },
+            "main-1": {
+              "heading": "[When Attacking]",
+              "origin": null,
+              "text": "[When Attacking] This Digimon can digivolve into an [AncientGreymon] in your hand for a memory cost of 2, ignoring its digivolution requirements. If it does, delete this Digimon at the end of the turn."
+            }
+          },
+          "inherited_effect": "[Your Turn] When digivolving this Digimon into an [AncientGreymon] in your hand, reduce its digivolution cost by 2.",
+          "level": 4,
+          "name": "Agunimon",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "p030": {
+      "inst": {
+        "effective_dp": 13000,
+        "iid": 2,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 0,
+                "turn_count": 4
+              }
+            },
+            "granted_effect": null,
+            "kind": {
+              "Processing": {
+                "en": "Delete this Digimon",
+                "ja": "このデジモンを消滅",
+                "zh_hans": "消灭此数码宝贝",
+                "zh_hant": "消滅此數碼寶貝"
+              }
+            },
+            "modifiers": [],
+            "origin": {
+              "actor": 2,
+              "card": "P-030",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-030",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": true,
+            "state": "Scheduled"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST2-02",
+                "face_down": false
+              },
+              {
+                "card": "P-030",
+                "face_down": false
+              },
+              {
+                "card": "BT4-114",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "BT4-114": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 13000,
+          "effect": "[When Attacking][Once Per Turn] You may unsuspend up to 2 of your Digimon with [Garurumon] in their names or [Hybrid] in their forms.[On Deletion] You may play 1 blue level 4 or lower Digimon card with [Hybrid] in its form from your hand without paying its memory cost.",
+          "effect_texts": {
+            "main-1": {
+              "heading": "[When Attacking][Once Per Turn]",
+              "origin": null,
+              "text": "[When Attacking][Once Per Turn] You may unsuspend up to 2 of your Digimon with [Garurumon] in their names or [Hybrid] in their forms."
+            },
+            "main-2": {
+              "heading": "[On Deletion]",
+              "origin": null,
+              "text": "[On Deletion] You may play 1 blue level 4 or lower Digimon card with [Hybrid] in its form from your hand without paying its memory cost."
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "AncientGarurumon",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-030": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 4000,
+          "effect": "[When Digivolving] This Digimon can digivolve into an [AncientGarurumon] in your hand for a memory cost of 1, ignoring its digivolution requirements. If it does, delete this Digimon at the end of the turn.",
+          "effect_texts": {
+            "inherited-1": {
+              "heading": "[Your Turn]",
+              "origin": null,
+              "text": "[Your Turn] When digivolving this Digimon into an [AncientGarurumon] in your hand, reduce its digivolution cost by 2."
+            },
+            "main-1": {
+              "heading": "[When Digivolving]",
+              "origin": null,
+              "text": "[When Digivolving] This Digimon can digivolve into an [AncientGarurumon] in your hand for a memory cost of 1, ignoring its digivolution requirements. If it does, delete this Digimon at the end of the turn."
+            }
+          },
+          "inherited_effect": "[Your Turn] When digivolving this Digimon into an [AncientGarurumon] in your hand, reduce its digivolution cost by 2.",
+          "level": 4,
+          "name": "Lobomon",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST2-02": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 3000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": null,
+          "level": 3,
+          "name": "Gomamon",
+          "play_cost": 2,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "multiple": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 2,
+              "card": "P-052",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-052",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Block"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Block"
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "P-052": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 11000,
+          "effect": "[When Digivolving] If you have a Tamer in play, up to 3 of your opponent's Digimon with no digivolution cards can't attack until the end of your opponent's next turn. [When Attacking][Once Per Turn] Return 1 of your opponent's Digimon with no digivolution cards to its owner's hand.",
+          "effect_texts": {
+            "main-1": {
+              "heading": "[When Digivolving]",
+              "origin": null,
+              "text": "[When Digivolving] If you have a Tamer in play, up to 3 of your opponent's Digimon with no digivolution cards can't attack until the end of your opponent's next turn."
+            },
+            "main-2": {
+              "heading": "[When Attacking][Once Per Turn]",
+              "origin": null,
+              "text": "[When Attacking][Once Per Turn] Return 1 of your opponent's Digimon with no digivolution cards to its owner's hand."
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "Vikemon",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-056": {
+          "card_type": "digimon",
+          "colors": [
+            "green"
+          ],
+          "dp": 12000,
+          "effect": "＜Digisorption -2＞ (When one of your Digimon digivolves into this card from your hand, you may suspend 1 of your Digimon to reduce the memory cost of the digivolution by 2.)[When Digivolving] If you have a Tamer in play, 1 of your opponent's Digimon can't attack or block until the end of their next turn.",
+          "effect_texts": {
+            "main-1": {
+              "heading": null,
+              "origin": null,
+              "text": "＜Digisorption -2＞ (When one of your Digimon digivolves into this card from your hand, you may suspend 1 of your Digimon to reduce the memory cost of the digivolution by 2.)"
+            },
+            "main-2": {
+              "heading": "[When Digivolving]",
+              "origin": null,
+              "text": "[When Digivolving] If you have a Tamer in play, 1 of your opponent's Digimon can't attack or block until the end of their next turn."
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "Rosemon",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": "＜Security Attack +1＞ (This Digimon checks 1 additional security card.)",
+          "level": 4,
+          "name": "Greymon",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "next_turn": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 2,
+              "card": "P-052",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-052",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Block"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Block"
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 1,
+        "turn_count": 5
+      },
+      "cards": {
+        "P-052": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 11000,
+          "effect": "[When Digivolving] If you have a Tamer in play, up to 3 of your opponent's Digimon with no digivolution cards can't attack until the end of your opponent's next turn. [When Attacking][Once Per Turn] Return 1 of your opponent's Digimon with no digivolution cards to its owner's hand.",
+          "effect_texts": {
+            "main-1": {
+              "heading": "[When Digivolving]",
+              "origin": null,
+              "text": "[When Digivolving] If you have a Tamer in play, up to 3 of your opponent's Digimon with no digivolution cards can't attack until the end of your opponent's next turn."
+            },
+            "main-2": {
+              "heading": "[When Attacking][Once Per Turn]",
+              "origin": null,
+              "text": "[When Attacking][Once Per Turn] Return 1 of your opponent's Digimon with no digivolution cards to its owner's hand."
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "Vikemon",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-056": {
+          "card_type": "digimon",
+          "colors": [
+            "green"
+          ],
+          "dp": 12000,
+          "effect": "＜Digisorption -2＞ (When one of your Digimon digivolves into this card from your hand, you may suspend 1 of your Digimon to reduce the memory cost of the digivolution by 2.)[When Digivolving] If you have a Tamer in play, 1 of your opponent's Digimon can't attack or block until the end of their next turn.",
+          "effect_texts": {
+            "main-1": {
+              "heading": null,
+              "origin": null,
+              "text": "＜Digisorption -2＞ (When one of your Digimon digivolves into this card from your hand, you may suspend 1 of your Digimon to reduce the memory cost of the digivolution by 2.)"
+            },
+            "main-2": {
+              "heading": "[When Digivolving]",
+              "origin": null,
+              "text": "[When Digivolving] If you have a Tamer in play, 1 of your opponent's Digimon can't attack or block until the end of their next turn."
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "Rosemon",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": "＜Security Attack +1＞ (This Digimon checks 1 additional security card.)",
+          "level": 4,
+          "name": "Greymon",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "expired": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 1,
+        "turn_count": 6
+      },
+      "cards": {
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": "＜Security Attack +1＞ (This Digimon checks 1 additional security card.)",
+          "level": 4,
+          "name": "Greymon",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    }
+  },
+  "ja": {
+    "p029": {
+      "inst": {
+        "effective_dp": 13000,
+        "iid": 1,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 0,
+                "turn_count": 4
+              }
+            },
+            "granted_effect": null,
+            "kind": {
+              "Processing": {
+                "en": "Delete this Digimon",
+                "ja": "このデジモンを消滅",
+                "zh_hans": "消灭此数码宝贝",
+                "zh_hant": "消滅此數碼寶貝"
+              }
+            },
+            "modifiers": [],
+            "origin": {
+              "actor": 1,
+              "card": "P-029",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-029",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 1
+            },
+            "repeated": true,
+            "state": "Scheduled"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Keyword": {
+              "name": "SecurityAttack",
+              "value": 1
+            }
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "P-029",
+                "face_down": false
+              },
+              {
+                "card": "BT4-113",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": true
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "BT4-113": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 13000,
+          "effect": "【自分のターン】このデジモンの進化元の、名称に「グレイモン」を含むか特徴に「ハイブリッド体」を持つデジモンカード1枚ごとに、このデジモンは≪セキュリティアタック+1≫（このデジモンがチェックするセキュリティの枚数+1）を得る。【消滅時】自分の手札から、特徴に「ハイブリッド体」を持つ赤のLv.4以下のデジモンカード1枚をコストを支払わずに登場できる。",
+          "effect_texts": {
+            "main-2": {
+              "heading": "【消滅時】",
+              "origin": null,
+              "text": "【消滅時】自分の手札から、特徴に「ハイブリッド体」を持つ赤のLv.4以下のデジモンカード1枚をコストを支払わずに登場できる。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "エンシェントグレイモン",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-029": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": "【アタック時】このデジモンを手札の「エンシェントグレイモン」に進化条件を無視して進化コスト2で進化できる。そうしたとき、このターン終了時、このデジモンは消滅する。",
+          "effect_texts": {
+            "inherited-1": {
+              "heading": "【自分のターン】",
+              "origin": null,
+              "text": "【自分のターン】このデジモンが手札の「エンシェントグレイモン」に進化するとき、支払う進化コスト-2。"
+            },
+            "main-1": {
+              "heading": "【アタック時】",
+              "origin": null,
+              "text": "【アタック時】このデジモンを手札の「エンシェントグレイモン」に進化条件を無視して進化コスト2で進化できる。そうしたとき、このターン終了時、このデジモンは消滅する。"
+            }
+          },
+          "inherited_effect": "【自分のターン】このデジモンが手札の「エンシェントグレイモン」に進化するとき、支払う進化コスト-2。",
+          "level": 4,
+          "name": "アグニモン",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "p030": {
+      "inst": {
+        "effective_dp": 13000,
+        "iid": 2,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 0,
+                "turn_count": 4
+              }
+            },
+            "granted_effect": null,
+            "kind": {
+              "Processing": {
+                "en": "Delete this Digimon",
+                "ja": "このデジモンを消滅",
+                "zh_hans": "消灭此数码宝贝",
+                "zh_hant": "消滅此數碼寶貝"
+              }
+            },
+            "modifiers": [],
+            "origin": {
+              "actor": 2,
+              "card": "P-030",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-030",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": true,
+            "state": "Scheduled"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST2-02",
+                "face_down": false
+              },
+              {
+                "card": "P-030",
+                "face_down": false
+              },
+              {
+                "card": "BT4-114",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "BT4-114": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 13000,
+          "effect": "【アタック時】［ターンに1回］名称に「ガルルモン」を含むか特徴に「ハイブリッド体」を持つ自分のデジモン2体までをアクティブにする。【消滅時】自分の手札から、特徴に「ハイブリッド体」を持つ青のLv.4以下のデジモンカード1枚をコストを支払わずに登場できる。",
+          "effect_texts": {
+            "main-1": {
+              "heading": "【アタック時】［ターンに1回］",
+              "origin": null,
+              "text": "【アタック時】［ターンに1回］名称に「ガルルモン」を含むか特徴に「ハイブリッド体」を持つ自分のデジモン2体までをアクティブにする。"
+            },
+            "main-2": {
+              "heading": "【消滅時】",
+              "origin": null,
+              "text": "【消滅時】自分の手札から、特徴に「ハイブリッド体」を持つ青のLv.4以下のデジモンカード1枚をコストを支払わずに登場できる。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "エンシェントガルルモン",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-030": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 4000,
+          "effect": "【進化時】このデジモンを手札の「エンシェントガルルモン」に進化条件を無視して進化コスト1で進化できる。そうしたとき、このターン終了時、このデジモンは消滅する。",
+          "effect_texts": {
+            "inherited-1": {
+              "heading": "【自分のターン】",
+              "origin": null,
+              "text": "【自分のターン】このデジモンが手札の「エンシェントガルルモン」に進化するとき、支払う進化コスト-2。"
+            },
+            "main-1": {
+              "heading": "【進化時】",
+              "origin": null,
+              "text": "【進化時】このデジモンを手札の「エンシェントガルルモン」に進化条件を無視して進化コスト1で進化できる。そうしたとき、このターン終了時、このデジモンは消滅する。"
+            }
+          },
+          "inherited_effect": "【自分のターン】このデジモンが手札の「エンシェントガルルモン」に進化するとき、支払う進化コスト-2。",
+          "level": 4,
+          "name": "ヴォルフモン",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST2-02": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 3000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": null,
+          "level": 3,
+          "name": "ゴマモン",
+          "play_cost": 2,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "multiple": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 2,
+              "card": "P-052",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-052",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Block"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Block"
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "P-052": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 11000,
+          "effect": "【進化時】自分のテイマーがいるとき、次の相手のターン終了時まで、進化元を持たない相手のデジモン3体まではアタックできない。【アタック時】[ターンに1回]進化元を持たない相手のデジモン1体を手札に戻す。",
+          "effect_texts": {
+            "main-1": {
+              "heading": "【進化時】",
+              "origin": null,
+              "text": "【進化時】自分のテイマーがいるとき、次の相手のターン終了時まで、進化元を持たない相手のデジモン3体まではアタックできない。"
+            },
+            "main-2": {
+              "heading": "【アタック時】[ターンに1回]",
+              "origin": null,
+              "text": "【アタック時】[ターンに1回]進化元を持たない相手のデジモン1体を手札に戻す。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "ヴァイクモン",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-056": {
+          "card_type": "digimon",
+          "colors": [
+            "green"
+          ],
+          "dp": 12000,
+          "effect": "≪吸収進化-2≫（自分のデジモンが手札のこのカードに進化するとき、自分のデジモン1体をレストさせることで、支払う進化コストを-2する）【進化時】自分のテイマーがいるとき、次の相手のターン終了時まで、相手のデジモン1体はアタックとブロックができない。",
+          "effect_texts": {
+            "main-1": {
+              "heading": null,
+              "origin": null,
+              "text": "≪吸収進化-2≫（自分のデジモンが手札のこのカードに進化するとき、自分のデジモン1体をレストさせることで、支払う進化コストを-2する）"
+            },
+            "main-2": {
+              "heading": "【進化時】",
+              "origin": null,
+              "text": "【進化時】自分のテイマーがいるとき、次の相手のターン終了時まで、相手のデジモン1体はアタックとブロックができない。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "ロゼモン",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": "≪セキュリティアタック+1≫（このデジモンがチェックするセキュリティの枚数+1）",
+          "level": 4,
+          "name": "グレイモン",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "next_turn": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 2,
+              "card": "P-052",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-052",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Block"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Block"
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 1,
+        "turn_count": 5
+      },
+      "cards": {
+        "P-052": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 11000,
+          "effect": "【進化時】自分のテイマーがいるとき、次の相手のターン終了時まで、進化元を持たない相手のデジモン3体まではアタックできない。【アタック時】[ターンに1回]進化元を持たない相手のデジモン1体を手札に戻す。",
+          "effect_texts": {
+            "main-1": {
+              "heading": "【進化時】",
+              "origin": null,
+              "text": "【進化時】自分のテイマーがいるとき、次の相手のターン終了時まで、進化元を持たない相手のデジモン3体まではアタックできない。"
+            },
+            "main-2": {
+              "heading": "【アタック時】[ターンに1回]",
+              "origin": null,
+              "text": "【アタック時】[ターンに1回]進化元を持たない相手のデジモン1体を手札に戻す。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "ヴァイクモン",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-056": {
+          "card_type": "digimon",
+          "colors": [
+            "green"
+          ],
+          "dp": 12000,
+          "effect": "≪吸収進化-2≫（自分のデジモンが手札のこのカードに進化するとき、自分のデジモン1体をレストさせることで、支払う進化コストを-2する）【進化時】自分のテイマーがいるとき、次の相手のターン終了時まで、相手のデジモン1体はアタックとブロックができない。",
+          "effect_texts": {
+            "main-1": {
+              "heading": null,
+              "origin": null,
+              "text": "≪吸収進化-2≫（自分のデジモンが手札のこのカードに進化するとき、自分のデジモン1体をレストさせることで、支払う進化コストを-2する）"
+            },
+            "main-2": {
+              "heading": "【進化時】",
+              "origin": null,
+              "text": "【進化時】自分のテイマーがいるとき、次の相手のターン終了時まで、相手のデジモン1体はアタックとブロックができない。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "ロゼモン",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": "≪セキュリティアタック+1≫（このデジモンがチェックするセキュリティの枚数+1）",
+          "level": 4,
+          "name": "グレイモン",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "expired": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 1,
+        "turn_count": 6
+      },
+      "cards": {
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": "≪セキュリティアタック+1≫（このデジモンがチェックするセキュリティの枚数+1）",
+          "level": 4,
+          "name": "グレイモン",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    }
+  },
+  "zh-Hant": {
+    "p029": {
+      "inst": {
+        "effective_dp": 13000,
+        "iid": 1,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 0,
+                "turn_count": 4
+              }
+            },
+            "granted_effect": null,
+            "kind": {
+              "Processing": {
+                "en": "Delete this Digimon",
+                "ja": "このデジモンを消滅",
+                "zh_hans": "消灭此数码宝贝",
+                "zh_hant": "消滅此數碼寶貝"
+              }
+            },
+            "modifiers": [],
+            "origin": {
+              "actor": 1,
+              "card": "P-029",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-029",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 1
+            },
+            "repeated": true,
+            "state": "Scheduled"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Keyword": {
+              "name": "SecurityAttack",
+              "value": 1
+            }
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "P-029",
+                "face_down": false
+              },
+              {
+                "card": "BT4-113",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": true
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "BT4-113": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 13000,
+          "effect": "【我方回合】此數碼寶貝的進化元中，每有1張名稱含有「暴龍獸」或擁有「混合體」特徵的數碼寶貝卡，此數碼寶貝獲得《安全區攻擊+1》（此數碼寶貝進行確認安全區的張數+1）。【消滅時】從我方手牌中，1張擁有「混合體」特徵的LV4以下紅色數碼寶貝卡不需耗費消耗值即可登場。",
+          "effect_texts": {
+            "main-2": {
+              "heading": "【消滅時】",
+              "origin": null,
+              "text": "【消滅時】從我方手牌中，1張擁有「混合體」特徵的LV4以下紅色數碼寶貝卡不需耗費消耗值即可登場。"
+            }
+          },
+          "inherited_effect": "-",
+          "level": 6,
+          "name": "古代暴龍獸",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-029": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": "【攻擊時】此數碼寶貝可無視手牌中「古代暴龍獸」的進化條件，以進化消耗值2進化。同時，此回合結束時，消滅此數碼寶貝。",
+          "effect_texts": {
+            "inherited-1": {
+              "heading": "【我方回合】",
+              "origin": null,
+              "text": "【我方回合】將此數碼寶貝進化為手牌中的「古代暴龍獸」時，耗費進化消耗值-2。"
+            },
+            "main-1": {
+              "heading": "【攻擊時】",
+              "origin": null,
+              "text": "【攻擊時】此數碼寶貝可無視手牌中「古代暴龍獸」的進化條件，以進化消耗值2進化。同時，此回合結束時，消滅此數碼寶貝。"
+            }
+          },
+          "inherited_effect": "【我方回合】將此數碼寶貝進化為手牌中的「古代暴龍獸」時，耗費進化消耗值-2。",
+          "level": 4,
+          "name": "火神獸",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "p030": {
+      "inst": {
+        "effective_dp": 13000,
+        "iid": 2,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 0,
+                "turn_count": 4
+              }
+            },
+            "granted_effect": null,
+            "kind": {
+              "Processing": {
+                "en": "Delete this Digimon",
+                "ja": "このデジモンを消滅",
+                "zh_hans": "消灭此数码宝贝",
+                "zh_hant": "消滅此數碼寶貝"
+              }
+            },
+            "modifiers": [],
+            "origin": {
+              "actor": 2,
+              "card": "P-030",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-030",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": true,
+            "state": "Scheduled"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST2-02",
+                "face_down": false
+              },
+              {
+                "card": "P-030",
+                "face_down": false
+              },
+              {
+                "card": "BT4-114",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "BT4-114": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 13000,
+          "effect": "【攻擊時】［每回合1次］我方至多2隻名稱含有「加魯魯獸」或擁有「混合體」特徵的數碼寶貝置為活動狀態。【消滅時】從我方手牌中，1張擁有「混合體」特徵的LV4以下藍色數碼寶貝卡不需耗費消耗值即可登場。",
+          "effect_texts": {
+            "main-1": {
+              "heading": "【攻擊時】［每回合1次］",
+              "origin": null,
+              "text": "【攻擊時】［每回合1次］我方至多2隻名稱含有「加魯魯獸」或擁有「混合體」特徵的數碼寶貝置為活動狀態。"
+            },
+            "main-2": {
+              "heading": "【消滅時】",
+              "origin": null,
+              "text": "【消滅時】從我方手牌中，1張擁有「混合體」特徵的LV4以下藍色數碼寶貝卡不需耗費消耗值即可登場。"
+            }
+          },
+          "inherited_effect": "-",
+          "level": 6,
+          "name": "古代加魯魯獸",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-030": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 4000,
+          "effect": "【進化時】此數碼寶貝可無視手牌中「古代加魯魯獸」的進化條件，以進化消耗值1進化。同時，此回合結束時，消滅此數碼寶貝。",
+          "effect_texts": {
+            "inherited-1": {
+              "heading": "【我方回合】",
+              "origin": null,
+              "text": "【我方回合】將此數碼寶貝進化為手牌中的「古代加魯魯獸」時，耗費進化消耗值-2。"
+            },
+            "main-1": {
+              "heading": "【進化時】",
+              "origin": null,
+              "text": "【進化時】此數碼寶貝可無視手牌中「古代加魯魯獸」的進化條件，以進化消耗值1進化。同時，此回合結束時，消滅此數碼寶貝。"
+            }
+          },
+          "inherited_effect": "【我方回合】將此數碼寶貝進化為手牌中的「古代加魯魯獸」時，耗費進化消耗值-2。",
+          "level": 4,
+          "name": "野狼獸",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST2-02": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 3000,
+          "effect": "-",
+          "effect_texts": {},
+          "inherited_effect": "-",
+          "level": 3,
+          "name": "哥瑪獸",
+          "play_cost": 2,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "multiple": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 2,
+              "card": "P-052",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-052",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Block"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Block"
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "P-052": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 11000,
+          "effect": "【進化時】場上存在我方馴獸師時，在下一個對方回合結束前，對方至多3隻未持有進化元的數碼寶貝無法攻擊。【攻擊時】［每回合1次］將對方1隻未持有進化元的數碼寶貝放回手牌。",
+          "effect_texts": {
+            "main-1": {
+              "heading": "【進化時】",
+              "origin": null,
+              "text": "【進化時】場上存在我方馴獸師時，在下一個對方回合結束前，對方至多3隻未持有進化元的數碼寶貝無法攻擊。"
+            },
+            "main-2": {
+              "heading": "【攻擊時】［每回合1次］",
+              "origin": null,
+              "text": "【攻擊時】［每回合1次］將對方1隻未持有進化元的數碼寶貝放回手牌。"
+            }
+          },
+          "inherited_effect": "-",
+          "level": 6,
+          "name": "維京毛人獸",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-056": {
+          "card_type": "digimon",
+          "colors": [
+            "green"
+          ],
+          "dp": 12000,
+          "effect": "《吸收進化-2》（將我方的數碼寶貝進化為手牌中這張卡片時，使我方1隻數碼寶貝休息，並耗費進化消耗值-2）【進化時】場上存在我方馴獸師時，在下一個對方回合結束前，對方1隻數碼寶貝不能攻擊和格擋。",
+          "effect_texts": {
+            "main-1": {
+              "heading": null,
+              "origin": null,
+              "text": "《吸收進化-2》（將我方的數碼寶貝進化為手牌中這張卡片時，使我方1隻數碼寶貝休息，並耗費進化消耗值-2）"
+            },
+            "main-2": {
+              "heading": "【進化時】",
+              "origin": null,
+              "text": "【進化時】場上存在我方馴獸師時，在下一個對方回合結束前，對方1隻數碼寶貝不能攻擊和格擋。"
+            }
+          },
+          "inherited_effect": "-",
+          "level": 6,
+          "name": "薔薇獸",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": "-",
+          "effect_texts": {},
+          "inherited_effect": "《安全區攻擊+1》（此數碼寶貝進行確認安全區的張數+1）",
+          "level": 4,
+          "name": "暴龍獸",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "next_turn": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 2,
+              "card": "P-052",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-052",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Block"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Block"
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 1,
+        "turn_count": 5
+      },
+      "cards": {
+        "P-052": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 11000,
+          "effect": "【進化時】場上存在我方馴獸師時，在下一個對方回合結束前，對方至多3隻未持有進化元的數碼寶貝無法攻擊。【攻擊時】［每回合1次］將對方1隻未持有進化元的數碼寶貝放回手牌。",
+          "effect_texts": {
+            "main-1": {
+              "heading": "【進化時】",
+              "origin": null,
+              "text": "【進化時】場上存在我方馴獸師時，在下一個對方回合結束前，對方至多3隻未持有進化元的數碼寶貝無法攻擊。"
+            },
+            "main-2": {
+              "heading": "【攻擊時】［每回合1次］",
+              "origin": null,
+              "text": "【攻擊時】［每回合1次］將對方1隻未持有進化元的數碼寶貝放回手牌。"
+            }
+          },
+          "inherited_effect": "-",
+          "level": 6,
+          "name": "維京毛人獸",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-056": {
+          "card_type": "digimon",
+          "colors": [
+            "green"
+          ],
+          "dp": 12000,
+          "effect": "《吸收進化-2》（將我方的數碼寶貝進化為手牌中這張卡片時，使我方1隻數碼寶貝休息，並耗費進化消耗值-2）【進化時】場上存在我方馴獸師時，在下一個對方回合結束前，對方1隻數碼寶貝不能攻擊和格擋。",
+          "effect_texts": {
+            "main-1": {
+              "heading": null,
+              "origin": null,
+              "text": "《吸收進化-2》（將我方的數碼寶貝進化為手牌中這張卡片時，使我方1隻數碼寶貝休息，並耗費進化消耗值-2）"
+            },
+            "main-2": {
+              "heading": "【進化時】",
+              "origin": null,
+              "text": "【進化時】場上存在我方馴獸師時，在下一個對方回合結束前，對方1隻數碼寶貝不能攻擊和格擋。"
+            }
+          },
+          "inherited_effect": "-",
+          "level": 6,
+          "name": "薔薇獸",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": "-",
+          "effect_texts": {},
+          "inherited_effect": "《安全區攻擊+1》（此數碼寶貝進行確認安全區的張數+1）",
+          "level": 4,
+          "name": "暴龍獸",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "expired": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 1,
+        "turn_count": 6
+      },
+      "cards": {
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": "-",
+          "effect_texts": {},
+          "inherited_effect": "《安全區攻擊+1》（此數碼寶貝進行確認安全區的張數+1）",
+          "level": 4,
+          "name": "暴龍獸",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    }
+  },
+  "zh-Hans": {
+    "p029": {
+      "inst": {
+        "effective_dp": 13000,
+        "iid": 1,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 0,
+                "turn_count": 4
+              }
+            },
+            "granted_effect": null,
+            "kind": {
+              "Processing": {
+                "en": "Delete this Digimon",
+                "ja": "このデジモンを消滅",
+                "zh_hans": "消灭此数码宝贝",
+                "zh_hant": "消滅此數碼寶貝"
+              }
+            },
+            "modifiers": [],
+            "origin": {
+              "actor": 1,
+              "card": "P-029",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-029",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 1
+            },
+            "repeated": true,
+            "state": "Scheduled"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Keyword": {
+              "name": "SecurityAttack",
+              "value": 1
+            }
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "P-029",
+                "face_down": false
+              },
+              {
+                "card": "BT4-113",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": true
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "BT4-113": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 13000,
+          "effect": "【我方的回合】此数码宝贝的进化源中每存在1张名称中包含“暴龙兽”或拥有“混合体”特征的数码宝贝卡牌，此数码宝贝获得《安防攻击+1》（此数码宝贝判定安防卡牌的张数+1）效果。\n【消灭时】可以从我方的手牌中，不支付费用登场1张拥有“混合体”特征的等级不高于Lv.4的红色数码宝贝卡牌。",
+          "effect_texts": {
+            "main-2": {
+              "heading": "【消灭时】",
+              "origin": null,
+              "text": "【消灭时】可以从我方的手牌中，不支付费用登场1张拥有“混合体”特征的等级不高于Lv.4的红色数码宝贝卡牌。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "古代暴龙兽",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-029": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": "【攻击时】此数码宝贝可以无视进化条件，支付2费用进化成手牌中的“古代暴龙兽”。那样做时，当本回合结束时，消灭此数码宝贝。",
+          "effect_texts": {
+            "inherited-1": {
+              "heading": "【我方的回合】",
+              "origin": null,
+              "text": "【我方的回合】当此数码宝贝将要进化成手牌中的“古代暴龙兽”时，需支付的进化费用-2。"
+            },
+            "main-1": {
+              "heading": "【攻击时】",
+              "origin": null,
+              "text": "【攻击时】此数码宝贝可以无视进化条件，支付2费用进化成手牌中的“古代暴龙兽”。那样做时，当本回合结束时，消灭此数码宝贝。"
+            }
+          },
+          "inherited_effect": "【我方的回合】当此数码宝贝将要进化成手牌中的“古代暴龙兽”时，需支付的进化费用-2。",
+          "level": 4,
+          "name": "火神兽",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "p030": {
+      "inst": {
+        "effective_dp": 13000,
+        "iid": 2,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 0,
+                "turn_count": 4
+              }
+            },
+            "granted_effect": null,
+            "kind": {
+              "Processing": {
+                "en": "Delete this Digimon",
+                "ja": "このデジモンを消滅",
+                "zh_hans": "消灭此数码宝贝",
+                "zh_hant": "消滅此數碼寶貝"
+              }
+            },
+            "modifiers": [],
+            "origin": {
+              "actor": 2,
+              "card": "P-030",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-030",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": true,
+            "state": "Scheduled"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST2-02",
+                "face_down": false
+              },
+              {
+                "card": "P-030",
+                "face_down": false
+              },
+              {
+                "card": "BT4-114",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "BT4-114": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 13000,
+          "effect": "【攻击时】[每回合1次]将我方的最多2只名称中包含“加鲁鲁兽”或拥有“混合体”特征数码宝贝转换为活跃状态。\n\n【消灭时】可以从我方的手牌中，不支付费用登场1张拥有“混合体”特征的等级不高于Lv.4的蓝色数码宝贝卡牌。",
+          "effect_texts": {
+            "main-1": {
+              "heading": "【攻击时】[每回合1次]",
+              "origin": null,
+              "text": "【攻击时】[每回合1次]将我方的最多2只名称中包含“加鲁鲁兽”或拥有“混合体”特征数码宝贝转换为活跃状态。"
+            },
+            "main-2": {
+              "heading": "【消灭时】",
+              "origin": null,
+              "text": "【消灭时】可以从我方的手牌中，不支付费用登场1张拥有“混合体”特征的等级不高于Lv.4的蓝色数码宝贝卡牌。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "古代加鲁鲁兽",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-030": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 4000,
+          "effect": "【进化时】此数码宝贝可以无视进化条件，支付1费用进化成手牌中的“古代加鲁鲁兽”。那样做时，当本回合结束时，消灭此数码宝贝。",
+          "effect_texts": {
+            "inherited-1": {
+              "heading": "【我方的回合】",
+              "origin": null,
+              "text": "【我方的回合】当此数码宝贝将要进化成手牌中的“古代加鲁鲁兽”时，需支付的进化费用-2。"
+            },
+            "main-1": {
+              "heading": "【进化时】",
+              "origin": null,
+              "text": "【进化时】此数码宝贝可以无视进化条件，支付1费用进化成手牌中的“古代加鲁鲁兽”。那样做时，当本回合结束时，消灭此数码宝贝。"
+            }
+          },
+          "inherited_effect": "【我方的回合】当此数码宝贝将要进化成手牌中的“古代加鲁鲁兽”时，需支付的进化费用-2。",
+          "level": 4,
+          "name": "野狼兽",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST2-02": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 3000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": null,
+          "level": 3,
+          "name": "哥玛兽",
+          "play_cost": 2,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "multiple": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 2,
+              "card": "P-052",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-052",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Block"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Block"
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 0,
+        "turn_count": 4
+      },
+      "cards": {
+        "P-052": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 11000,
+          "effect": "【进化时】当我方的场上存在驯兽师时，直到下个对方的回合结束时为止，对方最多3只没有进化源的数码宝贝无法攻击。\n【攻击时】[每回合1次]将对方1只没有进化源的数码宝贝放回到其手牌中。",
+          "effect_texts": {
+            "main-1": {
+              "heading": "【进化时】",
+              "origin": null,
+              "text": "【进化时】当我方的场上存在驯兽师时，直到下个对方的回合结束时为止，对方最多3只没有进化源的数码宝贝无法攻击。"
+            },
+            "main-2": {
+              "heading": "【攻击时】[每回合1次]",
+              "origin": null,
+              "text": "【攻击时】[每回合1次]将对方1只没有进化源的数码宝贝放回到其手牌中。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "维京兽",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-056": {
+          "card_type": "digimon",
+          "colors": [
+            "green"
+          ],
+          "dp": 12000,
+          "effect": "《吸收进化-2》（当我方数码宝贝将要进化成手牌中的此卡牌时，可将我方的1只数码宝贝转换为休息状态，并使需支付的进化费用-2）\n\n【进化时】当我方的场上存在驯兽师时，直到下个对方的回合结束时为止，对方的1只数码宝贝无法进行攻击与阻挡。",
+          "effect_texts": {
+            "main-1": {
+              "heading": null,
+              "origin": null,
+              "text": "《吸收进化-2》（当我方数码宝贝将要进化成手牌中的此卡牌时，可将我方的1只数码宝贝转换为休息状态，并使需支付的进化费用-2）"
+            },
+            "main-2": {
+              "heading": "【进化时】",
+              "origin": null,
+              "text": "【进化时】当我方的场上存在驯兽师时，直到下个对方的回合结束时为止，对方的1只数码宝贝无法进行攻击与阻挡。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "蔷薇兽",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": "《安防攻击+1》（此数码宝贝判定安防卡牌的张数+1）",
+          "level": 4,
+          "name": "暴龙兽",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "next_turn": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "lasting_effects": [
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 2,
+              "card": "P-052",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-052",
+                "id": "main-1"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 2
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Attack"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          },
+          {
+            "expiry": {
+              "TurnEnd": {
+                "player": 1,
+                "turn_count": 5
+              }
+            },
+            "granted_effect": null,
+            "kind": "Modifier",
+            "modifiers": [
+              {
+                "Restrict": "Block"
+              }
+            ],
+            "origin": {
+              "actor": 3,
+              "card": "P-056",
+              "controller": 0,
+              "effect_ref": {
+                "card": "P-056",
+                "id": "main-2"
+              },
+              "granted": false,
+              "inherited": false,
+              "link": false,
+              "source_instance": 3
+            },
+            "repeated": false,
+            "state": "Active"
+          }
+        ],
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Attack"
+          },
+          {
+            "Restrict": "Block"
+          }
+        ],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 1,
+        "turn_count": 5
+      },
+      "cards": {
+        "P-052": {
+          "card_type": "digimon",
+          "colors": [
+            "blue"
+          ],
+          "dp": 11000,
+          "effect": "【进化时】当我方的场上存在驯兽师时，直到下个对方的回合结束时为止，对方最多3只没有进化源的数码宝贝无法攻击。\n【攻击时】[每回合1次]将对方1只没有进化源的数码宝贝放回到其手牌中。",
+          "effect_texts": {
+            "main-1": {
+              "heading": "【进化时】",
+              "origin": null,
+              "text": "【进化时】当我方的场上存在驯兽师时，直到下个对方的回合结束时为止，对方最多3只没有进化源的数码宝贝无法攻击。"
+            },
+            "main-2": {
+              "heading": "【攻击时】[每回合1次]",
+              "origin": null,
+              "text": "【攻击时】[每回合1次]将对方1只没有进化源的数码宝贝放回到其手牌中。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "维京兽",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "P-056": {
+          "card_type": "digimon",
+          "colors": [
+            "green"
+          ],
+          "dp": 12000,
+          "effect": "《吸收进化-2》（当我方数码宝贝将要进化成手牌中的此卡牌时，可将我方的1只数码宝贝转换为休息状态，并使需支付的进化费用-2）\n\n【进化时】当我方的场上存在驯兽师时，直到下个对方的回合结束时为止，对方的1只数码宝贝无法进行攻击与阻挡。",
+          "effect_texts": {
+            "main-1": {
+              "heading": null,
+              "origin": null,
+              "text": "《吸收进化-2》（当我方数码宝贝将要进化成手牌中的此卡牌时，可将我方的1只数码宝贝转换为休息状态，并使需支付的进化费用-2）"
+            },
+            "main-2": {
+              "heading": "【进化时】",
+              "origin": null,
+              "text": "【进化时】当我方的场上存在驯兽师时，直到下个对方的回合结束时为止，对方的1只数码宝贝无法进行攻击与阻挡。"
+            }
+          },
+          "inherited_effect": null,
+          "level": 6,
+          "name": "蔷薇兽",
+          "play_cost": 12,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        },
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": "《安防攻击+1》（此数码宝贝判定安防卡牌的张数+1）",
+          "level": 4,
+          "name": "暴龙兽",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    },
+    "expired": {
+      "inst": {
+        "effective_dp": 4000,
+        "iid": 21,
+        "links": {
+          "Visible": []
+        },
+        "modifiers": [],
+        "played_this_turn": false,
+        "stack": {
+          "Visible": {
+            "stack": [
+              {
+                "card": "ST1-07",
+                "face_down": false
+              }
+            ]
+          }
+        },
+        "suspended": false
+      },
+      "view": {
+        "viewer": 1,
+        "turn_count": 6
+      },
+      "cards": {
+        "ST1-07": {
+          "card_type": "digimon",
+          "colors": [
+            "red"
+          ],
+          "dp": 4000,
+          "effect": null,
+          "effect_texts": {},
+          "inherited_effect": "《安防攻击+1》（此数码宝贝判定安防卡牌的张数+1）",
+          "level": 4,
+          "name": "暴龙兽",
+          "play_cost": 5,
+          "runtime_registered": true,
+          "security_effect": null,
+          "text_origins": {}
+        }
+      }
+    }
+  }
+}

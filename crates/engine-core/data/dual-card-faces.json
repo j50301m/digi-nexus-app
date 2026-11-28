@@ -1,0 +1,176 @@
+{
+  "ST23-09": {
+    "name": "エクリプスインパクト",
+    "colors": [
+      "green"
+    ],
+    "use_cost": 5,
+    "source": "https://digimoncard.com/cards/?search=true&card_no=ST23-09",
+    "verified": "2026-09-30"
+  },
+  "ST24-07": {
+    "name": "ジオグレイソード",
+    "colors": [
+      "yellow",
+      "red"
+    ],
+    "use_cost": 5,
+    "source": "https://digimoncard.com/cards/?search=true&card_no=ST24-07",
+    "verified": "2026-09-30"
+  },
+  "BT25-043": {
+    "name": "羽々斬",
+    "colors": [
+      "yellow"
+    ],
+    "use_cost": 6,
+    "source": "https://digimoncard.com/cards/?search=true&card_no=BT25-043",
+    "verified": "2026-09-30"
+  },
+  "BT25-057": {
+    "name": "ファイナルジャッジメント",
+    "colors": [
+      "green"
+    ],
+    "use_cost": 4,
+    "source": "https://digimoncard.com/cards/?search=true&card_no=BT25-057",
+    "verified": "2026-09-30"
+  },
+  "BT25-085": {
+    "name": "フライバレット",
+    "colors": [
+      "purple"
+    ],
+    "use_cost": 6,
+    "source": "https://digimoncard.com/cards/?search=true&card_no=BT25-085",
+    "verified": "2026-09-30"
+  },
+  "BT25-104": {
+    "name": "ファイナルシャイニングバースト",
+    "colors": [
+      "red",
+      "yellow"
+    ],
+    "use_cost": 6,
+    "source": "https://digimoncard.com/cards/?search=true&card_no=BT25-104",
+    "verified": "2026-09-30"
+  },
+  "EX12-018": {
+    "name": "プラネイトナックル",
+    "colors": [
+      "red"
+    ],
+    "use_cost": 5,
+    "source": "https://digimoncard.com/cards/?search=true&card_no=EX12-018",
+    "verified": "2026-09-30"
+  },
+  "EX12-033": {
+    "name": "クリスタルフリーザー",
+    "colors": [
+      "blue"
+    ],
+    "use_cost": 5,
+    "source": "https://digimoncard.com/cards/?search=true&card_no=EX12-033",
+    "verified": "2026-09-30"
+  },
+  "EX12-052": {
+    "name": "トラスゲイン",
+    "colors": [
+      "green"
+    ],
+    "use_cost": 5,
+    "source": "https://digimoncard.com/cards/?search=true&card_no=EX12-052",
+    "verified": "2026-09-30"
+  },
+  "BT26-031": {
+    "name": "豪ノ斬・叢時雨",
+    "colors": [
+      "yellow"
+    ],
+    "use_cost": 4,
+    "source": "https://digimoncard.com/cards/?category=503040&search=true",
+    "verified": "2026-10-14"
+  },
+  "BT26-032": {
+    "name": "ファミス",
+    "colors": [
+      "green"
+    ],
+    "use_cost": 5,
+    "source": "https://digimoncard.com/cards/?category=503040&search=true",
+    "verified": "2026-10-14"
+  },
+  "BT26-033": {
+    "name": "ワイドプラズメント",
+    "colors": [
+      "yellow",
+      "red"
+    ],
+    "use_cost": 2,
+    "source": "https://digimoncard.com/cards/?category=503040&search=true",
+    "verified": "2026-10-14"
+  },
+  "BT26-050": {
+    "name": "アギシャンレーヴル",
+    "colors": [
+      "green"
+    ],
+    "use_cost": 6,
+    "source": "https://digimoncard.com/cards/?category=503040&search=true",
+    "verified": "2026-10-14"
+  },
+  "BT26-056": {
+    "name": "インフェルノディバイド",
+    "colors": [
+      "black"
+    ],
+    "use_cost": 3,
+    "source": "https://digimoncard.com/cards/?category=503040&search=true",
+    "verified": "2026-10-15"
+  },
+  "BT26-057": {
+    "name": "ペネトレイトブロウ",
+    "colors": [
+      "black"
+    ],
+    "use_cost": 4,
+    "source": "https://digimoncard.com/cards/?category=503040&search=true",
+    "verified": "2026-10-15"
+  },
+  "BT26-075": {
+    "name": "デスペアブラスト",
+    "colors": [
+      "purple"
+    ],
+    "use_cost": 4,
+    "source": "https://digimoncard.com/cards/?category=503040&search=true",
+    "verified": "2026-10-15"
+  },
+  "BT26-080": {
+    "name": "リバース・オブ・ザ・デッド",
+    "colors": [
+      "purple"
+    ],
+    "use_cost": 5,
+    "source": "https://digimoncard.com/cards/?category=503040&search=true",
+    "verified": "2026-10-15"
+  },
+  "EX13-065": {
+    "name": "ディバインピース（覚醒）",
+    "colors": [
+      "white"
+    ],
+    "use_cost": 5,
+    "source": "https://digimoncard.com/cards/?card_no=EX13-065&search=true",
+    "verified": "2026-10-16"
+  },
+  "EX13-066": {
+    "name": "ミッキーバレット（覚醒）",
+    "colors": [
+      "white"
+    ],
+    "use_cost": 5,
+    "source": "https://digimoncard.com/cards/?card_no=EX13-066&search=true",
+    "verified": "2026-10-16"
+  }
+}

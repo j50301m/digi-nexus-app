@@ -1,0 +1,264 @@
+{
+  "decks": [
+    {
+      "canonical_v5": "DCGUTsdAJydAUEDAZydAU8DAgMBAwEDAQMBAQEDAQMBAQEBAQMBAwEDAQEBAQFTdGFydGVyIERlY2ssIEdhaWEgUmVkIFtTVC0xXQ",
+      "code": "DCGETsdnJ0BQQMBnJ0BTwMCAwEDAQMBAwEBAQMBAwEBAQEBAwEDAQMBAQEBAVN0YXJ0ZXIgRGVjaywgR2FpYSBSZWQgW1NULTFd",
+      "decoded": {
+        "deck": [
+          {
+            "count": 4,
+            "number": "ST1-02"
+          },
+          {
+            "count": 4,
+            "number": "ST1-03"
+          },
+          {
+            "count": 4,
+            "number": "ST1-04"
+          },
+          {
+            "count": 4,
+            "number": "ST1-05"
+          },
+          {
+            "count": 4,
+            "number": "ST1-06"
+          },
+          {
+            "count": 2,
+            "number": "ST1-07"
+          },
+          {
+            "count": 4,
+            "number": "ST1-08"
+          },
+          {
+            "count": 4,
+            "number": "ST1-09"
+          },
+          {
+            "count": 2,
+            "number": "ST1-10"
+          },
+          {
+            "count": 2,
+            "number": "ST1-11"
+          },
+          {
+            "count": 4,
+            "number": "ST1-12"
+          },
+          {
+            "count": 4,
+            "number": "ST1-13"
+          },
+          {
+            "count": 4,
+            "number": "ST1-14"
+          },
+          {
+            "count": 2,
+            "number": "ST1-15"
+          },
+          {
+            "count": 2,
+            "number": "ST1-16"
+          }
+        ],
+        "digi-eggs": [
+          {
+            "count": 4,
+            "number": "ST1-01"
+          }
+        ],
+        "language": "ja",
+        "name": "Starter Deck, Gaia Red [ST-1]"
+      }
+    },
+    {
+      "canonical_v5": "DCGUsC_h4udAoEDAZydAUEAAYudAYQACQMKAQEBMQSLnQKBAxABi50DhQMIAwUCAwECAwGLnQOBAhgEnJ0BRgMCAwECAwABAiABCUJBQ0stMDAxX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fXw",
+      "code": "DCGUsC_h4udAoEDAZydAUEAAYudAYQACQMKAQEBMQSLnQKBAxABi50DhQMIAwUCAwECAwGLnQOBAhgEnJ0BRgMCAwECAwABAiABCUJBQ0stMDAxX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fX19fXw",
+      "decoded": {
+        "deck": [
+          {
+            "count": 1,
+            "number": "BT1-009"
+          },
+          {
+            "count": 4,
+            "number": "BT1-019"
+          },
+          {
+            "count": 2,
+            "number": "BT1-020"
+          },
+          {
+            "count": 2,
+            "number": "BT1-085",
+            "parallel-id": 1
+          },
+          {
+            "count": 4,
+            "number": "BT2-016"
+          },
+          {
+            "count": 4,
+            "number": "BT3-008"
+          },
+          {
+            "count": 4,
+            "number": "BT3-013"
+          },
+          {
+            "count": 3,
+            "number": "BT3-016"
+          },
+          {
+            "count": 2,
+            "number": "BT3-018"
+          },
+          {
+            "count": 4,
+            "number": "BT3-019"
+          }
+        ],
+        "digi-eggs": [
+          {
+            "count": 4,
+            "number": "BT2-001"
+          },
+          {
+            "count": 1,
+            "number": "ST1-01"
+          }
+        ],
+        "icon": "BACK-001",
+        "language": "zh-Hans",
+        "name": "_______________________________________________________",
+        "sideboard": [
+          {
+            "count": 3,
+            "number": "BT3-072"
+          },
+          {
+            "count": 4,
+            "number": "ST1-02"
+          },
+          {
+            "count": 4,
+            "number": "ST1-03"
+          },
+          {
+            "count": 3,
+            "number": "ST1-06"
+          },
+          {
+            "count": 1,
+            "number": "ST1-07"
+          },
+          {
+            "count": 3,
+            "number": "ST1-07",
+            "parallel-id": 1
+          },
+          {
+            "count": 2,
+            "number": "ST1-16"
+          }
+        ]
+      }
+    },
+    {
+      "canonical_v5": "DCGUH8GAJydAUEDAUxlZ2FjeQ",
+      "code": "DCGAPoGU1QxIEHBTGVnYWN5",
+      "decoded": {
+        "deck": [
+          {
+            "count": 4,
+            "number": "ST1-01"
+          }
+        ],
+        "digi-eggs": [],
+        "language": "ja",
+        "name": "Legacy"
+      }
+    },
+    {
+      "canonical_v5": "DCGUH8GAJydAUEDAUxlZ2FjeQ",
+      "code": "DCGIH8GAJydAUEDAUxlZ2FjeQ",
+      "decoded": {
+        "deck": [
+          {
+            "count": 4,
+            "number": "ST1-01"
+          }
+        ],
+        "digi-eggs": [],
+        "language": "ja",
+        "name": "Legacy"
+      }
+    },
+    {
+      "canonical_v5": "DCGUH8GAJydAUEDAUxlZ2FjeQ",
+      "code": "DCGMH8GAJydAUEDAUxlZ2FjeQ",
+      "decoded": {
+        "deck": [
+          {
+            "count": 4,
+            "number": "ST1-01"
+          }
+        ],
+        "digi-eggs": [],
+        "language": "ja",
+        "name": "Legacy"
+      }
+    },
+    {
+      "canonical_v5": "DCGUH8GAJydAUEDAUxlZ2FjeQ",
+      "code": "DCGQH8GAJydAUEDAUxlZ2FjeQ",
+      "decoded": {
+        "deck": [
+          {
+            "count": 4,
+            "number": "ST1-01"
+          }
+        ],
+        "digi-eggs": [],
+        "language": "ja",
+        "name": "Legacy"
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "code": "XYZabc",
+      "error": "deck code must start with 'DCG'"
+    },
+    {
+      "code": "DCGA",
+      "error": "invalid base64"
+    },
+    {
+      "code": "DCGAA==",
+      "error": "invalid base64"
+    },
+    {
+      "code": "DCG++//",
+      "error": "invalid base64"
+    },
+    {
+      "code": "DCGETsdnJ0BQQMBnJ0BTwMCAwEDAQMBAwEBAQMBAwEBAQEBAwEDAQMBAQEBAVN0YXJ0ZXIgRGVjaywgR2FpYSBSZWQgW1NULTFd=",
+      "error": "invalid base64"
+    },
+    {
+      "code": "DCGETsdnJ0BQQMBnJ0BTwMCAwEDAQMBAwEBAQMBAwEBAQEBAwEDAQMBAQEBAVN0YXJ0ZXIgRGVjaywgR2FpYSBSZWQgW1NULTFd\n",
+      "error": "invalid base64"
+    },
+    {
+      "code": "DCGETodnJ0BQQMBnJ0BTwMCAwEDAQMBAwEBAQMBAwEBAQEBAwEDAQMBAQEBAVN0YXJ0ZXIgRGVjaywgR2FpYSBSZWQgW1NULTFd",
+      "error": "checksum mismatch"
+    }
+  ],
+  "sha256_abc": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+}

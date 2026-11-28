@@ -1,0 +1,9 @@
+# Link with lld. engine-core is ONE crate holding 3,973 card files (they reach it through
+# cards/mod.rs's `include!`, which is what lets a new card be a new file and nothing else), so
+# every build links one enormous object set on a 4-core box. The default GNU ld does that
+# single-threaded; lld is the cheapest cut available and changes no output the gate inspects.
+#
+# If a machine has no `ld.lld`, cc fails with "cannot find -fuse-ld=lld" — install lld, or
+# comment this block out. It is a speed setting, never a correctness one.
+[target.x86_64-unknown-linux-gnu]
+rustflags = ["-C", "link-arg=-fuse-ld=lld"]

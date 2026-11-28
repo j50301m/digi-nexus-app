@@ -1,0 +1,152 @@
+/* Deck Builder: top-bar select, legality bar/pill, stacked card tiles, add-cards
+   results, import/export code panel, delete-confirm dialog. Ported from web-design/ver2
+   (Deck Builder.html); raw hex → semantic tokens. Dynamic values (pile peek offset, colour-bar
+   segment width) arrive as runtime CSS vars consumed by these classes — never inline visuals.
+   @apply only Tailwind/token utilities here; custom classes (.btn/.panel) compose in markup. */
+
+@layer components {
+  @keyframes deck-conf-in {
+    from {
+      opacity: 0;
+      transform: translateY(8px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* ===== top bar ===== */
+  /* Styled native <select> — token surface/border + accent chevron. A data-URI SVG can't read a
+     CSS var, so the chevron stroke is the literal --accent value, paired per theme below (dark =
+     #22d3ee, light = #0891b2) so it stays on-token visually in both themes. */
+  .deck-select {
+    @apply cursor-pointer appearance-none rounded-md border border-border-strong bg-surface py-2 pl-3 pr-9 text-sm font-bold text-fg;
+    @apply outline-none transition-colors hover:border-accent focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'><path d='M2 4l4 4 4-4' fill='none' stroke='%2322d3ee' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+  }
+  [data-theme="light"] .deck-select {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'><path d='M2 4l4 4 4-4' fill='none' stroke='%230891b2' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  }
+
+  /* ===== deck name ===== */
+  /* Big underline-style title input; underline lights to accent on focus. */
+  .deck-name {
+    @apply w-full border-0 border-b-2 border-border-strong bg-transparent px-0.5 pb-2.5 pt-1.5 text-2xl font-extrabold text-fg;
+    @apply outline-none transition-colors placeholder:text-fg-subtle focus:border-accent;
+  }
+
+  /* ===== legality bar ===== */
+  .legal-pill {
+    @apply ml-auto rounded-full px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest;
+  }
+  .legal-pill--ok {
+    @apply bg-accent-2 text-bg;
+  }
+  .legal-pill--build {
+    @apply border border-border-strong bg-surface-raised text-fg-muted;
+  }
+
+  /* ===== deck zone colour-distribution bar ===== */
+  /* Track holds `<i>` segments; each segment width arrives as the --seg runtime var. */
+  .colorbar-track {
+    @apply flex h-[7px] w-24 overflow-hidden rounded-full bg-surface-raised;
+  }
+  .colorbar-track > i {
+    width: var(--seg, 0%);
+  }
+
+  /* ===== card tile (stacked pile) ===== */
+  /* `.deck-tile` is the pile root; the hover scrim of +/- buttons reveals on hover/focus.
+     The peek offset (how far back copies poke up) arrives as the --peek runtime var. */
+  .deck-tile__pile {
+    @apply relative;
+    padding-top: var(--peek, 0px);
+  }
+  .deck-tile__peek {
+    @apply absolute inset-x-0 overflow-hidden rounded-md border border-border-strong bg-surface-raised;
+    aspect-ratio: 5 / 7;
+    top: var(--peek-top, 0px);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.45);
+  }
+  .deck-tile__peek img {
+    @apply h-full w-full object-cover;
+    filter: brightness(0.7);
+  }
+  .deck-tile__front {
+    @apply relative overflow-hidden rounded-md border border-border-strong bg-surface;
+    aspect-ratio: 5 / 7;
+    z-index: 3;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+  }
+  .deck-tile__front img,
+  .deck-tile__peek-art {
+    @apply h-full w-full object-cover;
+  }
+  .deck-tile__ph {
+    @apply grid h-full place-items-center px-1.5 text-center text-[10px] text-fg-muted;
+  }
+  .deck-tile__scrim {
+    @apply absolute inset-0 flex items-end justify-center pb-1.5 opacity-0 transition-opacity;
+    z-index: 4;
+  }
+  .deck-tile:hover .deck-tile__scrim,
+  .deck-tile:focus-within .deck-tile__scrim {
+    @apply opacity-100;
+  }
+  .deck-tile__btn {
+    @apply grid h-7 w-7 place-items-center rounded-full text-base font-extrabold;
+    @apply bg-bg/85 text-fg transition-colors hover:bg-accent hover:text-bg;
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+  }
+  .deck-tile__meta {
+    @apply mt-1.5 flex items-center justify-center gap-1.5;
+  }
+  .deck-tile__dot {
+    @apply h-[7px] w-[7px] flex-none rounded-full;
+  }
+  .deck-tile__count {
+    @apply font-mono text-xs font-extrabold tabular-nums text-fg;
+  }
+
+  /* ===== add / search results ===== */
+  /* Bare card art with a `+` corner badge that reveals + turns accent on hover/focus. */
+  .add-result {
+    @apply relative block w-full overflow-hidden rounded-md border border-border bg-surface;
+    aspect-ratio: 5 / 7;
+    @apply cursor-pointer transition-colors hover:border-accent;
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+  }
+  .add-result img {
+    @apply h-full w-full object-cover;
+  }
+  .add-result__ph {
+    @apply grid h-full place-items-center px-1 text-center text-[9px] text-fg-muted;
+  }
+  .add-result__badge {
+    @apply absolute right-1 top-1 grid h-5 w-5 place-items-center rounded-full text-sm font-extrabold opacity-0 transition;
+    @apply bg-bg/80 text-fg;
+  }
+  .add-result:hover .add-result__badge,
+  .add-result:focus-visible .add-result__badge {
+    @apply bg-accent text-bg opacity-100;
+  }
+
+  /* (Filter panel moved to the shared `<FilterPanel>` + `.filter-panel__body` in index.css —
+     Search and the Deck add-cards panel now render one component, no duplicated facet box.) */
+
+  /* ===== delete-confirm dialog ===== */
+  .deck-confirm-scrim {
+    @apply fixed inset-0 z-[80] flex items-center justify-center bg-bg/70 p-4;
+    backdrop-filter: blur(3px);
+  }
+  .deck-confirm {
+    @apply w-full max-w-sm rounded-xl border border-danger bg-surface p-5;
+    box-shadow:
+      0 30px 80px -20px rgba(0, 0, 0, 0.8),
+      0 0 40px -10px var(--danger);
+    animation: deck-conf-in 0.22s ease;
+  }
+}

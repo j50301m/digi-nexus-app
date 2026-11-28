@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement to DigiNexus.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the idea in the language that is clearest for you.
+        Search existing Issues first and remove private information before submitting.
+        Use the private reporting route in SECURITY.md for a possible vulnerability.
+  - type: textarea
+    id: need
+    attributes:
+      label: What problem would this solve?
+      description: Describe the situation where this would help.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+      description: Describe the improvement you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context, if useful

@@ -1,0 +1,455 @@
+{
+  "overrides": [
+    {
+      "card_number": "BT10-086",
+      "field": "level",
+      "value": 7,
+      "site_value": 6,
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/cards/?card_no=BT10-086&search=true",
+      "why": "The printed card is Lv.7; the unmarked English page says Lv.6. Its errata changes the X Antibody condition, not the level."
+    },
+    {
+      "card_number": "BT10-112",
+      "field": "level",
+      "value": 7,
+      "site_value": 6,
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/cards/?card_no=BT10-112&search=true",
+      "why": "The printed card is Lv.7; the unmarked English page says Lv.6. The Lv.6 in its evolution requirement is not its own level."
+    },
+    {
+      "card_number": "BT10-111",
+      "field": "level",
+      "value": 4,
+      "site_value": 3,
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/BT10-111.png",
+      "why": "The printed name row is Lv.4. The English page puts the Lv.3 evolution-source requirement in the card-level field."
+    },
+    {
+      "card_number": "EX2-044",
+      "field": "digivolve_requirements",
+      "value": [
+        {
+          "colors": [
+            "purple"
+          ],
+          "level": 5,
+          "cost": 3
+        }
+      ],
+      "site_value": [
+        {
+          "colors": [
+            "purple"
+          ],
+          "level": 5,
+          "cost": 4
+        }
+      ],
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/EX2-044.png",
+      "why": "The printed evolution requirement is purple Lv.5 for 3; the unmarked English page incorrectly lists cost 4."
+    },
+    {
+      "card_number": "EX3-038",
+      "field": "dp",
+      "value": 2000,
+      "site_value": 1000,
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/EX3-038.png",
+      "why": "The printed card has DP 2000; the unmarked English page incorrectly lists 1000."
+    },
+    {
+      "card_number": "LM-027",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-027.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "LM-028",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-028.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "LM-029",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-029.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "LM-030",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-030.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "LM-031",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-031.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "LM-032",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-032.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "LM-033",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-033.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "LM-034",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-034.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "LM-035",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-035.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "LM-036",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-036.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "LM-037",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-037.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "LM-038",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "digimon",
+      "ruled": "2026-08-21",
+      "source": "https://world.digimoncard.com/images/cardlist/card/LM-038.png",
+      "why": "The printed card is an Option with a use cost, Main effect and security effect; the unmarked English page incorrectly types it as Digimon."
+    },
+    {
+      "card_number": "P-059",
+      "field": "dp",
+      "value": 3000,
+      "site_value": 12000,
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/P-059.png",
+      "why": "The printed card has DP 3000; the unmarked English page incorrectly lists 12000."
+    },
+    {
+      "card_number": "P-060",
+      "field": "dp",
+      "value": 3000,
+      "site_value": 11000,
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/P-060.png",
+      "why": "The printed card has DP 3000; the unmarked English page incorrectly lists 11000. Its inherited-effect name errata does not change DP."
+    },
+    {
+      "card_number": "P-061",
+      "field": "dp",
+      "value": 3000,
+      "site_value": 12000,
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/P-061.png",
+      "why": "The printed card has DP 3000; the unmarked English page incorrectly lists 12000."
+    },
+    {
+      "card_number": "P-066",
+      "field": "play_cost",
+      "value": 3,
+      "site_value": 4,
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/P-066.png",
+      "why": "The printed play cost is 3; the unmarked English page incorrectly lists 4."
+    },
+    {
+      "card_number": "P-067",
+      "field": "play_cost",
+      "value": 3,
+      "site_value": 4,
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/P-067.png",
+      "why": "The printed play cost is 3; the unmarked English page incorrectly lists 4."
+    },
+    {
+      "card_number": "P-068",
+      "field": "play_cost",
+      "value": 3,
+      "site_value": 4,
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/P-068.png",
+      "why": "The printed play cost is 3; the unmarked English page incorrectly lists 4."
+    },
+    {
+      "card_number": "P-069",
+      "field": "play_cost",
+      "value": 3,
+      "site_value": 4,
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/P-069.png",
+      "why": "The printed play cost is 3; the unmarked English page incorrectly lists 4."
+    },
+    {
+      "card_number": "P-070",
+      "field": "play_cost",
+      "value": 3,
+      "site_value": 4,
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/P-070.png",
+      "why": "The printed play cost is 3; the unmarked English page incorrectly lists 4."
+    },
+    {
+      "card_number": "P-071",
+      "field": "play_cost",
+      "value": 3,
+      "site_value": 4,
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/P-071.png",
+      "why": "The printed play cost is 3; the unmarked English page incorrectly lists 4. Its security-effect errata does not change the play cost."
+    },
+    {
+      "card_number": "P-097",
+      "field": "colors",
+      "value": [
+        "red"
+      ],
+      "site_value": [
+        "red",
+        "black"
+      ],
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/P-097.png",
+      "why": "The printed card is mono-red; the English page incorrectly adds black from its second evolution requirement. Requirement colors do not define card colors."
+    },
+    {
+      "card_number": "BT8-099",
+      "field": "colors",
+      "value": [
+        "blue",
+        "green"
+      ],
+      "site_value": [
+        "blue",
+        "red"
+      ],
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/BT8-099.png",
+      "why": "The printed card is blue/green; the unmarked English page incorrectly lists blue/red."
+    },
+    {
+      "card_number": "BT12-057",
+      "field": "digi_types",
+      "language": "en",
+      "parallel_ids": [2, 3],
+      "value": ["Unknown"],
+      "site_value": ["Unidentified"],
+      "ruled": "2026-08-22",
+      "source": "https://world.digimoncard.com/images/cardlist/card/BT12-057.png",
+      "why": "English P2/P3 misprint the type as Unidentified. Correct those printings to Unknown; leave the correct base/P1 and other languages unchanged."
+    },
+    {
+      "card_number": "BT18-086",
+      "field": "dp",
+      "value": 0,
+      "site_value": null,
+      "ruled": "2026-09-23",
+      "source": "https://digimoncard.com/images/cardlist/card/BT18-086.png",
+      "why": "The printed card has DP 0; the unmarked English page omits DP. Zero is distinct from having no DP (Q6242)."
+    },
+    {
+      "card_number": "BT9-109",
+      "field": "inherited_effect",
+      "language": "zh-Hant",
+      "parallel_ids": [
+        0,
+        2
+      ],
+      "value": "【雙方回合】無法使用效果廢除此數碼寶貝的進化元的「X抗體」。【攻擊時】此數碼寶貝，可以耗費消耗值進化為手牌中1張擁有「X抗體」特徵的數碼寶貝卡。",
+      "site_value": "【雙方回合】無法使用效果廢除此數碼寶貝的進化元的「X抗體」。【攻擊時】此數碼寶貝，可以耗費消耗值進化為手牌中1張擁有「X抗體」特徵的數碼寶貝卡。 【雙方回合】無法使用效果廢除此數碼寶貝的進化元的「X抗體」。【攻擊時】此數碼寶貝，可以耗費消耗值進化為手牌中1張擁有「X抗體」特徵的數碼寶貝卡。",
+      "ruled": "2026-09-30",
+      "source": "https://hk.digimoncard.com/cardlist/?search=true&card_no=BT9-109",
+      "why": "Traditional-Chinese prints 0 and 2 duplicate the inherited-effect paragraph. Keep one copy of both clauses; leave prints 1 and 3 unchanged."
+    },
+    {
+      "card_number": "BT9-109",
+      "field": "security_effect",
+      "language": "en",
+      "parallel_ids": [
+        0
+      ],
+      "value": null,
+      "site_value": "[All Turns] Effects can't trash [X Antibody] in this Digimon's digivolution cards.[When Attacking] This Digimon can digivolve into a Digimon card with [X Antibody] in its traits in your hand for its digivolution cost.",
+      "ruled": "2026-09-30",
+      "source": "https://world.digimoncard.com/cards/?search=true&card_no=BT9-109",
+      "why": "English print 0 copies the inherited effect into Security Effect. Remove that false column; retain the actual security clause already in Effect and leave other printings unchanged."
+    },
+    {
+      "card_number": "BT25-061",
+      "field": "inherited_effect",
+      "language": "zh-Hant",
+      "parallel_ids": [
+        0,
+        1
+      ],
+      "value": "DP+2000〈連線〉特徴「APP獸」:消耗值1（從手牌/戰鬥區，將這張卡片以橫向插入戰鬥區指定的數碼寶貝）\n【連線時】在對方回合結束前，對方1隻數碼寶貝無法為活動狀態。",
+      "site_value": "DP+2000〈連線〉特徴「APP獸」:消耗值1（從手牌/戰鬥區，將這張卡片以橫向插入戰鬥區指定的數碼【連線時】在對方回合結束前，對方1隻數碼寶貝無法為活動狀態。寶貝）",
+      "ruled": "2026-09-30",
+      "source": "https://hk.digimoncard.com/images/cardlist/card/BT25-061.png",
+      "why": "Traditional-Chinese prints 0 and 1 insert When Linking inside the Link reminder. The printed card closes the reminder first; reorder only this misplaced text before field normalization."
+    },
+    {
+      "card_number": "P-058",
+      "field": "dp",
+      "value": 4000,
+      "site_value": 7000,
+      "ruled": "2026-10-05",
+      "source": "https://digimoncard.com/cards/?search=true&free=P-058",
+      "why": "The official card and Japanese list show DP 4000; the unmarked English page incorrectly lists 7000."
+    },
+    {
+      "card_number": "LM-006",
+      "field": "colors",
+      "value": [
+        "blue",
+        "purple"
+      ],
+      "site_value": [
+        "blue"
+      ],
+      "ruled": "2026-10-04",
+      "source": "https://digimoncard.com/cards/?search=true&free=LM-006",
+      "why": "The official Japanese popup shows blue/purple; the unmarked English page omits purple."
+    },
+    {
+      "card_number": "P-016",
+      "field": "digi_types",
+      "language": "en",
+      "parallel_ids": [
+        2
+      ],
+      "value": [
+        "Unidentified"
+      ],
+      "site_value": [
+        "Unknown"
+      ],
+      "ruled": "2026-10-24",
+      "source": "https://digimoncard.com/cards/?search=true&card_no=P-016",
+      "why": "The Japanese card lists attribute Unknown and type Unidentified. English P2 swaps them; correct only its type, leaving the base card and other printings unchanged."
+    },
+    {
+      "card_number": "BT26-097",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "tamer",
+      "ruled": "2026-10-24",
+      "source": "https://digimoncard.com/cards/?search=true&card_no=BT26-097",
+      "why": "The Japanese card list identifies this as an Option; the English unmarked page incorrectly labels it Tamer."
+    },
+    {
+      "card_number": "BT26-098",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "tamer",
+      "ruled": "2026-10-24",
+      "source": "https://digimoncard.com/cards/?search=true&card_no=BT26-098",
+      "why": "The Japanese card list identifies this as an Option; the English unmarked page incorrectly labels it Tamer."
+    },
+    {
+      "card_number": "BT26-099",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "tamer",
+      "ruled": "2026-10-24",
+      "source": "https://digimoncard.com/cards/?search=true&card_no=BT26-099",
+      "why": "The Japanese card list identifies this as an Option; the English unmarked page incorrectly labels it Tamer."
+    },
+    {
+      "card_number": "BT26-100",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "tamer",
+      "ruled": "2026-10-24",
+      "source": "https://digimoncard.com/cards/?search=true&card_no=BT26-100",
+      "why": "The Japanese card list identifies this as an Option; the English unmarked page incorrectly labels it Tamer."
+    },
+    {
+      "card_number": "BT26-101",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "tamer",
+      "ruled": "2026-10-24",
+      "source": "https://digimoncard.com/cards/?search=true&card_no=BT26-101",
+      "why": "The Japanese card list identifies this as an Option; the English unmarked page incorrectly labels it Tamer."
+    },
+    {
+      "card_number": "BT26-102",
+      "field": "card_type",
+      "value": "option",
+      "site_value": "tamer",
+      "ruled": "2026-10-24",
+      "source": "https://digimoncard.com/cards/?search=true&card_no=BT26-102",
+      "why": "The Japanese card list identifies this as an Option; the English unmarked page incorrectly labels it Tamer."
+    },
+    {
+      "card_number": "P-009",
+      "field": "digi_types",
+      "language": "zh-Hans",
+      "parallel_ids": [
+        0
+      ],
+      "value": [
+        "爬虫类型"
+      ],
+      "site_value": [
+        "哺乳类型"
+      ],
+      "ruled": "2026-10-24",
+      "source": "https://dtcgweb-api.digimoncard.cn/gamecard/gamecardmanager/weblist?page=1&limit=100&model=P-009",
+      "why": "The API-linked Chinese card image prints 爬虫类型, agreeing with Japanese and English Reptile. Correct the mislabeled type only on the verified Chinese base printing."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[package]
+name = "api"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+reqwest.workspace = true
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12"] }
+webpki-roots = "1.0.10"
+redis.workspace = true
+sha2 = "0.10"
+auth.workspace = true
+config.workspace = true
+repo.workspace = true
+search.workspace = true
+entity.workspace = true
+domain.workspace = true
+deck-codec.workspace = true
+restriction.workspace = true
+engine-core.workspace = true
+live-match.workspace = true
+match-ai.workspace = true
+sea-orm.workspace = true
+async-trait.workspace = true
+axum.workspace = true
+tower-http.workspace = true
+tokio.workspace = true
+futures-util.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+base64.workspace = true
+chrono.workspace = true
+lettre = { version = "0.11", default-features = false, features = ["builder", "smtp-transport", "tokio1", "tokio1-rustls-tls"] }
+uuid.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+opentelemetry.workspace = true
+opentelemetry_sdk.workspace = true
+opentelemetry-otlp.workspace = true
+opentelemetry-appender-tracing.workspace = true
+tracing-opentelemetry.workspace = true
+
+[dev-dependencies]
+tokio-tungstenite = "0.29"
+tower = { version = "0.5", features = ["util"] }
+# The abandoned-step fixtures: a hotseat fault reply can only be assembled from a real fault.
+live-match = { workspace = true, features = ["test-fixtures"] }
+
+# Real OTLP collector controls; reuse the exporter's existing protocol/runtime crates.
+opentelemetry-proto = { version = "0.33.1", default-features = false, features = ["gen-tonic", "trace", "metrics", "logs"] }
+tonic = { version = "0.14", default-features = false, features = ["transport", "codegen", "router"] }
+tokio-stream = { version = "0.1", features = ["net"] }
+prost = "0.14"

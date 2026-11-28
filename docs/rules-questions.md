@@ -1,0 +1,62 @@
+# Rules questions, provisional interpretations and differences to verify
+
+This page distinguishes genuinely unresolved questions from adopted policies lacking complete direct precedents. A completed spec, implemented code or passing synthetic test does not change official evidence quality. Update the relevant [topic manual](rulings/README.md) when direct evidence appears instead of creating dated research files. Not finding an answer does not prove none will ever exist.
+
+## Documentation/code differences needing clarification
+
+### BT14-030 return-cost level sampling (deferred)
+
+The 2026-09-14 record and pre-merge rules questions retained sampling when selecting the cost. A narrow investigation only **recommended** sampling after Would and immediately before departure, explicitly without approving it for the owner. Yet commit `faa2e33e6` on 2026-10-03 changed current code to `paid.applied().departed_card(target).level()`. [Applied](../crates/engine-core/src/internals/card_def/applied.rs) describes an immediate pre-departure snapshot; [return_battle_card](../crates/engine-core/src/internals/sim/ops.rs) captures it after prepare/checkpoint. [BT14-030](../crates/engine-core/src/cards/BT14/BT14_030.rs)
+
+The two sampling points differ only when a cost window changes effective level while the return still succeeds. No natural real-card counterexample or later explicit authorization for the new sampling has been established. **This is a policy-record/code discrepancy, not a proven real-card bug.** Recording it does not retroactively approve current code or authorize reverting it. Clarify the intent, locate later authorization/direct precedent, then decide whether a separate correction is needed.
+
+Directly settled: [Q2400–2404](https://digimoncard.com/rule/?card_no=BT14-030) permits any level for the friendly cost, payment without an enemy, successful payment after egg/token redirection, and treats missing level differently from zero. [BT19-002 Q3058](https://digimoncard.com/rule/?card_no=BT19-002) and [BT19-027 Q3085](https://digimoncard.com/rule/?card_no=BT19-027) only establish selection after cost reactions; they do not directly settle that sampling point.
+
+## Insufficient direct answers: retain current scope
+
+| Question | Current boundary and unresolved point |
+| --- | --- |
+| Can effect digivolution borrow an alternative route granted by another effect? | Each caller retains explicit `LineScope`; no blanket expansion. Breeding-price analogies in §8-1-2-1 and Q6388/1042/1291 do not directly answer battle-area use. [Evolution](rulings/evolution-and-movement.md) |
+| Was the Lv.3-or-lower De-Digivolve floor removed? | The adopted v4.3 §16-12-4 still contains it while the history says it was removed. Retain the floor for cards with a level; missing level does not stop peeling. A version bump does not authorize removal. [Sources](rules/comprehensive-rules-ja.txt) |
+| Truly simultaneous contradictory non-prohibition continuous effects | No real-card construction on the same recipient or direct winner Q&A is established. Existing chronological ordering follows the rules; static compatibility ordering is not an official ruling. Trigger ordering does not answer it. [Continuous effects](rulings/continuous-and-loops.md) |
+| Can an old pending effect recover if security is shuffled face down and turned face up again in the same sequence? | Retain cancellation; the same entity ID cannot restore it. Q443/4386 and §15-14-5-1 only establish that it cannot activate while still face down. [Zones](rulings/zones-and-visibility.md) |
+| Ordinary pending effects after security is only looked at, returned in place and not shuffled | Retain temporary departure/invalidation lifecycle. No natural counterexample or direct Q&A is established. Current formal full-inspection cards all return with shuffling; the internal nonshuffle exit is test-only. Privately looking at a top card without moving it is separate, as are LM-020/BT10-086's explicit shuffle premises. [Zones](rulings/zones-and-visibility.md) |
+| Recovery versus returning remaining inspected cards after selected cards move | BT13-012/EX3-029/EX5-027 currently return/shuffle once after Recovery. §15-15-3-9-3, Q4176/Q2409 do not directly settle whether this subset should first return in original order and only shuffle at the end. This is distinct from selected cards remaining under inspection until digivolution completes. [Inspection](rulings/zones-and-visibility.md) |
+| A granted “play this card” effect when the top becomes a Tamer | BT3-109/EX4-059 currently require a printed Digimon on top at deletion. Q824/Q3500/Q2760 do not directly answer it. Establish a legal real-card state first; no runtime reproduction or confirmed-bug label yet. |
+| Does BT25-075's global Link count include Links on breeding-area hosts? | Currently battle-area only. The interaction of §4-9-4 (Links outside the area) and §3-4-7-8's breeding reference restriction remains unresolved. [Q6370–6372](https://digimoncard.com/rule/?card_no=BT25-075), Q5685/6473 do not directly answer it. |
+| Does EX5-065 retry a scheduled return after the first attempt is prevented? | Retain the current StartOpponent-through-current-opponent-turn-end flow. [Q3669/3670](https://digimoncard.com/rule/?card_no=EX5-065) do not directly answer; Hudie recurrence or BT16 first-only behavior cannot decide it. |
+| Does rule cleanup below an exposed Option trigger another card's digivolution-card trash effect? | Currently no explicit digivolution-card-trash event. Q1921 establishes cleanup; Q2167 concerns another scenario; Q1037/1305 are adjacent counterexamples, not a complete direct answer. BT9-109 + BT8-084 + BT5-105 + BT2-085 form a real-card construction, but reachability does not prove triggering. [Options](rulings/zones-and-visibility.md) |
+
+Unestablished hypotheses such as mutually exclusive synthetic source immunity on one recipient or generic multiple fixed points do not justify new win/loss rules or limitations. Concrete history-retention cases in Q5202/5013/5026 are directly settled. [Source protection](rulings/protection-and-sources.md), [continuous effects](rulings/continuous-and-loops.md)
+
+## Adopted: recheck when direct official answers appear
+
+These do not await renewed owner approval. Preserve the listed B/A− qualifications; topic manuals retain exact Q&A and limits on extrapolation.
+
+| Adopted interpretation | Qualification/date and entry point |
+| --- | --- |
+| Equal perpetual-loop counts let the turn player legally stop without redeclaring | B, 2026-10-10; §18-3 directly names only the player with fewer repetitions. [Loops](rulings/continuous-and-loops.md) |
+| An actual dependency with no stable result faults while preserving the last legal board, rather than taking a six-round answer or drawing | B project safety contract, 2026-10-10; not a general greatest-fixed-point policy. [Continuous effects](rulings/continuous-and-loops.md) |
+| Before-deck-trash processing fixes the original batch: no replacement draws/retries or revival after cross-zone movement | B synthetic contract, 2026-10-07; not a direct printed-interceptor card precedent. [Deck](rulings/zones-and-visibility.md) |
+| Moving only a top card to hand/security does not invoke whole-Digimon return/leave protection | B, 2026-10-01; general effect immunity and stacked-card protection still apply. [Protection](rulings/protection-and-sources.md) |
+| Reducing original DP is not blocked by DP-reduction-specific immunity; negative modifiers retain duration and resume if immunity ends before expiry | Two B interpretations, 2026-09-24; distinguish general immunity/dormancy rules from the DP-specific analogy. [DP](rulings/protection-and-sources.md) |
+| BT11-042 may decline before looking or take nothing afterward; Recovery requires an actual addition, then shuffle | B, 2026-09-10; Q2077 directly covers only private inspection and adding selected cards. [Inspection](rulings/zones-and-visibility.md) |
+| BT11-093 mixed-level DNA requires each source's before level to equal the after level (ALL) | Provisional B, 2026-09-16; Q2119–2121 do not answer aggregation. The 09-14 instruction “先不要實作” is not current status. [DNA](rulings/evolution-and-movement.md) |
+| An ordinary Tamer ignoring requirements is not subject to a Digimon breeding lock; treat-as mode governs the whole dual-route digivolution | B, 2026-09-21; direct portions of Q2260/2261/2913/6583 do not upgrade the entire combination. [Evolution](rulings/evolution-and-movement.md) |
+| BT10-011 counts separate granted boxes separately; restoring the same box does not refresh it | B, 2026-09-22; Q1943/Q6935/6936 are analogies only. [Usage limits](rulings/identity-and-text.md) |
+| BT16-061 attributes deletion to the complete host; BT8-081 reads the host's effective name immediately before actual trashing | B, owner decision “都照建議” on 2026-09-22; do not infer effect deletion backward from DP 0. [Events](rulings/events-and-pending.md) |
+| ST20/21 free play still permits paying a suspension reduction cost | B, 2026-09-24; EX9-011 directly concerns a discard cost, not these four cards' complete pairings. [Costs](rulings/numbers-and-costs.md) |
+| BT1-021 subtracts 3 again if another end-of-turn occurs in the same turn | A−, same-wording analogy adopted 2026-09-27; Q882 does not directly address this card's repeated timing. [Retained processing](rulings/events-and-pending.md) |
+| Immediately advance the next rules check to stability | A−, 2026-08-20; §17-1-2-1 names a next pass without directly specifying when it starts. [Events](rulings/events-and-pending.md) |
+| Face-down cards do not trigger by color or count by Negamon contents | A−, 2026-08-23; owner visibility is not effect referability. A just-revealed card turned face down is not a direct precedent upgrade. [Face-down cards](rulings/zones-and-visibility.md) |
+| Face-down De-Digivolve and original underneath cards of Tamers treated as Digimon becoming digivolution cards | Current B inference under existing missing-level/dual-identity rules. No direct answer for the specific face/original-under-card classification; documentation does not declare it resolved. [Evolution](rulings/evolution-and-movement.md) |
+| Continuous-effect source types retain the set stamped when applied | Adopted 2026-08-25. Q6275/6276 directly answer the target immunity switch, not later source-type changes. No direct answer for that complete interaction. [Sources](rulings/protection-and-sources.md) |
+| Play-cost extrema read current information; Hades Force main reads printed values on both sides | Extrema originally B+/derived A−, Hades originally B. BT8-105 Q1785 does not directly answer other cards; Hades security is separately an extrema query. [Numbers](rulings/numbers-and-costs.md) |
+| Multi-target De-Digivolve declares each target separately; unpossessed BT17-075/076 wording counts both players; optionality is per unit | Adopted A− application, not universal grammar or a direct Q&A for every grouping. [Evolution](rulings/evolution-and-movement.md), [identity](rulings/identity-and-text.md), [effects](rulings/resolution-and-effects.md) |
+| The same physical card retains usage history when moving between stacks | B, 2026-09-03; do not extrapolate to every cross-zone move or DNA. [Identity](rulings/identity-and-text.md) |
+| Eight DigiXros procedural aliases persist after renaming | The final rename interaction is inferred; classification has positive A/A− support, not an inference from missing Rule markers. [Names](rulings/identity-and-text.md) |
+| EX12-045 only plays cards; Q6810's question template does not expand it to using them | A−, adopted 2026-09-28; official question-template confirmation remains pending. [DUAL](rulings/evolution-and-movement.md) |
+
+## UX coverage still to verify
+
+The earlier intent that players understand why a prerequisite prevented a question is a UX goal. The current rule/event contract says not to invent failure events for costs known unpayable before payment. Neither statement automatically overturns the other. Whether every omitted question needs an extra log, and the actual coverage of each entry point, has not been proven here; no new UI/event is added. Establish real cases before extending the relevant feature, and do not restore the withdrawn right to choose an unpayable cost. [ADR-0007](architecture.md#architecture-decisions)
