@@ -1126,7 +1126,7 @@
     "timelineSummary": "5分ごとに計測あり {{observed}} 件、サービス停止 {{down}} 件、観測なし {{unknown}} 件",
     "lastCheck": "最終外部チェック {{time}}",
     "unavailable": "データなし",
-    "total": "累計訪問者数（推定）",
+    "total": "累計訪問者数",
     "online": "オンライン",
     "human": "対人戦",
     "bot": "BOT 戦",

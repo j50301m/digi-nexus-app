@@ -1126,7 +1126,7 @@
     "timelineSummary": "5-minute intervals, {{observed}} measured, {{down}} unavailable, {{unknown}} unmeasured",
     "lastCheck": "Last external check {{time}}",
     "unavailable": "Unavailable",
-    "total": "Estimated visitors",
+    "total": "Total visitors",
     "online": "Currently online",
     "human": "Human matches",
     "bot": "BOT matches",

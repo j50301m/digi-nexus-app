@@ -1126,7 +1126,7 @@
     "timelineSummary": "每格 5 分钟，{{observed}} 格有负载数据、{{down}} 格暂停服务、{{unknown}} 格无观测",
     "lastCheck": "最近一次外部检查 {{time}}",
     "unavailable": "暂无数据",
-    "total": "累计访客（估算）",
+    "total": "累计访客",
     "online": "当前在线",
     "human": "真人对局",
     "bot": "BOT 对局",

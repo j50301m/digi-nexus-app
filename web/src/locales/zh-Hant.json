@@ -1126,7 +1126,7 @@
     "timelineSummary": "每格 5 分鐘，{{observed}} 格有負載資料、{{down}} 格暫停服務、{{unknown}} 格無觀測",
     "lastCheck": "最近一次外部檢查 {{time}}",
     "unavailable": "暫無資料",
-    "total": "累計訪客（估算）",
+    "total": "累積訪客",
     "online": "目前線上",
     "human": "真人對局",
     "bot": "BOT 對局",
