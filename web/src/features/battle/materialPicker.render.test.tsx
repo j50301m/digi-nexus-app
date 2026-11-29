@@ -6,7 +6,7 @@ import i18n from "../../i18n";
 import type { Decision, MaterialChoice, PlayerSideView, PlayerView } from "../../types";
 import DecisionModal from "./DecisionModal";
 import CardInspector, {type InspectSubject} from "./CardInspector";
-import CardOrderDecision from "./CardOrderDecision";
+import BattleDecision from "./BattleDecision";
 import { SettingsProvider } from "../../hooks/useSettings";
 
 const side = (): PlayerSideView => ({
@@ -53,13 +53,13 @@ it.each(["en", "ja", "zh-Hant", "zh-Hans"])("%s shows each copy once and unlocks
 it.each([null, {battleHoverDetail:false}])("defaults automatic choices on for saved settings %j", saved => {
  if (saved) localStorage.setItem("settings", JSON.stringify(saved));
  else localStorage.removeItem("settings");
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} decision={question(true)}/></SettingsProvider>));
- expect(JSON.parse(localStorage.getItem("settings")!)).toMatchObject({autoCardOrder:true,autoDeDigivolve:true});
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} decision={question(true)}/></SettingsProvider>));
+ expect(JSON.parse(localStorage.getItem("settings")!)).toMatchObject({autoCardOrder:true,autoDeDigivolve:true,autoMinimumCost:true,autoSkipIneffective:true});
  expect(answer).toHaveBeenCalledExactlyOnceWith({Indices:[0,1]});
 });
 it("disabling automatic order allows a manual order prefix to be undone", () => {
  localStorage.setItem("settings", JSON.stringify({autoCardOrder:false}));
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} decision={question(true)}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} decision={question(true)}/></SettingsProvider>));
  expect(answer).not.toHaveBeenCalled(); click(1); click(0);
  expect(tiles()[1].getAttribute("aria-label")).toContain(i18n.t("play.decision.materialOrderPosition", {n:1}));
  expect(tiles()[1].querySelector(".opt-check")?.textContent).toBe("✓ 1");
@@ -70,16 +70,16 @@ it("disabling automatic order allows a manual order prefix to be undone", () => 
 it("saved automatic ordering submits one legal recorded answer, without a modal", () => {
  localStorage.setItem("settings", JSON.stringify({autoCardOrder:true}));
  const decision = question(true);
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} decision={decision}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} decision={decision}/></SettingsProvider>));
  expect(answer).toHaveBeenCalledExactlyOnceWith({Indices:[0,1]});
  expect(tiles()).toHaveLength(0);
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} decision={decision}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} decision={decision}/></SettingsProvider>));
  expect(answer).toHaveBeenCalledTimes(1);
 });
 
 it("source review holds automatic ordering and explains missing text inside the modal", () => {
  localStorage.setItem("settings", JSON.stringify({autoCardOrder:true}));
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} textReviewRequired decision={question(true)}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} textReviewRequired decision={question(true)}/></SettingsProvider>));
  expect(answer).not.toHaveBeenCalled();
  expect(host.querySelector('[role="dialog"] [role="alert"]')?.textContent).toContain(i18n.t("play.cardTextReviewRequired"));
  expect(tiles()).toHaveLength(2);
@@ -88,9 +88,9 @@ it("source review holds automatic ordering and explains missing text inside the 
 it("a failed automatic submission returns a usable manual decision", () => {
  localStorage.setItem("settings", JSON.stringify({autoCardOrder:true}));
  const decision = question(true);
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} decision={decision}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} decision={decision}/></SettingsProvider>));
  expect(answer).toHaveBeenCalledTimes(1);
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} automatic={false} decision={decision}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} automatic={false} decision={decision}/></SettingsProvider>));
  click(0); click(1); flushSync(() => confirm().click());
  expect(answer).toHaveBeenLastCalledWith({Indices:[0,1]});
 });
@@ -187,26 +187,26 @@ const deDigivolve = (): Decision => ({chooser:0, prompt:{source:"BT2-066",timing
  kind:{ChooseNumber:{min:1,max:3,sense:"AgainstOpponent"}}});
 it("disabling automatic De-Digivolve restores manual selection", () => {
  localStorage.setItem("settings", JSON.stringify({autoDeDigivolve:false}));
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} decision={deDigivolve()}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} decision={deDigivolve()}/></SettingsProvider>));
  expect(answer).not.toHaveBeenCalled();
  expect(host.querySelector('[role="dialog"]')).not.toBeNull();
 });
 it("default automatic De-Digivolve waits for presentation and submits the legal maximum once", () => {
  localStorage.setItem("settings", JSON.stringify({autoCardOrder:false}));
  const decision=deDigivolve();
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} resolving decision={decision}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} resolving decision={decision}/></SettingsProvider>));
  expect(answer).not.toHaveBeenCalled();
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} decision={decision}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} decision={decision}/></SettingsProvider>));
  expect(answer).toHaveBeenCalledExactlyOnceWith({Number:3});
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} decision={decision}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} decision={decision}/></SettingsProvider>));
  expect(answer).toHaveBeenCalledTimes(1);
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} decision={decision} automatic={false}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} decision={decision} automatic={false}/></SettingsProvider>));
  expect(host.querySelector('[role="dialog"]')).not.toBeNull();
 });
 it("does not auto-answer unrelated number decisions or expose anonymous cards", () => {
  localStorage.setItem("settings", JSON.stringify({autoDeDigivolve:true,autoCardOrder:false}));
  const decision={...deDigivolve(),prompt:{...deDigivolve().prompt,intent:"Choose" as const}};
- flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} decision={decision}/></SettingsProvider>));
+ flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} decision={decision}/></SettingsProvider>));
  expect(answer).not.toHaveBeenCalled();
  const hidden: Decision = {...question(true),kind:{OrderCards:{options:["",""],zones:["Deck","Deck"],locations:[null,null],
  constraints:{eligible:[[0],[0]],capacities:[2],conflicts:[],wildcards:[],limits:[]},selected:[0,1]}}};
@@ -386,9 +386,124 @@ it.each(["en", "ja", "zh-Hant", "zh-Hans"])("%s explains payment and recipient s
 it("offers a manual answer when a snapshot repeats an attempted automatic decision", () => {
  localStorage.setItem("settings", JSON.stringify({autoDeDigivolve:true,autoCardOrder:false}));
  const decision=deDigivolve();
- const mount=(resolving=false) => flushSync(() => root.render(<SettingsProvider><CardOrderDecision {...props} decision={decision} resolving={resolving}/></SettingsProvider>));
+ const mount=(resolving=false) => flushSync(() => root.render(<SettingsProvider><BattleDecision {...props} decision={decision} resolving={resolving}/></SettingsProvider>));
  mount(); expect(answer).toHaveBeenCalledExactlyOnceWith({Number:3});
  mount(true); expect(host.querySelector('[role="dialog"]')).toBeNull();
  mount(); expect(host.querySelector('[role="dialog"]')).not.toBeNull();
  expect(answer).toHaveBeenCalledTimes(1);
+});
+
+const label = (text: string) => ({ en: text, ja: text, zh_hant: text, zh_hans: text });
+
+function renderBattleDecision(decision: Decision, automatic?: boolean) {
+  flushSync(() => root.render(<SettingsProvider>
+    <BattleDecision key={JSON.stringify(decision)} {...props} decision={decision} automatic={automatic} />
+  </SettingsProvider>));
+}
+
+it.each([0, 3])("automatically chooses the first legal evolution condition at cost %s", cost => {
+  const decision: Decision = {
+    chooser: 0,
+    prompt: { source: "BT25-008", timing: null, intent: "DigivolveCost", minimum_cost_option: 0 },
+    kind: { ChooseMode: { labels: [label(`Red Lv.2 → ${cost}`), label(`TS Lv.2 → ${cost ? cost + 1 : 0}`)] } },
+  };
+  renderBattleDecision(decision);
+  expect(answer).toHaveBeenCalledExactlyOnceWith({ Number: 0 });
+  expect(host.querySelector('[role="dialog"]')).toBeNull();
+  renderBattleDecision(decision, false);
+  expect(host.querySelector('[role="dialog"]')).not.toBeNull();
+  expect(answer).toHaveBeenCalledTimes(1);
+});
+
+it("offers both evolution conditions when the cost setting is off", () => {
+  localStorage.setItem("settings", JSON.stringify({ autoMinimumCost: false }));
+  renderBattleDecision({
+    chooser: 0,
+    prompt: { source: "BT25-008", timing: null, intent: "DigivolveCost", minimum_cost_option: 0 },
+    kind: { ChooseMode: { labels: [label("Red Lv.2 → 0"), label("TS Lv.2 → 0")] } },
+  });
+  const buttons = [...host.querySelectorAll<HTMLButtonElement>("button")];
+  flushSync(() => buttons.find(button => button.textContent === "TS Lv.2 → 0")!.click());
+  expect(answer).toHaveBeenCalledExactlyOnceWith({ Number: 1 });
+});
+
+function pendingChoices(ineffectiveOptions: number[]): Decision {
+  return {
+    chooser: 0,
+    kind: { ChoosePendingEffect: { options: [{ card: "BT26-078" }, { card: "BT25-008" }] } },
+    prompt: {
+      source: null, timing: null, intent: "Choose",
+      pending_skip: { active: false, can_skip: true, ineffective_options: ineffectiveOptions },
+      warnings: [
+        { option: 0, kind: { NoEffect: "PaidForNothing" } },
+        { option: 1, kind: { NoEffect: "ResolvesToNothing" } },
+      ],
+    },
+  };
+}
+
+it("hides only engine-approved rows and retains the original answer indices", () => {
+  renderBattleDecision(pendingChoices([0]));
+  const shown = host.querySelectorAll<HTMLButtonElement>(".pending-opt");
+  expect(shown).toHaveLength(1);
+  expect(shown[0].textContent).toContain("BT25-008");
+  expect(host.textContent).not.toContain(i18n.t("play.decision.pendingDefaultOrder"));
+  expect(answer).not.toHaveBeenCalled();
+  flushSync(() => shown[0].click());
+  expect(answer).toHaveBeenCalledExactlyOnceWith({ Number: 1 });
+  renderBattleDecision(pendingChoices([]));
+  expect(host.querySelectorAll(".pending-opt")).toHaveLength(2);
+});
+
+it("continues in default order when every row can be hidden", () => {
+  renderBattleDecision(pendingChoices([0, 1]));
+  expect(answer).toHaveBeenCalledExactlyOnceWith({ Number: 2 });
+  expect(host.querySelector('[role="dialog"]')).toBeNull();
+});
+
+it("allows the ineffective row to be chosen when automatic skipping is off", () => {
+  localStorage.setItem("settings", JSON.stringify({ autoSkipIneffective: false }));
+  renderBattleDecision(pendingChoices([0]));
+  const shown = host.querySelectorAll<HTMLButtonElement>(".pending-opt");
+  expect(shown).toHaveLength(2);
+  flushSync(() => shown[0].click());
+  expect(answer).toHaveBeenCalledExactlyOnceWith({ Number: 0 });
+});
+
+it("declines a fixed optional payment with no benefit", () => {
+  renderBattleDecision({
+    chooser: 0, kind: { Optional: { selection: "Confirm" } },
+    prompt: {
+      source: "BT26-078", timing: "OnPlay", intent: "MayActivate",
+      warnings: [{ kind: { NoEffect: "PaidForNothing" } }],
+    },
+  });
+  expect(answer).toHaveBeenCalledExactlyOnceWith({ Optional: null });
+  expect(host.querySelector('[role="dialog"]')).toBeNull();
+});
+
+it("keeps evolution routes the engine has not recommended for automatic use", () => {
+  renderBattleDecision({
+    chooser: 0,
+    prompt: { source: "BT18-011", timing: null, intent: "DigivolveCost" },
+    kind: { ChooseMode: { labels: [label("Tamer → 2"), label("Treated as Digimon → 3")] } },
+  });
+  expect(host.querySelector('[role="dialog"]')).not.toBeNull();
+  expect(answer).not.toHaveBeenCalled();
+});
+
+it.each([true, false])("declines a single-card cost only when all choices are ineffective (%s)", allIneffective => {
+  renderBattleDecision({
+    chooser: 0, kind: { Optional: { selection: { ChooseCards: { options: ["BT25-008", "BT26-078"], min: 1, max: 1 } } } },
+    prompt: {
+      source: "ST16-12", timing: "WhenAttacking", intent: "MayActivate",
+      warnings: (allIneffective ? [0, 1] : [0]).map(option => ({ option, kind: { NoEffect: "PaidForNothing" } })),
+    },
+  });
+  if (allIneffective) {
+    expect(answer).toHaveBeenCalledExactlyOnceWith({ Optional: null });
+  } else {
+    expect(host.querySelector('[role="dialog"]')).not.toBeNull();
+    expect(answer).not.toHaveBeenCalled();
+  }
 });

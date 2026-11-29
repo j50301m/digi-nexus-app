@@ -670,7 +670,9 @@ export interface DecisionPrompt {
     active: boolean;
     /** This decision permits new authorization, not a repeat of the same active skip. */
     can_skip: boolean;
+    ineffective_options?: number[];
   } | null;
+  minimum_cost_option?: number;
   /** Cards delivered only to the authorized chooser for this private inspection. */
   inspection?: { zone: CardZone; cards: RevealedView[] } | null;
   source: string | null;
@@ -1206,7 +1208,7 @@ export type RoomClientMsg = (
   | { type: "Ready" }
   | { type: "Unready" }
   | { type: "Act"; action: Action }
-  | { type: "Answer"; answer: Answer }
+  | { type: "Answer"; answer: Answer; match_nonce: number }
   | { type: "LeaveMatch" }
  ) & { room_id?: string };
 

@@ -129,6 +129,7 @@ type DecisionModalProps = {
   textReviewRequired?: boolean;
   notice?: React.ReactNode;
   onDecline?: DeclineAction;
+  hiddenPendingOptions?: ReadonlySet<number>;
 };
 
 export default function DecisionModal(props: DecisionModalProps) {
@@ -143,7 +144,7 @@ export default function DecisionModal(props: DecisionModalProps) {
   return <SelectionModal {...props} decision={{ ...props.decision, kind }} />;
 }
 
-function SelectionModal({ decision, cards, iidTop, view, cause, onAnswer, onDecline, disabled, resolving, textReviewRequired, notice }:
+function SelectionModal({ decision, cards, iidTop, view, cause, onAnswer, onDecline, disabled, resolving, textReviewRequired, notice, hiddenPendingOptions }:
   Omit<DecisionModalProps, "decision"> & { decision: Decision & { kind: import("../../types").SelectionKind } }) {
   const { t, i18n } = useTranslation();
   const k = decision.kind;
@@ -754,6 +755,7 @@ function SelectionModal({ decision, cards, iidTop, view, cause, onAnswer, onDecl
             options={k.ChoosePendingEffect.options}
             locationLabel={locationLabel}
             pendingSkip={prompt.pending_skip}
+            hiddenOptions={hiddenPendingOptions}
             noEffect={noEffect}
             instances={instances}
             onAnswer={onAnswer}
@@ -1135,6 +1137,7 @@ function PendingEffectPick({
   cards,
   options,
   pendingSkip,
+  hiddenOptions,
   noEffect,
   instances,
   locationLabel,
@@ -1148,6 +1151,7 @@ function PendingEffectPick({
   cards: CardMap;
   options: PendingEffectView[];
   pendingSkip?: DecisionPrompt["pending_skip"];
+  hiddenOptions?: ReadonlySet<number>;
   /** Option index → the already-localized reason resolving it accomplishes nothing.
    * Listed and selectable regardless — here the only cost of an inert pick is the ordering. */
   noEffect: Map<number, ChoiceConsequence>;
@@ -1231,7 +1235,8 @@ function PendingEffectPick({
   };
   return (
     <>
-      <div className="pending-opts">{options.map(row)}</div>
+      <div className="pending-opts">{options.map((effect, index) =>
+        hiddenOptions?.has(index) ? null : row(effect, index))}</div>
       {(pendingSkip?.active || pendingSkip?.can_skip) && (
         <p id="pending-skip-scope" className="dlg-hint mt-3">{t("play.decision.pendingSkipScope")}</p>
       )}
@@ -1247,14 +1252,16 @@ function PendingEffectPick({
             {t("play.decision.pendingSkipBatch")}
           </button>
         )}
-        <button
-          type="button"
-          className="btn btn-ghost min-h-10"
-          disabled={disabled}
-          onClick={() => onAnswer({ Number: options.length })}
-        >
-          {t("play.decision.pendingDefaultOrder")}
-        </button>
+        {!hiddenOptions?.size && (
+          <button
+            type="button"
+            className="btn btn-ghost min-h-10"
+            disabled={disabled}
+            onClick={() => onAnswer({ Number: options.length })}
+          >
+            {t("play.decision.pendingDefaultOrder")}
+          </button>
+        )}
       </div>
     </>
   );

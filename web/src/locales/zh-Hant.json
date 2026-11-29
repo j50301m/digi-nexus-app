@@ -906,6 +906,10 @@
     "themeToLight": "切換為淺色主題",
     "autoCardOrder": "自動確認卡片排列",
     "autoCardOrderHint": "開啟後自動確認卡片的放置順序；關閉後可手動調整。",
+    "autoMinimumCost": "自動選擇最低消耗值",
+    "autoMinimumCostHint": "已選定登場或進化時，使用合法的最低消耗值。",
+    "autoSkipIneffective": "自動略過沒有效果",
+    "autoSkipIneffectiveHint": "略過沒有結果的可選效果，包括可支付但後續無效的情況。",
     "autoDeDigivolve": "自動選擇退化張數",
     "autoDeDigivolveHint": "開啟：自動選最大合法張數。"
   },

@@ -304,6 +304,9 @@ pub(crate) fn reveal_order_views(cards: &[(usize, CardId)]) -> Vec<RevealedView>
 pub struct PendingSkip {
     pub active: bool,
     pub can_skip: bool,
+    /// Picker indices with a proven no-effect result that can resolve without selecting the row.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub ineffective_options: Vec<usize>,
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize, PartialEq, Eq)]
@@ -447,6 +450,9 @@ pub struct DecisionPrompt {
     /// Display projection; backend scope, never this DTO, authorizes a decline.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub pending_skip: Option<PendingSkip>,
+    /// Lowest-cost index when the offered requirements differ only in ordinary payment.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub minimum_cost_option: Option<usize>,
     /// For a YesNo question, this answer is proven unable to complete the declared payment.
     /// Display projection only; backend prefix validation remains authoritative.
     #[serde(default, skip_serializing_if = "Option::is_none")]
@@ -580,6 +586,7 @@ impl DecisionPrompt {
             revealed: Vec::new(),
             inspection: None,
             pending_skip: None,
+            minimum_cost_option: None,
             unavailable_bool_answer: None,
             selection_order: Vec::new(),
             untrashable_options: Vec::new(),
@@ -622,6 +629,7 @@ impl DecisionPrompt {
             revealed: Vec::new(),
             inspection: None,
             pending_skip: None,
+            minimum_cost_option: None,
             unavailable_bool_answer: None,
             selection_order: Vec::new(),
             untrashable_options: Vec::new(),
@@ -664,6 +672,7 @@ impl DecisionPrompt {
             revealed: Vec::new(),
             inspection: None,
             pending_skip: None,
+            minimum_cost_option: None,
             unavailable_bool_answer: None,
             selection_order: Vec::new(),
             untrashable_options: Vec::new(),
@@ -713,6 +722,7 @@ impl DecisionPrompt {
             revealed: Vec::new(),
             inspection: None,
             pending_skip: None,
+            minimum_cost_option: None,
             unavailable_bool_answer: None,
             selection_order: Vec::new(),
             untrashable_options: Vec::new(),
@@ -769,6 +779,7 @@ impl DecisionPrompt {
             revealed: Vec::new(),
             inspection: None,
             pending_skip: None,
+            minimum_cost_option: None,
             unavailable_bool_answer: None,
             selection_order: Vec::new(),
             untrashable_options: Vec::new(),

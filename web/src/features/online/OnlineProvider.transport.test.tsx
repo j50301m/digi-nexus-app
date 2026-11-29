@@ -90,6 +90,10 @@ it("room inputs name the newer room shown after another tab starts a match", () 
   const socket = Socket.instances[0];
   act(() => socket.receive({ type: "RoomState", room: room("old", "1") }));
   act(() => socket.receive({ type: "RoomState", room: room("new", "2") }));
+  const state = { match_id: "match-new", result: null, view: { result: null } } as unknown as MatchState;
+  act(() => socket.receive({
+    type: "MatchStarted", room_id: "new", match_id: "match-new", your_seat: 0, state, nonce: 17,
+  }));
   act(() => socket.receive({ type: "Synchronized", room_binding_version: "2", room_id: "new", sync_token: "ready-new" }));
   socket.sent = [];
   act(() => {
@@ -100,6 +104,7 @@ it("room inputs name the newer room shown after another tab starts a match", () 
     "Act", "Answer", "PickDeck", "ClearDeck", "Ready", "Unready", "SetRoomPassword", "LeaveMatch",
   ]);
   expect(socket.sent.every(msg => "room_id" in msg && msg.room_id === "new")).toBe(true);
+  expect(socket.sent.find(msg => msg.type === "Answer")).toMatchObject({ match_nonce: 17 });
   act(() => api.exitMatch());
   expect(socket.sent.at(-1)).toEqual({ type: "LeaveRoom", room_id: "new" });
   act(() => api.joinRoom("selected", "key"));
@@ -310,7 +315,9 @@ it("keeps an unsent buffered mulligan and sends it once after synchronization", 
   mulligan(socket, true, 2);
   expect(socket.sent.filter(msg => msg.type === "Answer")).toHaveLength(0);
   ready(socket); ready(socket);
-  expect(socket.sent.filter(msg => msg.type === "Answer")).toEqual([{ type: "Answer", room_id: "active", answer: { Bool: false } }]);
+  expect(socket.sent.filter(msg => msg.type === "Answer")).toEqual([
+    { type: "Answer", room_id: "active", answer: { Bool: false }, match_nonce: 2 },
+  ]);
 });
 it("discards a mulligan buffered before a service restart even if another tab resumed the room", () => {
   const socket = mountPage("match");

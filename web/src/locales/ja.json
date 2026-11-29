@@ -906,6 +906,10 @@
     "themeToLight": "ライトテーマに切り替え",
     "autoCardOrder": "カードの並び順を自動で確定",
     "autoCardOrderHint": "オン：カードを置く順番を自動で確定。オフ：手動で調整できます。",
+    "autoMinimumCost": "最も低いコストを自動で選ぶ",
+    "autoMinimumCostHint": "選択した登場・進化に適用できる最も低いコストを使います。",
+    "autoSkipIneffective": "処理できない任意効果を自動で省く",
+    "autoSkipIneffectiveHint": "結果のない任意効果や、支払っても後続の処理ができない任意コストを省きます。",
     "autoDeDigivolve": "退化の枚数を自動で選ぶ",
     "autoDeDigivolveHint": "オン：可能な最大枚数を選択。"
   },

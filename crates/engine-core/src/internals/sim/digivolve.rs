@@ -2066,11 +2066,17 @@ impl<'a> Sim<'a> {
                 digivolve_requirement_label(into, line, self.registry, payment, reduction_locked)
             })
             .collect();
+        // Special routes can change how the source is treated or consume a granted condition.
+        let ordinary = groups.iter().all(|line| {
+            matches!(line.requirement, DigivolveRequirement::Printed(_))
+                && line.granted_by.is_none()
+        });
         let selected = self.ask_digivolve_cost(
             player,
             labels,
             Some(into.number.into()),
             DIGIVOLVE_REQUIREMENT_PROMPT.text().clone(),
+            ordinary.then_some(0),
         )?;
         Ok(groups.get(selected).copied())
     }
@@ -8499,6 +8505,7 @@ mod tests {
             Some(DecisionKind::ChooseMode { labels, .. }) => labels.clone(),
             other => panic!("expected a ChooseMode over distinct costs, got {other:?}"),
         };
+        assert_eq!(e.decision().unwrap().prompt.minimum_cost_option, Some(0));
         let slugs: Vec<&str> = labels.iter().map(|l| l.en.as_ref()).collect();
         assert_eq!(slugs.len(), 3);
         assert!(slugs[0].ends_with("→ Cost 1"));
@@ -12003,6 +12010,7 @@ mod origin_tests {
             });
             let result = if into == "BT18-011" {
                 assert_eq!(result, StepResult::AwaitDecision);
+                assert_eq!(engine.decision().unwrap().prompt.minimum_cost_option, None);
                 engine.answer_choice(Answer::Number(0))
             } else {
                 result

@@ -13,7 +13,7 @@ import ConcedeButton from "./ConcedeButton";
 import EndBattleButton from "./EndBattleButton";
 import SettingsActions from "../../components/SettingsActions";
 import DecisionModal from "./DecisionModal";
-import CardOrderDecision from "./CardOrderDecision";
+import BattleDecision, { hasAutomaticPreference } from "./BattleDecision";
 import { causeOf } from "./cause";
 import { BattleHoverProvider } from "./HoverDetail";
 import EventSpotlight from "./EventSpotlight";
@@ -623,8 +623,7 @@ function MatchPresentation({
   // on the decision itself. Only a standalone table can need the server's bot heal.
   const pendingChooser = s.pending_chooser ?? s.decision?.chooser;
   const foreignDecision = pendingChooser != null && pendingChooser !== viewer;
-  const DecisionView = s.decision && typeof s.decision.kind === "object" && ("OrderCards" in s.decision.kind || ("ChooseNumber" in s.decision.kind && s.decision.prompt.intent === "DeDigivolve"))
-    ? CardOrderDecision : DecisionModal;
+  const DecisionView = s.decision && hasAutomaticPreference(s.decision) ? BattleDecision : DecisionModal;
 
   // Masking private intent must not renew the retry for unchanged public state.
   const healKey = foreignDecision ? JSON.stringify([

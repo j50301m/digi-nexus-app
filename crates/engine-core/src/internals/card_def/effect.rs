@@ -1429,6 +1429,24 @@ impl Effect {
         crate::sim::ProbeVerdict::from_run(self.execute(ctx))
     }
 
+    pub(in crate::internals) fn can_leave_ineffective_pending_unselected(
+        &self,
+        ctx: &crate::ActivationCtx,
+    ) -> bool {
+        match self.execute(ctx) {
+            Ok(OutcomeData::Nothing) => true,
+            Ok(_) => false,
+            Err(pause) => {
+                let decision = pause.0;
+                decision.prompt.intent == crate::PickIntent::MayActivate
+                    && matches!(
+                        decision.kind,
+                        crate::DecisionKind::YesNo | crate::DecisionKind::Optional { .. }
+                    )
+            }
+        }
+    }
+
     fn execute(&self, ctx: &crate::ActivationCtx) -> RunResult {
         match self.body {
             EffectBody::UnderTamerPlay(stage) => stage.run(ctx),

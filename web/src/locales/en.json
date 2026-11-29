@@ -906,6 +906,10 @@
     "themeToLight": "Switch to light theme",
     "autoCardOrder": "Automatically confirm card order",
     "autoCardOrderHint": "On: automatically confirm card placement order. Off: adjust it manually.",
+    "autoMinimumCost": "Automatically use the lowest cost",
+    "autoMinimumCostHint": "Choose the lowest legal memory cost for the selected play or digivolution.",
+    "autoSkipIneffective": "Automatically skip ineffective effects",
+    "autoSkipIneffectiveHint": "Decline optional effects with no result, including optional payments that accomplish nothing.",
     "autoDeDigivolve": "Automatically choose De-Digivolve count",
     "autoDeDigivolveHint": "On: use the maximum legal count."
   },

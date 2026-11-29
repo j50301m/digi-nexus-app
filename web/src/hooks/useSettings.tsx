@@ -9,9 +9,17 @@ export interface Settings {
   battleHoverDetail: boolean;
   autoCardOrder: boolean;
   autoDeDigivolve: boolean;
+  autoMinimumCost: boolean;
+  autoSkipIneffective: boolean;
 }
 
-const DEFAULTS: Settings = { battleHoverDetail: true, autoCardOrder: true, autoDeDigivolve: true };
+const DEFAULTS: Settings = {
+  battleHoverDetail: true,
+  autoCardOrder: true,
+  autoDeDigivolve: true,
+  autoMinimumCost: true,
+  autoSkipIneffective: true,
+};
 
 const STORAGE_KEY = "settings";
 
@@ -23,6 +31,8 @@ function load(): Settings {
       battleHoverDetail: typeof saved?.battleHoverDetail === "boolean" ? saved.battleHoverDetail : DEFAULTS.battleHoverDetail,
       autoCardOrder: typeof saved?.autoCardOrder === "boolean" ? saved.autoCardOrder : DEFAULTS.autoCardOrder,
       autoDeDigivolve: typeof saved?.autoDeDigivolve === "boolean" ? saved.autoDeDigivolve : DEFAULTS.autoDeDigivolve,
+      autoMinimumCost: typeof saved?.autoMinimumCost === "boolean" ? saved.autoMinimumCost : DEFAULTS.autoMinimumCost,
+      autoSkipIneffective: typeof saved?.autoSkipIneffective === "boolean" ? saved.autoSkipIneffective : DEFAULTS.autoSkipIneffective,
     };
   } catch {
     return DEFAULTS;

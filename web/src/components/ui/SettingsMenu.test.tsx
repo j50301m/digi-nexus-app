@@ -8,7 +8,7 @@ import SettingsMenu from "./SettingsMenu";
 
 let host: HTMLDivElement;
 let root: Root;
-const automaticKeys = ["autoDeDigivolve", "autoCardOrder"] as const;
+const automaticKeys = ["autoDeDigivolve", "autoCardOrder", "autoMinimumCost", "autoSkipIneffective"] as const;
 const stored = () => JSON.parse(localStorage.getItem("settings")!);
 function render() {
   act(() => root.render(<SettingsProvider><SettingsMenu actionsRef={null} /></SettingsProvider>));
@@ -37,7 +37,7 @@ it.each(["en", "ja", "zh-Hant", "zh-Hans"])("uses automatic labels and enabled d
     expect(toggle(key).getAttribute("aria-checked")).toBe("true");
     expect(host.textContent).toContain(i18n.t("settings." + key + "Hint"));
   }
-  expect(stored()).toEqual({ battleHoverDetail: true, autoCardOrder: true, autoDeDigivolve: true });
+  expect(stored()).toEqual({ battleHoverDetail: true, autoCardOrder: true, autoDeDigivolve: true, autoMinimumCost: true, autoSkipIneffective: true });
 });
 
 it.each([true, false])("replaces legacy manual preferences (%s) and preserves unrelated settings", manual => {
@@ -47,7 +47,7 @@ it.each([true, false])("replaces legacy manual preferences (%s) and preserves un
   localStorage.setItem("theme", "light");
   const language = localStorage.getItem("i18nextLng");
   render();
-  expect(stored()).toEqual({ battleHoverDetail: false, autoCardOrder: true, autoDeDigivolve: true });
+  expect(stored()).toEqual({ battleHoverDetail: false, autoCardOrder: true, autoDeDigivolve: true, autoMinimumCost: true, autoSkipIneffective: true });
   expect(toggle("battleHoverDetail").getAttribute("aria-checked")).toBe("false");
   expect(localStorage.getItem("theme")).toBe("light");
   expect(localStorage.getItem("i18nextLng")).toBe(language);

@@ -561,7 +561,9 @@ function OnlineSession({ jwt }: { jwt: string | null }) {
         if (sendRoom({ type: "Act", action: a })) dispatch({ t: "sent-input" });
       },
       answer: (a) => {
-        if (sendRoom({ type: "Answer", answer: a })) dispatch({ t: "sent-input" });
+        if (state.match && sendRoom({ type: "Answer", answer: a, match_nonce: state.match.nonce })) {
+          dispatch({ t: "sent-input" });
+        }
       },
       leaveMatch: () => sendRoom({ type: "LeaveMatch" }),
       exitMatch: () => {

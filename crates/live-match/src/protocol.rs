@@ -78,6 +78,9 @@ pub enum ClientMsg {
     Answer {
         room_id: Option<String>,
         answer: Answer,
+        /// The match version that presented this decision.
+        #[serde(default)]
+        match_nonce: Option<u64>,
     },
     /// Ask for a fresh full snapshot of the current room/match (e.g. after a reconnect).
     Resync,

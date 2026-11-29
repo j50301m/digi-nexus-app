@@ -62,6 +62,10 @@ export default function SettingsMenu({ actionsRef }: { actionsRef: Ref<HTMLDivEl
 
           <SettingRow label={t("settings.autoDeDigivolve")} hint={t("settings.autoDeDigivolveHint")}
             checked={settings.autoDeDigivolve} onChange={v => update({ autoDeDigivolve: v })} />
+          <SettingRow label={t("settings.autoMinimumCost")} hint={t("settings.autoMinimumCostHint")}
+            checked={settings.autoMinimumCost} onChange={v => update({ autoMinimumCost: v })} />
+          <SettingRow label={t("settings.autoSkipIneffective")} hint={t("settings.autoSkipIneffectiveHint")}
+            checked={settings.autoSkipIneffective} onChange={v => update({ autoSkipIneffective: v })} />
           <SettingRow label={t("settings.autoCardOrder")} hint={t("settings.autoCardOrderHint")}
             checked={settings.autoCardOrder} onChange={v => update({ autoCardOrder: v })} />
           <SettingRow

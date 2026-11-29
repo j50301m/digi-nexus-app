@@ -1209,10 +1209,17 @@ async fn handle_msg(
             })
             .await;
         }
-        ClientMsg::Answer { answer, .. } => {
+        ClientMsg::Answer {
+            answer,
+            match_nonce,
+            ..
+        } => {
             with_room(sock, room_id, &requested_room, |rid| async {
                 let start = std::time::Instant::now();
-                let out = s.live.answer(&sock.token, rid, answer).await;
+                let out = s
+                    .live
+                    .answer_at_revision(&sock.token, rid, answer, match_nonce)
+                    .await;
                 if out.is_ok() {
                     s.metrics.ws_step.record(start.elapsed().as_secs_f64(), &[]);
                 }
@@ -1278,7 +1285,7 @@ async fn with_room<'a, F, Fut>(
             tracing::Span::current()
                 .set_status(opentelemetry::trace::Status::error("ws_server_error"));
         }
-        if e.message == "recording_commit_uncertain" {
+        if e.message == "recording_commit_uncertain" || e.message == live_match::STALE_ANSWER {
             sock.synced_generation.store(0, Ordering::Release);
             *sock
                 .sync_token

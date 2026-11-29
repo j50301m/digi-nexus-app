@@ -501,6 +501,7 @@ impl<'a> Sim<'a> {
         labels: Vec<PromptText>,
         into: Option<CardId>,
         label: PromptText,
+        minimum_cost_option: Option<usize>,
     ) -> Result<usize, NeedDecision> {
         let n = labels.len();
         if n <= 1 {
@@ -518,6 +519,9 @@ impl<'a> Sim<'a> {
         {
             return Ok(value);
         }
+        let mut prompt = DecisionPrompt::system_with_label(PickIntent::DigivolveCost, label);
+        prompt.source = into;
+        prompt.minimum_cost_option = minimum_cost_option;
         Err(NeedDecision::new(Decision {
             chooser,
             kind: DecisionKind::ChooseMode {
@@ -525,42 +529,7 @@ impl<'a> Sim<'a> {
                 target_iids: Vec::new(),
                 decline: None,
             },
-            prompt: DecisionPrompt {
-                selection_order: Vec::new(),
-                processing_label: None,
-                effect_ref: None,
-                cause_effect_ref: None,
-                reveal_rest: None,
-                source: into,
-                timing: None,
-                intent: PickIntent::DigivolveCost,
-                counter_window: false,
-                attack: None,
-                inherited_from: None,
-                invoked_from: None,
-                link: false,
-                label: Some(label),
-                source_iid: None,
-                prevention: None,
-                cause: None,
-                cause_invoked_from: None,
-                cause_owner: None,
-                cause_cards: Vec::new(),
-                dp_explanations: Vec::new(),
-                cause_timing: None,
-                cause_granted: false,
-                cause_inherited: false,
-                cause_link: false,
-                revealed: Vec::new(),
-                inspection: None,
-                pending_skip: None,
-                unavailable_bool_answer: None,
-                untrashable_options: Vec::new(),
-                answer_rejection: None,
-                cause_deletion: None,
-                warnings: Vec::new(),
-                assembly_notes: Vec::new(),
-            },
+            prompt,
         }))
     }
 

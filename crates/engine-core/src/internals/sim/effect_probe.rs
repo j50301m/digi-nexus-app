@@ -104,10 +104,30 @@ impl<'s, 'g> EffectProbe<'s, 'g> {
                 _ => ProbeVerdict::Dead,
             };
         }
+        self.inspect_pending(pe, Some(true), Effect::probe)
+            .unwrap_or(Some(ProbeVerdict::Unknown))
+            .unwrap_or(ProbeVerdict::Dead)
+    }
+
+    pub(super) fn can_leave_ineffective_pending_unselected(&self, pe: &PendingEffect) -> bool {
+        #[cfg(test)]
+        let _quiet = crate::trace::suppress();
+        pe.kind == PendingKind::Effect
+            && self
+                .inspect_pending(pe, None, Effect::can_leave_ineffective_pending_unselected)
+                .is_some_and(|result| result.unwrap_or(true))
+    }
+
+    fn inspect_pending<T>(
+        &self,
+        pe: &PendingEffect,
+        gate: Option<bool>,
+        inspect: impl FnOnce(&Effect, &ActivationCtx<'_>) -> T,
+    ) -> Option<Option<T>> {
         let Some(eff) = self.sim.resolve(&pe.source, pe.effect_idx) else {
-            return ProbeVerdict::Dead;
+            return Some(None);
         };
-        self.immediate_from(
+        self.inspect(
             RunSite::pending(eff, pe, self.sim.game),
             Some(EffectSource::pending(
                 pe,
@@ -115,6 +135,8 @@ impl<'s, 'g> EffectProbe<'s, 'g> {
                 Board::full(self.sim.game, self.sim.game.turn),
                 self.sim.registry,
             )),
+            gate,
+            inspect,
         )
     }
 
@@ -128,8 +150,22 @@ impl<'s, 'g> EffectProbe<'s, 'g> {
         site: RunSite,
         rules_source: Option<EffectSource<'_>>,
     ) -> ProbeVerdict {
+        self.inspect(site, rules_source, Some(true), Effect::probe)
+            .unwrap_or(Some(ProbeVerdict::Unknown))
+            .unwrap_or(ProbeVerdict::Dead)
+    }
+
+    // Outer None means the required information was unavailable. Inner None means the
+    // condition was known to fail.
+    fn inspect<T>(
+        &self,
+        site: RunSite,
+        rules_source: Option<EffectSource<'_>>,
+        gate: Option<bool>,
+        inspect: impl FnOnce(&Effect, &ActivationCtx<'_>) -> T,
+    ) -> Option<Option<T>> {
         if !crate::state::turn_scope_active(self.sim.game.turn, site.controller, site.eff.turn) {
-            return ProbeVerdict::Dead;
+            return Some(None);
         }
         // Real candidates are independent; warning replay retains its shared stop.
         let local = ProbeReads::new(self.chooser, 0, 0, true);
@@ -159,7 +195,7 @@ impl<'s, 'g> EffectProbe<'s, 'g> {
         )
         .with_rules_source(rules_source.map(|source| source.with_registered_box(self.sim.registry)))
         .with_deletion_source(source_anchor)
-        .with_gate_preanswer(Some(true))
+        .with_gate_preanswer(gate)
         .with_probe_reads(reads)
         .with_read_fault(Some(&failure));
         let condition = site
@@ -167,16 +203,16 @@ impl<'s, 'g> EffectProbe<'s, 'g> {
             .condition
             .is_none_or(|condition| condition.at_activation(&ctx));
         if failure.get().is_some() || reads.is_some_and(|reads| reads.stopped.get()) {
-            return ProbeVerdict::Unknown;
+            return None;
         }
         if !condition {
-            return ProbeVerdict::Dead;
+            return Some(None);
         }
-        let ctx = crate::ActivationCtx::new(ctx);
-        let outcome = site.eff.probe(&ctx);
+        let ctx = ActivationCtx::new(ctx);
+        let outcome = inspect(site.eff, &ctx);
         if failure.get().is_some() || reads.is_some_and(|reads| reads.stopped.get()) {
-            return ProbeVerdict::Unknown;
+            return None;
         }
-        outcome
+        Some(Some(outcome))
     }
 }

@@ -4356,12 +4356,28 @@ impl<'a> Sim<'a> {
                     let (active, can_skip) = self.decisions.status(chooser, &sequences);
                     let marks: Vec<Option<NoEffectReason>> =
                         distinct.iter().map(|&i| row_reason(self, i)).collect();
+                    let probe = EffectProbe::row(self, chooser);
+                    let ineffective_options = distinct
+                        .iter()
+                        .zip(&marks)
+                        .enumerate()
+                        .filter_map(|(index, (&position, reason))| {
+                            let pending = self.game.pending.get(position)?;
+                            (reason.is_some()
+                                && probe.can_leave_ineffective_pending_unselected(pending))
+                            .then_some(index)
+                        })
+                        .collect();
                     let n = shown.len();
                     let k = self.ask_pending_effect(
                         chooser,
                         shown,
                         &marks,
-                        PendingSkip { active, can_skip },
+                        PendingSkip {
+                            active,
+                            can_skip,
+                            ineffective_options,
+                        },
                     )?;
                     if k < n {
                         // Clicking an effect = the §15-6 intent to activate it: its

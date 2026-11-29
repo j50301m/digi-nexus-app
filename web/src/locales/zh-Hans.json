@@ -906,6 +906,10 @@
     "themeToLight": "切换为浅色主题",
     "autoCardOrder": "自动确认卡片排列",
     "autoCardOrderHint": "开启后自动确认卡片的放置顺序；关闭后可手动调整。",
+    "autoMinimumCost": "自动选择最低费用",
+    "autoMinimumCostHint": "已选定登场或进化时，使用合法的最低费用。",
+    "autoSkipIneffective": "自动跳过没有效果",
+    "autoSkipIneffectiveHint": "跳过无结果的可选效果，包括可以支付但后续无效的情况。",
     "autoDeDigivolve": "自动选择退化张数",
     "autoDeDigivolveHint": "开启：自动选最大合法张数。"
   },

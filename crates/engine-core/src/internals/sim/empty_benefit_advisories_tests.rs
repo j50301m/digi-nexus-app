@@ -1161,6 +1161,77 @@ static PICKER_TAMER: CardDef = CardDef {
     ..CardDef::EMPTY
 };
 
+static PICKER_REQUIRED_EMPTY: CardDef = CardDef {
+    number: "T-PKEMPTY",
+    effects: &[Effect::new(
+        When::WhenTamerPlayed,
+        EffectBox {
+            turn: TurnScope::Unmarked,
+            active_at: EffectLocation::Top,
+            uses_per_turn: 1,
+            condition: None,
+            run: |_| Ok(crate::OutcomeData::Sequence(vec![])),
+        },
+    )],
+    card_type: CardType::Digimon,
+    colors: &[Color::Red],
+    level: CardNumber::new(4),
+    dp: CardNumber::new(4000),
+    play_cost: CardNumber::new(4),
+    ..CardDef::EMPTY
+};
+
+#[test]
+fn a_mandatory_empty_activation_keeps_its_picker_row() {
+    let reg = Registry::new(vec![
+        &PICKER_REQUIRED_EMPTY,
+        &PICKER_LIVE,
+        &PICKER_TAMER,
+        &PLAIN,
+    ]);
+    let e = at_the_picker(&reg, PICKER_REQUIRED_EMPTY.number, |_| {});
+    let row = rows(&e, PICKER_REQUIRED_EMPTY.number);
+    let prompt = &e.decision().unwrap().prompt;
+    assert_eq!(
+        reason_at(&prompt.warnings, row),
+        Some(NoEffectReason::ResolvesToNothing)
+    );
+    assert!(
+        !prompt
+            .pending_skip
+            .as_ref()
+            .unwrap()
+            .ineffective_options
+            .contains(&row)
+    );
+}
+
+#[test]
+fn cherubimon_can_decline_sacrificing_itself_for_no_benefit() {
+    let reg = crate::card_registry();
+    let mut g = game();
+    g.players[0].hand = vec!["BT26-078".into()];
+    let mut e = Engine::new(g, &reg);
+    assert_eq!(
+        e.act(Action::PlayFromHand { player: 0, idx: 0 }),
+        StepResult::AwaitDecision
+    );
+    let decision = e.decision().unwrap();
+    assert!(
+        matches!(decision.kind, DecisionKind::Optional { ref selection }
+        if **selection == DecisionKind::Confirm)
+    );
+    assert_eq!(paid_for_nothing(&e.probe_choice_warnings()).len(), 1);
+    e.answer_choice(Answer::Optional(None));
+    assert!(
+        e.game().players[0]
+            .battle
+            .iter()
+            .any(|card| card.stack_top().is_some_and(|top| top == "BT26-078"))
+    );
+    assert!(e.game().players[0].trash.is_empty());
+}
+
 /// Two reactors on the field and a Tamer in hand: playing it triggers both, and §15-4-3 asks which
 /// resolves first. Hand index 1 is the spare card the "by X" costs.
 fn picker_board(row_card: &str) -> Game {
@@ -1222,6 +1293,17 @@ fn a_picker_row_that_would_pay_for_nothing_says_so_on_the_row() {
         "the paying row carries the §15-7-5 sentence: {w:?}"
     );
     assert_eq!(reason_at(w, live), None, "the other row buys something");
+
+    assert_eq!(
+        e.decision()
+            .unwrap()
+            .prompt
+            .pending_skip
+            .as_ref()
+            .unwrap()
+            .ineffective_options,
+        vec![pay]
+    );
 
     // And the row really does what it said: clicking it pays, and nothing is deleted.
     assert_eq!(

@@ -56,6 +56,8 @@ impl LiveError {
     }
 }
 
+pub const STALE_ANSWER: &str = "match state changed";
+
 impl From<StoreError> for LiveError {
     fn from(e: StoreError) -> Self {
         match e {
@@ -505,7 +507,7 @@ impl LiveService {
 
     /// Apply a top-level action for `token`'s seat in its room's match.
     pub async fn act(&self, token: &str, room_id: &str, action: Action) -> Result<(), LiveError> {
-        self.step(token, room_id, StepOp::Act(action)).await
+        self.step(token, room_id, StepOp::Act(action), None).await
     }
 
     /// Answer the pending decision for `token`'s seat in its room's match.
@@ -515,7 +517,18 @@ impl LiveService {
         room_id: &str,
         answer: Answer,
     ) -> Result<(), LiveError> {
-        self.step(token, room_id, StepOp::Resume(answer)).await
+        self.answer_at_revision(token, room_id, answer, None).await
+    }
+
+    pub async fn answer_at_revision(
+        &self,
+        token: &str,
+        room_id: &str,
+        answer: Answer,
+        match_nonce: Option<u64>,
+    ) -> Result<(), LiveError> {
+        self.step(token, room_id, StepOp::Resume(answer), match_nonce)
+            .await
     }
 
     // ── reconnect / disconnect / forfeit ───────────────────────────
@@ -937,7 +950,13 @@ impl LiveService {
     }
 
     /// Authorize + apply one engine input, CAS-store, publish per-seat projections.
-    async fn step(&self, token: &str, room_id: &str, op: StepOp) -> Result<(), LiveError> {
+    async fn step(
+        &self,
+        token: &str,
+        room_id: &str,
+        op: StepOp,
+        match_nonce: Option<u64>,
+    ) -> Result<(), LiveError> {
         let room = self.member_room(token, room_id).await?;
         if room.phase != RoomPhase::InGame {
             return Err(LiveError::new(ErrorCode::MatchNotFound, "no running match"));
@@ -953,6 +972,10 @@ impl LiveService {
             .load_match(&match_id)
             .await?
             .ok_or_else(|| LiveError::new(ErrorCode::MatchNotFound, "match not found"))?;
+
+        if match_nonce.is_some_and(|expected| expected != ver) {
+            return Err(LiveError::new(ErrorCode::Conflict, STALE_ANSWER));
+        }
 
         // Authorize against the engine's own projection of the current state: an Answer must
         // come from the decision's chooser; an Act must come from the acting seat and be one
@@ -2376,7 +2399,7 @@ mod tests {
                 StepOp::Read,
             ] {
                 assert_eq!(
-                    svc.step(token, &room_id, op).await.unwrap_err().code,
+                    svc.step(token, &room_id, op, None).await.unwrap_err().code,
                     ErrorCode::MatchNotFound
                 );
             }
@@ -2502,7 +2525,7 @@ mod tests {
                 } else {
                     "guest-token"
                 };
-                svc.step(token, &room_id, StepOp::Resume(Answer::Bool(false)))
+                svc.step(token, &room_id, StepOp::Resume(Answer::Bool(false)), None)
                     .await
                     .unwrap();
             }
@@ -2518,7 +2541,7 @@ mod tests {
             drain(&mut rx);
             match path {
                 "read" => svc
-                    .step("host-token", &room_id, StepOp::Read)
+                    .step("host-token", &room_id, StepOp::Read, None)
                     .await
                     .unwrap(),
                 "concede" => svc.concede("host-token", &room_id).await.unwrap(),
@@ -2657,7 +2680,7 @@ mod tests {
             } else {
                 "guest-token"
             };
-            svc.step(token, &room_id, StepOp::Resume(Answer::Bool(false)))
+            svc.step(token, &room_id, StepOp::Resume(Answer::Bool(false)), None)
                 .await
                 .unwrap();
             latest = last_step(drain(&mut rx)).expect("each answer pushes a step");
@@ -2669,6 +2692,50 @@ mod tests {
 
         svc.concede("host-token", &room_id).await.unwrap();
         assert_eq!(sink.count(), 1, "a playable match must persist its replay");
+    }
+
+    #[tokio::test]
+    async fn stale_answer_does_not_apply_to_a_newer_version_of_a_legal_decision() {
+        let (svc, mut rx) = service();
+        let (room_id, _) = start_game(&svc, &mut rx).await;
+        let match_id = svc
+            .get_room(&room_id)
+            .await
+            .unwrap()
+            .unwrap()
+            .match_id
+            .unwrap();
+        let (record, old) = svc.matches.load_match(&match_id).await.unwrap().unwrap();
+        let (_, projection) = run_step(
+            &svc.registry,
+            EngineInput::step(record.cont.clone(), StepOp::Read),
+        )
+        .unwrap();
+        let token = if projection.output.to_act == 0 {
+            "host-token"
+        } else {
+            "guest-token"
+        };
+        // A newer match version still accepts matching answer shapes from this seat.
+        let current = svc
+            .matches
+            .store_match(&match_id, record, old)
+            .await
+            .unwrap();
+        drain(&mut rx);
+        let error = svc
+            .answer_at_revision(token, &room_id, Answer::Bool(false), Some(old))
+            .await
+            .unwrap_err();
+        assert_eq!(error.code, ErrorCode::Conflict);
+        assert_eq!(
+            svc.matches.load_match(&match_id).await.unwrap().unwrap().1,
+            current
+        );
+        assert!(drain(&mut rx).is_empty());
+        svc.answer_at_revision(token, &room_id, Answer::Bool(false), Some(current))
+            .await
+            .unwrap();
     }
 
     #[tokio::test]

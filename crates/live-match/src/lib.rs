@@ -60,7 +60,9 @@ pub use scenario::{
     PLAYGROUND_FILLER_CARD, PLAYGROUND_FILLER_DECK_SIZE, Scenario, ScenarioError, ScenarioInstance,
     ScenarioSide, scenario_record,
 };
-pub use service::{ENGINE_STEP_FAILED, GRACE_SECS, GameResync, LiveError, LiveService, Rehydrated};
+pub use service::{
+    ENGINE_STEP_FAILED, GRACE_SECS, GameResync, LiveError, LiveService, Rehydrated, STALE_ANSWER,
+};
 pub use store::{
     MatchStore, MemStore, RecordingStatus, RedisStore, StoreError, Version, WriteFence,
 };
