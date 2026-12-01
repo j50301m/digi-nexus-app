@@ -169,7 +169,6 @@ export default function SearchPage() {
         </div>
       ) : (
         <>
-          <div className="mb-2 text-sm text-fg-muted">{t("search.total", { n: data.total })}</div>
           <div
             className={`grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 ${
               isPlaceholderData ? "opacity-60" : ""

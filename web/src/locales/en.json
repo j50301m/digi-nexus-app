@@ -7,7 +7,6 @@
   },
   "search": {
     "placeholder": "Search card name / effect…",
-    "total": "{{n}} cards",
     "noResults": "No matching cards",
     "loading": "Loading…",
     "error": "Unable to reach the server. Please try again later.",

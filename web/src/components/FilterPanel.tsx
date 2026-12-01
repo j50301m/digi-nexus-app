@@ -28,12 +28,12 @@ export default function FilterPanel({
   const { t } = useTranslation();
   return (
     <div className="panel overflow-hidden">
-      <div className="flex items-center justify-between px-2.5">
+      <div className="flex">
         <button
           type="button"
           onClick={onToggleOpen}
           aria-expanded={open}
-          className="-mx-1 flex min-h-10 items-center gap-2 px-1 text-xs font-extrabold text-fg"
+          className="focus-ring-visible flex min-h-10 min-w-0 flex-1 cursor-pointer items-center gap-2 px-2.5 text-left text-xs font-extrabold text-fg focus-visible:ring-inset focus-visible:ring-offset-0"
         >
           <span aria-hidden className="text-fg-muted">
             {open ? "▾" : "▸"}
@@ -49,7 +49,7 @@ export default function FilterPanel({
           <button
             type="button"
             onClick={onClear}
-            className="text-[11px] text-fg-muted hover:text-fg hover:underline"
+            className="focus-ring-visible min-h-10 shrink-0 cursor-pointer px-2.5 text-[11px] text-fg-muted hover:text-fg hover:underline focus-visible:ring-inset focus-visible:ring-offset-0"
           >
             {t("filter.clear")}
           </button>

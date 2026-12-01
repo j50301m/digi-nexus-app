@@ -7,7 +7,6 @@
   },
   "search": {
     "placeholder": "搜尋卡名 / 效果…",
-    "total": "共 {{n}} 張",
     "noResults": "沒有符合的卡片",
     "loading": "載入中…",
     "error": "無法連線到伺服器，請稍後再試。",
