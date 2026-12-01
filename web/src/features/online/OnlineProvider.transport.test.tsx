@@ -21,7 +21,7 @@ const observed = vi.hoisted(() => ({ controller: null as import("../battle/contr
 vi.mock("../battle/MatchView", () => ({ default: ({ controller }: { controller: import("../battle/controller").MatchController }) => {
   observed.controller = controller; return null;
 } }));
-vi.mock("../deck/useDeckChoices", () => ({ useDeckChoices: () => ({ decks: [], loading: false, error: false, retry() {} }) }));
+vi.mock("../deck/useDeckChoices", () => ({ useDeckChoices: () => ({ decks: [], drafts: [], hasAccount: !!auth.token, loading: false, error: false, retry() {} }) }));
 vi.mock("../deck/DeckCodeInput", () => ({ default: () => null }));
 import OnlinePlayPage from "../../pages/OnlinePlayPage";
 import RoomPanel from "./RoomPanel";

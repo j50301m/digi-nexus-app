@@ -8,7 +8,8 @@ use sea_orm::{
     ActiveModelTrait, ActiveValue::Set, ColumnTrait, ConnectionTrait, EntityTrait, PaginatorTrait,
     QueryFilter, QueryOrder,
 };
-use uuid::Uuid;
+use sha2::{Digest, Sha256};
+use uuid::{Builder, Uuid};
 
 use crate::RepoError;
 
@@ -35,6 +36,41 @@ pub async fn insert(
     name: &str,
     code: &str,
 ) -> Result<decks::Model, RepoError> {
+    insert_with_id(conn, user_id, name, code, Uuid::new_v4()).await
+}
+
+pub(crate) async fn insert_draft(
+    conn: &impl ConnectionTrait,
+    user_id: Uuid,
+    draft_id: Uuid,
+    name: &str,
+    code: &str,
+) -> Result<decks::Model, RepoError> {
+    // One account row per browser draft, even if a save response was lost.
+    let mut key = Sha256::new();
+    key.update(b"diginexus:saved-deck-draft:");
+    key.update(user_id.as_bytes());
+    key.update(draft_id.as_bytes());
+    let mut bytes = [0; 16];
+    bytes.copy_from_slice(&key.finalize()[..16]);
+    let id = Builder::from_custom_bytes(bytes).into_uuid();
+    if let Some(saved) = decks::Entity::find_by_id(id)
+        .filter(decks::Column::UserId.eq(user_id))
+        .one(conn)
+        .await?
+    {
+        return Ok(saved);
+    }
+    insert_with_id(conn, user_id, name, code, id).await
+}
+
+async fn insert_with_id(
+    conn: &impl ConnectionTrait,
+    user_id: Uuid,
+    name: &str,
+    code: &str,
+    id: Uuid,
+) -> Result<decks::Model, RepoError> {
     let count = decks::Entity::find()
         .filter(decks::Column::UserId.eq(user_id))
         .count(conn)
@@ -44,7 +80,7 @@ pub async fn insert(
     }
     let now = Utc::now();
     decks::ActiveModel {
-        id: Set(Uuid::new_v4()),
+        id: Set(id),
         user_id: Set(user_id),
         name: Set(name.to_string()),
         code: Set(code.to_string()),

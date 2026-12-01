@@ -37,8 +37,8 @@ async function call<T>(
 
 export const listSavedDecks = (token: string) => call<SavedDeck[]>("/v1/decks", token);
 
-export const createSavedDeck = (token: string, name: string, code: string) =>
-  call<SavedDeck>("/v1/decks", token, { method: "POST", body: { name, code } });
+export const createSavedDeck = (token: string, name: string, code: string, draftId?: string) =>
+  call<SavedDeck>("/v1/decks", token, { method: "POST", body: { name, code, draft_id: draftId } });
 
 export const updateSavedDeck = (token: string, id: string, body: { name?: string; code?: string }) =>
   call<SavedDeck>(`/v1/decks/${id}`, token, { method: "PUT", body });

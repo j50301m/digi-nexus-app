@@ -22,12 +22,14 @@ const persist = vi.fn();
 const unsynced = new Set<string>();
 let needsReload = false;
 let verified = true;
+let token: string | null = "account-a";
+const saveDraft = vi.fn<(draft: DeckEntry) => Promise<DeckEntry | null>>();
 let saveFailed = false;
 const retrySave = vi.fn();
 const flush = vi.fn(async () => {});
-vi.mock("../auth/AuthProvider", () => ({ useAuth: () => ({ token: "account-a", user: { email_verified: verified }, openLogin: vi.fn() }) }));
+vi.mock("../auth/AuthProvider", () => ({ useAuth: () => ({ token, user: token ? { email_verified: verified } : null, openLogin: vi.fn() }) }));
 vi.mock("./useDeckSync", () => ({
-  useDeckSync: () => ({ hydrate, persist, unsynced, syncing: false, flush, retry: retrySave, needsReload, failed: saveFailed }),
+  useDeckSync: () => ({ hydrate, persist, saveDraft, unsynced, syncing: false, flush, retry: retrySave, needsReload, failed: saveFailed }),
 }));
 vi.mock("../../api/client", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../../api/client")>()),
@@ -89,7 +91,13 @@ describe("DeckBuilder copy-cap refusal", () => {
     metaMock.mockImplementation(metaDefault!);
     saved = [fullPlayset()];
     needsReload = false;
+    Object.defineProperty(navigator, "locks", {
+      configurable: true, value: { request: async (_name: string, action: () => unknown) => action() },
+    });
+    token = "account-a";
     verified = true;
+    localStorage.clear();
+    saveDraft.mockReset();
     saveFailed = false;
     unsynced.clear();
     retrySave.mockClear();
@@ -100,6 +108,7 @@ describe("DeckBuilder copy-cap refusal", () => {
   afterEach(() => {
     act(() => root.unmount());
     host.remove();
+    Reflect.deleteProperty(navigator, "locks");
     vi.useRealTimers();
   });
 
@@ -108,12 +117,274 @@ describe("DeckBuilder copy-cap refusal", () => {
     await act(async () => {
       root.render(
         <QueryClientProvider client={qc}>
-          <DeckBuilder />
+          <DeckBuilder key={token ?? "guest"} />
         </QueryClientProvider>,
       );
       await settle();
     });
   };
+  const useStarter = async (set: string) => {
+    const picker = host.querySelector<HTMLSelectElement>("#starter-deck")!;
+    await act(async () => {
+      picker.value = set;
+      picker.dispatchEvent(new Event("change", { bubbles: true }));
+      await settle();
+    });
+  };
+  const pickerTrigger = () => host.querySelector<HTMLButtonElement>("button[aria-controls][aria-expanded]")!;
+  const pickerPanel = () => document.getElementById(pickerTrigger().getAttribute("aria-controls")!)!;
+  const deckButtons = () => [...pickerPanel().querySelectorAll<HTMLButtonElement>("ul button")];
+  const deckNames = () => deckButtons().map(button => button.firstElementChild?.textContent);
+  const activeSource = () => pickerPanel().querySelector('[aria-pressed="true"]')?.textContent;
+  const showDecks = (source: "accountDecks" | "localDrafts") => {
+    const control = [...pickerPanel().querySelectorAll<HTMLButtonElement>("[aria-pressed]")]
+      .find(button => button.textContent === `deck.${source}`)!;
+    act(() => control.click());
+  };
+  const chooseDeck = (name: string) => {
+    const button = deckButtons().find(entry => entry.firstElementChild?.textContent === name)!;
+    act(() => button.click());
+  };
+
+  it("adds starter decks beside the original and preserves guest drafts through reload and sign-in", async () => {
+    token = null;
+    await render();
+    await useStarter("ST1");
+    await useStarter("ST2");
+    expect(pickerPanel().hidden).toBe(true);
+    act(() => pickerTrigger().click());
+    expect(pickerPanel().hidden).toBe(false);
+    expect(activeSource()).toBeUndefined();
+    expect(deckNames()).toEqual(["New Deck", "ST-1 Gaia Red", "ST-2 Cocytus Blue"]);
+    expect(host.querySelector<HTMLInputElement>(".deck-name")?.value).toBe("ST-2 Cocytus Blue");
+
+    act(() => root.unmount());
+    root = createRoot(host);
+    await render();
+    act(() => pickerTrigger().click());
+    expect(deckNames()).toEqual(["New Deck", "ST-1 Gaia Red", "ST-2 Cocytus Blue"]);
+    token = "account-a";
+    await render();
+    act(() => pickerTrigger().click());
+    expect(activeSource()).toBe("deck.localDrafts");
+    expect(deckNames()).toEqual(["New Deck", "ST-1 Gaia Red", "ST-2 Cocytus Blue"]);
+    showDecks("accountDecks");
+    expect(deckNames()).toEqual(["Red"]);
+    chooseDeck("Red");
+    expect(pickerPanel().hidden).toBe(true);
+    expect(document.activeElement).toBe(pickerTrigger());
+    expect(host.querySelector<HTMLInputElement>(".deck-name")?.value).toBe("Red");
+    act(() => pickerTrigger().click());
+    expect(activeSource()).toBe("deck.accountDecks");
+    expect(deckButtons()[0].getAttribute("aria-current")).toBe("true");
+    showDecks("localDrafts");
+    chooseDeck("ST-1 Gaia Red");
+    expect(pickerPanel().hidden).toBe(true);
+    expect(host.querySelector<HTMLInputElement>(".deck-name")?.value).toBe("ST-1 Gaia Red");
+    act(() => pickerTrigger().click());
+    expect(activeSource()).toBe("deck.localDrafts");
+    expect(deckButtons()[1].getAttribute("aria-current")).toBe("true");
+    act(() => {
+      deckButtons()[0].focus();
+      host.querySelector<HTMLInputElement>(".deck-name")!.focus();
+    });
+    expect(pickerPanel().hidden).toBe(true);
+    act(() => pickerTrigger().click());
+    act(() => document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" })));
+    expect(pickerPanel().hidden).toBe(true);
+    expect(saveDraft).not.toHaveBeenCalled();
+  });
+
+  it("keeps a failed draft and consumes only the selected draft after an acknowledged save", async () => {
+    token = null;
+    await render();
+    await useStarter("ST1");
+    await useStarter("ST2");
+    token = "account-a";
+    verified = false;
+    await render();
+    act(() => pickerTrigger().click());
+    chooseDeck("ST-2 Cocytus Blue");
+    const transfer = () => buttonByText("deck.saveDraft")!;
+    expect(transfer().disabled).toBe(true);
+
+    verified = true;
+    await render();
+    saveDraft.mockRejectedValueOnce(new Error("connection lost")).mockImplementationOnce(async draft =>
+      ({ ...draft, id: "saved-starter" }));
+    await act(async () => { transfer().click(); await settle(); });
+    expect(host.textContent).toContain("deck.draftSaveError");
+    act(() => pickerTrigger().click());
+    expect(deckNames()).toContain("ST-2 Cocytus Blue");
+    act(() => pickerTrigger().click());
+
+    await act(async () => { transfer().click(); await settle(); });
+    act(() => pickerTrigger().click());
+    expect(activeSource()).toBe("deck.accountDecks");
+    expect(deckNames()).toEqual(["Red", "ST-2 Cocytus Blue"]);
+    expect(deckButtons()[1].getAttribute("aria-current")).toBe("true");
+    showDecks("localDrafts");
+    expect(deckNames()).toEqual(["New Deck", "ST-1 Gaia Red"]);
+    const draft = saveDraft.mock.calls[0][0].data;
+    expect(draft.main.reduce((total, card) => total + card.count, 0)).toBe(50);
+    expect(draft.eggs).toEqual([{ number: "ST2-01", count: 4 }]);
+    expect(draft.main.filter(card => ["ST2-06", "ST2-13", "ST2-16"].includes(card.number))).toEqual([
+      { number: "ST2-06", count: 4 }, { number: "ST2-13", count: 1 }, { number: "ST2-16", count: 3 },
+    ]);
+  });
+  it("can start a local draft and add a preset before verifying an account", async () => {
+    verified = false;
+    await render();
+    expect(buttonByText("+ deck.new")?.disabled).toBe(true);
+    expect(host.querySelector<HTMLSelectElement>("#starter-deck")?.disabled).toBe(true);
+    expect(buttonByText("deck.saveDraft")).toBeUndefined();
+    act(() => pickerTrigger().click());
+    showDecks("localDrafts");
+    act(() => buttonByText("deck.createLocalDraft")!.click());
+    expect(pickerPanel().hidden).toBe(true);
+    expect(buttonByText("deck.saveDraft")?.disabled).toBe(true);
+    await useStarter("ST1");
+    act(() => pickerTrigger().click());
+    expect(deckNames()).toEqual(["New Deck", "ST-1 Gaia Red"]);
+    expect(host.querySelector<HTMLInputElement>(".deck-name")?.value).toBe("ST-1 Gaia Red");
+    expect(saveDraft).not.toHaveBeenCalled();
+    act(() => root.unmount());
+    root = createRoot(host);
+    await render();
+    act(() => pickerTrigger().click());
+    expect(deckNames()).toEqual(["New Deck", "ST-1 Gaia Red"]);
+  });
+
+  it("can start a local draft when the account decks fail to load", async () => {
+    hydrate.mockRejectedValueOnce(new Error("unavailable"));
+    await render();
+    expect(host.textContent).toContain("deck.loadError");
+    act(() => buttonByText("deck.createLocalDraft")!.click());
+    expect(host.querySelector<HTMLInputElement>(".deck-name")?.value).toBe("New Deck");
+    expect(localStorage.length).toBe(1);
+    expect(buttonByText("+ deck.new")?.disabled).toBe(false);
+  });
+
+  it("creates blank and preset decks in the edited source even after browsing the other source", async () => {
+    await render();
+    act(() => pickerTrigger().click());
+    showDecks("localDrafts");
+    act(() => pickerTrigger().click());
+    act(() => buttonByText("+ deck.new")!.click());
+    await useStarter("ST2");
+    expect(localStorage.length).toBe(0);
+    act(() => pickerTrigger().click());
+    expect(activeSource()).toBe("deck.accountDecks");
+    expect(deckNames()).toEqual(["Red", "New Deck", "ST-2 Cocytus Blue"]);
+
+    showDecks("localDrafts");
+    act(() => buttonByText("deck.createLocalDraft")!.click());
+    act(() => pickerTrigger().click());
+    showDecks("accountDecks");
+    act(() => pickerTrigger().click());
+    act(() => buttonByText("+ deck.new")!.click());
+    await useStarter("ST1");
+    expect(localStorage.length).toBe(3);
+    act(() => pickerTrigger().click());
+    expect(activeSource()).toBe("deck.localDrafts");
+    expect(deckNames()).toEqual(["New Deck", "New Deck", "ST-1 Gaia Red"]);
+    showDecks("accountDecks");
+    expect(deckNames()).toEqual(["Red", "New Deck", "ST-2 Cocytus Blue"]);
+  });
+
+  it("closes a delete confirmation if another tab removes its draft", async () => {
+    token = null;
+    await render();
+    await useStarter("ST1");
+    token = "account-a";
+    await render();
+    const remove = [...host.querySelectorAll<HTMLButtonElement>("button")].find(button =>
+      button.textContent === "deck.delete")!;
+    act(() => remove.click());
+    const dialog = host.querySelector('[role="dialog"][aria-labelledby="deck-confirm-title"]');
+    expect(dialog?.textContent).toContain("ST-1 Gaia Red");
+    const staleConfirm = [...dialog!.querySelectorAll<HTMLButtonElement>("button")].find(button =>
+      button.textContent === "deck.confirmDelete")!;
+    expect(document.activeElement).toBe(staleConfirm);
+    act(() => staleConfirm.dispatchEvent(new KeyboardEvent("keydown", { key: "Tab", bubbles: true, cancelable: true })));
+    expect(document.activeElement).toBe(buttonByText("deck.cancel"));
+    const key = Object.keys(localStorage).find(key =>
+      localStorage.getItem(key)?.includes("ST-1 Gaia Red"))!;
+    await act(async () => {
+      localStorage.removeItem(key);
+      window.dispatchEvent(new StorageEvent("storage", { key }));
+      await settle();
+    });
+    expect(host.querySelector('[aria-labelledby="deck-confirm-title"]')).toBeNull();
+    act(() => staleConfirm.click());
+    expect(host.querySelector<HTMLInputElement>(".deck-name")?.value).toBe("Red");
+  });
+  it("keeps newer local edits when the server acknowledges an older draft", async () => {
+    token = null;
+    await render();
+    await useStarter("ST1");
+    token = "account-a";
+    await render();
+    let confirm: (() => void) | undefined;
+    saveDraft.mockImplementationOnce(draft => new Promise(resolve => {
+      confirm = () => resolve({ ...draft, id: "saved-starter" });
+    }));
+    const transfer = buttonByText("deck.saveDraft")!;
+    act(() => pickerTrigger().click());
+    act(() => transfer.click());
+    expect(pickerTrigger().disabled).toBe(true);
+    expect([...pickerPanel().querySelectorAll<HTMLButtonElement>("button")].every(button => button.disabled)).toBe(true);
+    act(() => document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" })));
+    const key = Object.keys(localStorage).find(key =>
+      localStorage.getItem(key)?.includes("ST-1 Gaia Red"))!;
+    const edited = JSON.parse(localStorage.getItem(key)!) as DeckEntry;
+    edited.data.name = "Edited in another tab";
+    await act(async () => {
+      localStorage.setItem(key, JSON.stringify(edited));
+      window.dispatchEvent(new StorageEvent("storage", { key }));
+      confirm?.();
+      await settle();
+    });
+    expect(host.querySelector<HTMLInputElement>(".deck-name")?.value).toBe("ST-1 Gaia Red");
+    act(() => pickerTrigger().click());
+    showDecks("localDrafts");
+    expect(deckNames()).toEqual(["New Deck", "Edited in another tab"]);
+    expect(host.textContent).toContain("deck.draftSavedKept");
+  });
+  it("does not remove a stored draft when the acknowledged save came from a failed local write", async () => {
+    token = null;
+    await render();
+    await useStarter("ST1");
+    token = "account-a";
+    await render();
+    const key = Object.keys(localStorage).find(key =>
+      localStorage.getItem(key)?.includes("ST-1 Gaia Red"))!;
+    const elsewhere = JSON.parse(localStorage.getItem(key)!) as DeckEntry;
+    const name = host.querySelector<HTMLInputElement>(".deck-name")!;
+    const storedSetItem = Storage.prototype.setItem;
+    const stub = vi.spyOn(Storage.prototype, "setItem").mockImplementationOnce(() => {
+      throw new DOMException("storage full", "QuotaExceededError");
+    });
+    await act(async () => {
+      Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value")!.set!.call(name, "Memory-only edit");
+      name.dispatchEvent(new Event("input", { bubbles: true }));
+      await settle();
+    });
+    stub.mockRestore();
+    expect(host.textContent).toContain("deck.draftStorageError");
+    elsewhere.data.name = "Different edit from a second tab";
+    await act(async () => {
+      storedSetItem.call(localStorage, key, JSON.stringify(elsewhere));
+      window.dispatchEvent(new StorageEvent("storage", { key }));
+      await settle();
+    });
+    saveDraft.mockImplementationOnce(async draft => ({ ...draft, id: "saved-starter" }));
+    const transfer = buttonByText("deck.saveDraft")!;
+    await act(async () => { transfer.click(); await settle(); });
+    expect(saveDraft.mock.calls[0][0].data.name).toBe("Memory-only edit");
+    expect(localStorage.getItem(key)).toContain("Different edit from a second tab");
+    expect(host.textContent).toContain("deck.draftSavedKept");
+  });
   const tileButton = (label: string) => host.querySelector<HTMLButtonElement>(`button[aria-label="${label}"]`);
   /** Type `name` into the add panel's search (fake timers on) and return its result tile. */
   const searchTile = async (name: string) => {
@@ -153,7 +424,7 @@ describe("DeckBuilder copy-cap refusal", () => {
     expect(buttonByText("deck.delete")!.disabled).toBe(true);
     expect(buttonByText("deck.confirmDelete")!.disabled).toBe(true);
     act(() => buttonByText("deck.confirmDelete")!.click());
-    expect(host.querySelector<HTMLSelectElement>(".deck-select")!.selectedOptions[0].textContent).toBe("Red");
+    expect(host.querySelector<HTMLInputElement>(".deck-name")?.value).toBe("Red");
   });
 
   it("refuses the shared fifth copy while the RB card detail is unavailable", async () => {
@@ -254,15 +525,10 @@ describe("DeckBuilder copy-cap refusal", () => {
       await settle();
     });
     expect(refusal()).toBeNull();
-    const sel = host.querySelector("select");
-    expect(sel?.value).not.toBe("d1");
-    const setter = Object.getOwnPropertyDescriptor(window.HTMLSelectElement.prototype, "value")?.set;
-    await act(async () => {
-      setter?.call(sel, "d1");
-      sel?.dispatchEvent(new Event("change", { bubbles: true }));
-      await settle();
-    });
-    expect(sel?.value).toBe("d1");
+    expect(host.querySelector<HTMLInputElement>(".deck-name")?.value).toBe("New Deck");
+    act(() => pickerTrigger().click());
+    chooseDeck("Red");
+    expect(host.querySelector<HTMLInputElement>(".deck-name")?.value).toBe("Red");
     expect(tileButton("Agumon +1")).not.toBeNull();
     expect(refusal()).toBeNull();
   });

@@ -1,11 +1,5 @@
-// One deck input: pick a saved deck or paste a code — either way the deck is
-// ingested IMMEDIATELY (debounced decode; the old blur-commit is gone), and once in force
-// the whole block becomes a summary card (name + counts) with a "change" affordance.
-// Shared by the hotseat starter (×2) and the online room (×1). The DRAFT text is
-// component-internal; the parent owns only the ACTIVE code (`activeCode` — for online that
-// is the server echo `you.deck_code`, so what this card shows is by construction the deck
-// that will actually play).
-import { useEffect, useRef, useState } from "react";
+// The summary shows the accepted deck. In an online room, its code comes from the server echo.
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { cardMetaFromDetail, decodeDeck, encodeDeck, getCardDetail, getRulesMeta, isNotFound } from "../../api/client";
@@ -15,6 +9,7 @@ import type { CardNumberAliases } from "../../lib/cardNumbers";
 import { cardLabel } from "./cardLabel";
 import { useRulesMeta } from "../../hooks/useRulesMeta";
 import { checkRestrictions, countCopies } from "../../lib/restriction";
+import { DeckSourceTabs, type DeckSource } from "./DeckSourceTabs";
 
 const DECODE_DEBOUNCE_MS = 400;
 
@@ -72,6 +67,8 @@ function judge(deck: CodecDeck, facts: CardFacts): Verdict | null {
 export default function DeckCodeInput({
   label,
   decks,
+  drafts,
+  hasAccount,
   activeCode,
   onCommit,
   onAttempt,
@@ -81,11 +78,13 @@ export default function DeckCodeInput({
 }: {
   label: string;
   decks: DeckEntry[];
+  drafts: DeckEntry[];
+  hasAccount: boolean;
   /** The deck currently IN FORCE (hotseat: parent state; online: the server echo). */
   activeCode: string | null | undefined;
   /** Fired the moment a pasted/picked code decodes successfully. */
   onCommit: (code: string) => void;
-  /** Fired when a NEW pick attempt starts (paste debounce / saved-deck pick),
+  /** Fired when a NEW pick attempt starts (paste debounce / deck selection),
    * BEFORE any gate — lets the online room clear a stale server rejection even when the
    * attempt ends up blocked client-side and never reaches pickDeck. */
   onAttempt?: () => void;
@@ -100,9 +99,13 @@ export default function DeckCodeInput({
   const queryClient = useQueryClient();
   const [draft, setDraft] = useState("");
   const [selected, setSelected] = useState("");
+  const [preferredSource, setPreferredSource] = useState<DeckSource | null>(null);
+  const source = !hasAccount ? "draft" : preferredSource ?? (decks.length || !drafts.length ? "account" : "draft");
+  const choices = source === "account" ? decks : drafts;
+  const prefix = source === "account" ? "saved:" : "draft:";
   // Forces the input UI while a deck is already in force (the "change" affordance).
   const [editing, setEditing] = useState(false);
-  const [decodeFailed, setDecodeFailed] = useState(false);
+  const [inputFailure, setInputFailure] = useState<"paste" | "pick" | null>(null);
   // The pick violates deck-construction rules — blocked BEFORE commit, in every
   // mode (the old flow let hot-seat carry a 0-card deck all the way to the Start button).
   // The violation itself is kept so the player is told WHICH rule, not just that one broke;
@@ -113,16 +116,12 @@ export default function DeckCodeInput({
   // A decode result only counts if the draft hasn't changed since it was sent.
   const draftSeq = useRef(0);
 
-  useEffect(() => {
-    if (selected && !decks.some((d) => `saved:${d.id}` === selected)) setSelected("");
-  }, [decks, selected]);
-
   // A newly in-force deck collapses the input back to the summary card and ends the
   // "waiting for the server echo" phase.
   useEffect(() => {
     if (activeCode) {
       setEditing(false);
-      setDecodeFailed(false);
+      setInputFailure(null);
       setVerdict(null);
     }
     setDecoding(false);
@@ -136,14 +135,23 @@ export default function DeckCodeInput({
   // Abandoning a draft (keep-current, saved-deck pick, change, disable, unmount) must also
   // abandon its pending debounce AND any in-flight decode — otherwise the stale result lands
   // later and silently swaps the deck (online: replaces the seat and un-readies it).
-  const cancelPending = () => {
+  const cancelPending = useCallback(() => {
     if (debounceRef.current != null) {
       window.clearTimeout(debounceRef.current);
       debounceRef.current = null;
     }
     draftSeq.current += 1;
     setDecoding(false);
-  };
+  }, []);
+  const clearPick = useCallback(() => {
+    cancelPending();
+    setSelected("");
+    setVerdict(null);
+    setInputFailure(null);
+  }, [cancelPending]);
+  useEffect(() => {
+    if (selected && !choices.some(deck => prefix + deck.id === selected)) clearPick();
+  }, [choices, clearPick, prefix, selected]);
   useEffect(
     () => () => {
       if (debounceRef.current != null) window.clearTimeout(debounceRef.current);
@@ -153,8 +161,7 @@ export default function DeckCodeInput({
   );
   useEffect(() => {
     if (disabled) cancelPending();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [disabled]);
+  }, [cancelPending, disabled]);
 
   const tryIngest = (raw: string) => {
     const code = raw.trim();
@@ -164,7 +171,7 @@ export default function DeckCodeInput({
     setVerdict(null);
     if (!code) {
       setDecoding(false);
-      setDecodeFailed(false);
+      setInputFailure(null);
       return;
     }
     onAttempt?.();
@@ -182,7 +189,7 @@ export default function DeckCodeInput({
         }
         // Prime the summary card's cache — the validation decode IS the data it needs.
         queryClient.setQueryData(["decodedDeck", code], decoded);
-        setDecodeFailed(false);
+        setInputFailure(null);
         // Collapse to the summary DIRECTLY — re-submitting the SAME code leaves the
         // activeCode value unchanged, so the [activeCode] effect alone would never fire
         // and the input would hang in edit mode with zero feedback. `decoding` stays on
@@ -195,14 +202,14 @@ export default function DeckCodeInput({
       .catch(() => {
         if (seq !== draftSeq.current) return;
         setDecoding(false);
-        setDecodeFailed(true);
+        setInputFailure("paste");
       });
   };
 
   const onDraftChange = (value: string) => {
     setDraft(value);
     setSelected("");
-    setDecodeFailed(false);
+    setInputFailure(null);
     setVerdict(null);
     // Also invalidates any IN-FLIGHT decode of the previous draft — its late result must
     // not commit a half-edited value.
@@ -211,58 +218,51 @@ export default function DeckCodeInput({
   };
 
   const onPick = async (value: string) => {
-    if (!value.startsWith("saved:")) return;
+    const deck = choices.find(entry => prefix + entry.id === value);
+    if (!deck) return;
     cancelPending();
+    setPreferredSource(source);
     // Taken right after the bump above: a later cancelPending (draft typed, change, keep-current,
     // disable, another pick) or unmount makes this pick's late results void.
     const seq = draftSeq.current;
     try {
-      const d = decks.find((x) => x.id === value.slice("saved:".length));
-      if (d) {
-        onAttempt?.();
-        // The pick is shown at once: the dropdown holds the chosen deck and the "checking" line
-        // covers the per-card lookups the gate needs (one request per distinct number). Left
-        // until the await, a re-render in between snaps the controlled select back to the old
-        // option, and the player waits on a silent dropdown. The previous attempt's verdict ends
-        // here too, as on a typed draft: it describes another deck, and would sit next to this
-        // pick for the whole wait.
-        setSelected(value);
-        setDecoding(true);
-        setDecodeFailed(false);
-        setVerdict(null);
-        // A saved-but-illegal deck (e.g. a 0-card work in progress) is blocked
-        // right here — same gate as the pasted-code path.
-        const codec = toCodec(d.data);
-        const verdict = judge(codec, await resolveMetas(queryClient, codec));
-        if (seq !== draftSeq.current) return; // superseded while the card facts loaded
-        if (verdict) {
-          setDecoding(false);
-          setDraft("");
-          setDecodeFailed(false);
-          setVerdict(verdict);
-          return;
-        }
-        const encoded = await encodeDeck(codec);
-        if (seq !== draftSeq.current) return; // superseded while encoding
+      onAttempt?.();
+      setSelected(value);
+      setDecoding(true);
+      setInputFailure(null);
+      setVerdict(null);
+      const codec = toCodec(deck.data);
+      const verdict = judge(codec, await resolveMetas(queryClient, codec));
+      if (seq !== draftSeq.current) return;
+      if (verdict) {
+        setDecoding(false);
         setDraft("");
-        setDecodeFailed(false);
-        setVerdict(null);
-        setEditing(false); // same-code re-pick must not hang in edit mode either
-        // `decoding` stays on: online it now waits for the server echo (cleared by the effects).
-        onCommit(encoded);
+        setVerdict(verdict);
+        return;
       }
+      const encoded = await encodeDeck(codec);
+      if (seq !== draftSeq.current) return;
+      setDraft("");
+      setEditing(false);
+      onCommit(encoded);
     } catch {
       // A superseded pick's failure belongs to nobody: the newer attempt owns the indicator.
       if (seq !== draftSeq.current) return;
       setSelected("");
       setDecoding(false);
-      setDecodeFailed(true);
+      setInputFailure("pick");
     }
   };
 
   // The same attempt again, for a pick whose card facts could not be read. Re-choosing the
   // option already selected fires no change event, so the retry is its own control.
   const retry = () => (selected ? void onPick(selected) : tryIngest(draft));
+  const changeSource = (next: DeckSource) => {
+    if (next === source) return;
+    setPreferredSource(next);
+    if (selected) clearPick();
+    else if (inputFailure === "pick") setInputFailure(null);
+  };
 
   const showSummary = !!activeCode && !editing;
   // While EDITING over an in-force deck, that deck silently remains the one that plays —
@@ -286,22 +286,23 @@ export default function DeckCodeInput({
             setEditing(true);
             setDraft("");
             setSelected("");
-            setDecodeFailed(false);
+            setInputFailure(null);
             setVerdict(null);
           }}
         />
       ) : (
         <>
+          {hasAccount && <DeckSourceTabs source={source} disabled={disabled} onChange={changeSource} />}
           <select
             aria-label={label}
-            className="panel px-2 py-1 text-fg"
+            className="deck-select min-h-10 w-full"
             value={selected}
-            disabled={disabled}
+            disabled={disabled || choices.length === 0}
             onChange={(e) => void onPick(e.target.value)}
           >
-            <option value="">{t("play.start.choose")}</option>
-            {decks.map((d) => (
-              <option key={d.id} value={`saved:${d.id}`}>
+            <option value="" disabled>{t(source === "draft" && !choices.length ? "deck.noLocalDrafts" : "play.start.choose")}</option>
+            {choices.map((d) => (
+              <option key={d.id} value={prefix + d.id}>
                 {d.data.name || d.id}
               </option>
             ))}
@@ -313,10 +314,10 @@ export default function DeckCodeInput({
             placeholder={t("play.start.codePlaceholder")}
             rows={2}
             disabled={disabled}
-            className={`field stat px-2 py-1 text-xs ${decodeFailed || rejected || verdict?.kind === "illegal" ? "border-danger" : ""}`}
+            className={`field stat px-2 py-1 text-xs ${inputFailure || rejected || verdict?.kind === "illegal" ? "border-danger" : ""}`}
           />
           {decoding && <p className="text-xs text-fg-muted">{t("deckInput.decoding")}</p>}
-          {decodeFailed && <p className="text-sm text-danger-text">{t("deckInput.badCode")}</p>}
+          {inputFailure && <p className="text-sm text-danger-text">{t("deckInput.badCode")}</p>}
           {verdict?.kind === "illegal" && (
             <>
               {/* The card and rule first; the general recital is context, so it comes smaller, after. */}
@@ -350,7 +351,7 @@ export default function DeckCodeInput({
               onClick={() => {
                 cancelPending();
                 setDraft("");
-                setDecodeFailed(false);
+                setInputFailure(null);
                 setVerdict(null);
                 setEditing(false);
               }}

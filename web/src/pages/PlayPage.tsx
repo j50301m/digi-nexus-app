@@ -41,7 +41,7 @@ function StartForm() {
   const { token } = useAuth();
   const navigate = useNavigate();
   const savedDecks = useDeckChoices();
-  const { decks } = savedDecks;
+  const { decks, drafts, hasAccount } = savedDecks;
   const [mode, setMode] = useState<Mode>("hotseat");
   const [codeA, setCodeA] = useState("");
   const [codeB, setCodeB] = useState("");
@@ -235,6 +235,8 @@ function StartForm() {
         <DeckCodeInput
           label={t("play.start.deckA")}
           decks={decks}
+          drafts={drafts}
+          hasAccount={hasAccount}
           activeCode={codeA}
           onCommit={setCodeA}
           warnRestrictions
@@ -242,6 +244,8 @@ function StartForm() {
         <DeckCodeInput
           label={isBot ? t("play.start.botDeck") : t("play.start.deckB")}
           decks={decks}
+          drafts={drafts}
+          hasAccount={hasAccount}
           activeCode={codeB}
           onCommit={setCodeB}
           warnRestrictions

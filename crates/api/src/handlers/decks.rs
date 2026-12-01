@@ -104,6 +104,7 @@ pub(crate) async fn list_saved(
 pub(crate) struct CreateDeckBody {
     name: String,
     code: String,
+    draft_id: Option<Uuid>,
 }
 
 /// POST `/v1/decks` (auth) — save a deck (422 at the 50-deck cap).
@@ -124,11 +125,16 @@ pub(crate) async fn create_saved(
     )
     .await
     .map_err(repo::RepoError::Db)?;
-    let deck = txn
-        .deck_repo()
-        .insert(user.id, body.name.trim(), &body.code)
-        .await
-        .map_err(map_deck_err)?;
+    let name = body.name.trim();
+    let repo = txn.deck_repo();
+    let deck = match body.draft_id {
+        Some(draft_id) => repo.insert_draft(user.id, draft_id, name, &body.code).await,
+        None => repo.insert(user.id, name, &body.code).await,
+    }
+    .map_err(map_deck_err)?;
+    if body.draft_id.is_some() && (deck.name != name || deck.code != body.code) {
+        return Err(ApiError(StatusCode::CONFLICT, "draft_already_saved".into()));
+    }
     txn.commit().await?;
     Ok((StatusCode::CREATED, Json(deck.into())))
 }

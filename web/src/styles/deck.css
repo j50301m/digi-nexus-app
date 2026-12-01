@@ -31,8 +31,30 @@
     background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'><path d='M2 4l4 4 4-4' fill='none' stroke='%230891b2' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg>");
   }
 
-  /* ===== deck name ===== */
-  /* Big underline-style title input; underline lights to accent on focus. */
+  .deck-picker-list {
+    @apply max-h-[min(13.5rem,40dvh)] space-y-0.5 overflow-y-auto overscroll-y-contain p-1;
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+    scrollbar-color: var(--fg-subtle) transparent;
+  }
+  .deck-source,
+  .deck-picker-entry {
+    @apply min-h-10 rounded-md px-2.5 py-2 text-sm text-fg hover:bg-surface-raised;
+    @apply focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent;
+  }
+  .deck-source {
+    @apply border border-transparent font-semibold text-fg-muted;
+  }
+  .deck-source[aria-pressed="true"],
+  .deck-picker-entry[aria-current="true"] {
+    @apply bg-surface-raised font-semibold text-fg;
+  }
+  .deck-source[aria-pressed="true"] {
+    @apply border-accent;
+  }
+  .deck-picker-entry {
+    @apply flex w-full items-center justify-between gap-2 text-left;
+  }
   .deck-name {
     @apply w-full border-0 border-b-2 border-border-strong bg-transparent px-0.5 pb-2.5 pt-1.5 text-2xl font-extrabold text-fg;
     @apply outline-none transition-colors placeholder:text-fg-subtle focus:border-accent;

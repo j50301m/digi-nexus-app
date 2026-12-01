@@ -421,6 +421,47 @@ async fn database_routes_preserve_reads_accounts_and_transactional_decks() {
         request(&app, "DELETE", &path, Some(token), Value::Null).await,
         (StatusCode::OK, json!({"deleted":true}))
     );
+    let draft_id = Uuid::new_v4();
+    let draft = json!({"name":"Local starter","code":code,"draft_id":draft_id});
+    let (first, retry) = tokio::join!(
+        request(&app, "POST", "/v1/decks", Some(token), draft.clone()),
+        request(&app, "POST", "/v1/decks", Some(token), draft.clone())
+    );
+    assert_eq!(first.0, StatusCode::CREATED);
+    assert_eq!(first, retry);
+    assert_eq!(uow.deck_repo().list(owner).await.unwrap().len(), 1);
+    assert_eq!(
+        request(
+            &app,
+            "POST",
+            "/v1/decks",
+            Some(token),
+            json!({"name":"Changed local copy","code":code,"draft_id":draft_id})
+        )
+        .await,
+        (StatusCode::CONFLICT, json!({"error":"draft_already_saved"}))
+    );
+    let (status, other_copy) =
+        request(&app, "POST", "/v1/decks", Some(&foreign), draft.clone()).await;
+    assert_eq!(status, StatusCode::CREATED);
+    assert_ne!(first.1["id"], other_copy["id"]);
+
+    let draft_path = format!("/v1/decks/{}", first.1["id"].as_str().unwrap());
+    let (status, _) = request(
+        &app,
+        "PUT",
+        &draft_path,
+        Some(token),
+        json!({"name":"Edited account copy"}),
+    )
+    .await;
+    assert_eq!(status, StatusCode::OK);
+    assert_eq!(
+        request(&app, "POST", "/v1/decks", Some(token), draft).await,
+        (StatusCode::CONFLICT, json!({"error":"draft_already_saved"}))
+    );
+    let (status, _) = request(&app, "DELETE", &draft_path, Some(token), Value::Null).await;
+    assert_eq!(status, StatusCode::OK);
     for _ in 0..repo::deck::MAX_DECKS_PER_USER - 1 {
         uow.deck_repo()
             .insert(owner, "Capacity", &code)

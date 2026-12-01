@@ -18,11 +18,15 @@ export interface DeckData {
   sideboard: DeckCard[];
 }
 
-/** An editable deck snapshot; unsaved drafts exist only in memory. */
+/** An editable deck snapshot. */
 export interface DeckEntry {
   id: string;
   data: DeckData;
   updatedAt: number;
+}
+
+export function isEmptyDeck(deck: DeckEntry): boolean {
+  return !deck.data.eggs.length && !deck.data.main.length && !deck.data.sideboard.length;
 }
 
 /** Minimal card info the builder needs to display + validate (per number). */

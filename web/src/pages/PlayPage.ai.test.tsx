@@ -10,7 +10,7 @@ vi.mock("react-i18next", () => ({ useTranslation: () => ({ t: (key: string) => k
 vi.mock("react-router-dom", () => ({ useNavigate: () => mocks.navigate }));
 vi.mock("../features/auth/AuthProvider", () => ({ useAuth: () => ({ token: mocks.token }) }));
 vi.mock("../features/auth/MemberGate", () => ({ default: ({ children }: { children: ReactNode }) => children }));
-vi.mock("../features/deck/useDeckChoices", () => ({ useDeckChoices: () => ({ decks: [], loading: false, error: false, retry: vi.fn() }) }));
+vi.mock("../features/deck/useDeckChoices", () => ({ useDeckChoices: () => ({ decks: [], drafts: [], hasAccount: !!mocks.token, loading: false, error: false, retry: vi.fn() }) }));
 vi.mock("../features/deck/SavedDeckStatus", () => ({ default: () => null }));
 vi.mock("../hooks/useRulesMeta", () => ({ useRulesMeta: () => ({ data: undefined }) }));
 vi.mock("../lib/activeMatch", () => ({ getActiveMatch: () => mocks.previous, setActiveMatch: mocks.active, clearActiveMatch: vi.fn() }));

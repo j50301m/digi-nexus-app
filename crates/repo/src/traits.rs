@@ -124,6 +124,17 @@ impl<C: ConnectionTrait> DeckRepoRef<'_, C> {
         crate::deck::insert(self.0, user_id, name, code).await
     }
 
+    /// Create a browser draft once per owner under the caller's account lock.
+    pub async fn insert_draft(
+        &self,
+        user_id: uuid::Uuid,
+        draft_id: uuid::Uuid,
+        name: &str,
+        code: &str,
+    ) -> Result<entity::decks::Model, RepoError> {
+        crate::deck::insert_draft(self.0, user_id, draft_id, name, code).await
+    }
+
     pub async fn update(
         &self,
         user_id: uuid::Uuid,

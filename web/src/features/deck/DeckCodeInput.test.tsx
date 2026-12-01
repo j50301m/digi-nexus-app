@@ -83,6 +83,8 @@ describe("DeckCodeInput draft abandonment", () => {
     decks: Parameters<typeof DeckCodeInput>[0]["decks"] = [],
     onAttempt?: () => void,
     warnRestrictions = false,
+    drafts: Parameters<typeof DeckCodeInput>[0]["drafts"] = [],
+    hasAccount = true,
   ) => {
     const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
     act(() => {
@@ -91,6 +93,8 @@ describe("DeckCodeInput draft abandonment", () => {
           <DeckCodeInput
             label="deck"
             decks={decks}
+            drafts={drafts}
+            hasAccount={hasAccount}
             activeCode={activeCode}
             onCommit={onCommit}
             onAttempt={onAttempt}
@@ -425,6 +429,56 @@ describe("DeckCodeInput draft abandonment", () => {
     id,
     updatedAt: 0,
     data: { name: id, language: "en", eggs: [card("ST1-01", 4)], main, sideboard: [] },
+  });
+
+  it("switches to a local deck without committing a pending account pick with the same ID", async () => {
+    const onCommit = vi.fn();
+    const account = savedDeck("same");
+    const local = { ...account, data: { ...account.data, name: "Local deck" } };
+    let finishAccountPick!: (code: string) => void;
+    encodeMock.mockReset().mockImplementationOnce(() => new Promise(resolve => { finishAccountPick = resolve; }))
+      .mockResolvedValueOnce("LOCAL-CODE");
+    render(null, onCommit, [account], undefined, false, [local]);
+    await pick("saved:same");
+    expect(encodeMock).toHaveBeenCalledTimes(1);
+    const localTab = [...host.querySelectorAll("button")].find(button => button.textContent === "deck.localDrafts")!;
+    act(() => localTab.click());
+    expect(localTab.getAttribute("aria-pressed")).toBe("true");
+    expect([...host.querySelectorAll("option")].map(option => option.value)).toEqual(["", "draft:same"]);
+    await pick("draft:same");
+    await act(async () => { finishAccountPick("ACCOUNT-CODE"); await settle(); });
+    expect(encodeMock.mock.calls[1][0].name).toBe("Local deck");
+    expect(onCommit.mock.calls).toEqual([["LOCAL-CODE"]]);
+    expect(host.querySelector("textarea")).not.toBeNull();
+  });
+
+  it("lets guests pick a local draft and rejects it if it does not pass construction rules", async () => {
+    const onCommit = vi.fn();
+    render(null, onCommit, [], undefined, false, [savedDeck("work-in-progress", [])], false);
+    expect(host.querySelector('[aria-label="deck.deckSource"]')).toBeNull();
+    await pick("draft:work-in-progress");
+    expect(line("deckInput.illegal.mainSize")).not.toBeUndefined();
+    expect(onCommit).not.toHaveBeenCalled();
+  });
+
+  it("clears pick errors on a source change and preserves errors for the pasted code", async () => {
+    const onCommit = vi.fn();
+    encodeMock.mockReset().mockRejectedValueOnce(new Error("connection lost"));
+    render(null, onCommit, [savedDeck("account")], undefined, false, [savedDeck("local")]);
+    await pick("saved:account");
+    expect(line("deckInput.badCode")).not.toBeUndefined();
+    const localTab = [...host.querySelectorAll("button")].find(button => button.textContent === "deck.localDrafts")!;
+    act(() => localTab.click());
+    expect(line("deckInput.badCode")).toBeUndefined();
+
+    decodeMock.mockRejectedValueOnce(new Error("invalid code"));
+    typeDraft("INVALID");
+    await act(async () => { vi.advanceTimersByTime(400); await settle(); });
+    const accountTab = [...host.querySelectorAll("button")].find(button => button.textContent === "deck.accountDecks")!;
+    act(() => accountTab.click());
+    expect(host.querySelector("textarea")?.value).toBe("INVALID");
+    expect(line("deckInput.badCode")).not.toBeUndefined();
+    expect(onCommit).not.toHaveBeenCalled();
   });
 
   // The gate has just fetched every card's detail, names included: a verdict names the card

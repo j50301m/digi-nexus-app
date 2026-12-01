@@ -3,18 +3,17 @@ import { useQueryClient } from "@tanstack/react-query";
 import { encodeDeck } from "../../api/client";
 import { createSavedDeck, deleteSavedDeck, updateSavedDeck } from "../../api/decks";
 import { AuthApiError } from "../../api/auth";
-import { toCodec, type DeckEntry } from "../../lib/deck";
+import { isEmptyDeck, toCodec, type DeckEntry } from "../../lib/deck";
 import { useAuth } from "../auth/AuthProvider";
 import { savedDeckQuery } from "./savedDecks";
 
 const SAVE_DELAY_MS = 1200;
 const fingerprint = (deck: DeckEntry) => JSON.stringify(toCodec(deck.data));
-const isEmpty = (deck: DeckEntry) => !deck.data.eggs.length && !deck.data.main.length && !deck.data.sideboard.length;
 type Accepted = { id: string; fingerprint: string };
 function newSession(token: string | null) {
   return {
     token, hydrated: false, desired: null as DeckEntry[] | null, pending: null as DeckEntry[] | null,
-    accepted: new Map<string, Accepted>(), failed: new Set<string>(), blocked: new Set<string>(),
+    accepted: new Map<string, Accepted>(), imported: new Map<string, Accepted>(), failed: new Set<string>(), blocked: new Set<string>(),
     timer: null as number | null, running: null as Promise<void> | null,
   };
 }
@@ -24,6 +23,7 @@ interface DeckSync {
   persist: (decks: DeckEntry[]) => void;
   flush: () => Promise<void>;
   retry: () => void;
+  saveDraft: (draft: DeckEntry) => Promise<DeckEntry | null>;
   unsynced: ReadonlySet<string>;
   syncing: boolean;
   needsReload: boolean;
@@ -48,7 +48,7 @@ export function DeckSyncProvider({ children }: { children: ReactNode }) {
     const dirty = new Set(session.failed);
     for (const deck of session.desired ?? []) {
       const saved = session.accepted.get(deck.id);
-      if ((!isEmpty(deck) || saved) && saved?.fingerprint !== fingerprint(deck)) dirty.add(deck.id);
+      if ((!isEmptyDeck(deck) || saved) && saved?.fingerprint !== fingerprint(deck)) dirty.add(deck.id);
     }
     for (const id of session.accepted.keys()) {
       if (session.desired && !session.desired.some(deck => deck.id === id)) dirty.add(id);
@@ -70,7 +70,7 @@ export function DeckSyncProvider({ children }: { children: ReactNode }) {
         const decks = session.pending;
         session.pending = null;
         const liveIds = new Set(decks.map(deck => deck.id));
-        for (const [localId, saved] of session.accepted) {
+        for (const [localId, saved] of [...session.accepted]) {
           if (liveIds.has(localId)) continue;
           if (current.current !== session) return;
           try {
@@ -91,7 +91,7 @@ export function DeckSyncProvider({ children }: { children: ReactNode }) {
           if (!saveAllowed.current) continue;
           const saved = session.accepted.get(deck.id);
           if (session.blocked.has(deck.id)) continue;
-          if (!saved && isEmpty(deck)) { session.failed.delete(deck.id); continue; }
+          if (!saved && isEmptyDeck(deck)) { session.failed.delete(deck.id); continue; }
           const next = fingerprint(deck);
           if (saved?.fingerprint === next && !session.failed.has(deck.id)) continue;
           let code: string;
@@ -129,7 +129,7 @@ export function DeckSyncProvider({ children }: { children: ReactNode }) {
     await flush();
     if (current.current !== session) return [];
     if (session.desired && (session.failed.size || session.desired.some(deck =>
-      (!isEmpty(deck) || session.accepted.has(deck.id)) && session.accepted.get(deck.id)?.fingerprint !== fingerprint(deck)))) return session.desired;
+      (!isEmptyDeck(deck) || session.accepted.has(deck.id)) && session.accepted.get(deck.id)?.fingerprint !== fingerprint(deck)))) return session.desired;
     const decks = await cache.fetchQuery(savedDeckQuery(session.token));
     if (current.current !== session) return [];
     session.accepted = new Map(decks.map(deck => [deck.id, { id: deck.id, fingerprint: fingerprint(deck) }]));
@@ -142,6 +142,13 @@ export function DeckSyncProvider({ children }: { children: ReactNode }) {
   const persist = useCallback((decks: DeckEntry[]) => {
     if (!session.token || !session.hydrated || current.current !== session) return;
     if (session.desired === decks) return;
+    for (const deck of decks) {
+      const imported = session.imported.get(deck.id);
+      if (imported) {
+        session.accepted.set(deck.id, imported);
+        session.imported.delete(deck.id);
+      }
+    }
     for (const id of session.failed) {
       if (!session.accepted.has(id) && !session.blocked.has(id) && !decks.some(deck => deck.id === id)) {
         session.failed.delete(id);
@@ -154,6 +161,20 @@ export function DeckSyncProvider({ children }: { children: ReactNode }) {
     session.timer = window.setTimeout(() => { void flush(); }, SAVE_DELAY_MS);
     report();
   }, [session, flush, report]);
+
+  const saveDraft = useCallback(async (draft: DeckEntry): Promise<DeckEntry | null> => {
+    if (!session.token || !session.hydrated || !saveAllowed.current || current.current !== session) return null;
+    const data = { ...draft.data, name: draft.data.name.trim() };
+    const code = await encodeDeck(toCodec(data));
+    if (!saveAllowed.current || current.current !== session) return null;
+    const row = await createSavedDeck(session.token, data.name, code, draft.id);
+    if (current.current !== session) return null;
+    const accepted = { id: row.id, data, updatedAt: row.updated_at };
+    // Adopt the confirmed row only when the editor includes it in its next save snapshot.
+    session.imported.set(row.id, { id: row.id, fingerprint: fingerprint(accepted) });
+    void cache.invalidateQueries({ queryKey: savedDeckQuery(session.token).queryKey });
+    return accepted;
+  }, [cache, session]);
 
   const retry = useCallback(() => {
     session.pending = session.desired;
@@ -170,7 +191,7 @@ export function DeckSyncProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     current.current = session;
     const beforeUnload = (event: BeforeUnloadEvent) => {
-      const dirty = session.desired?.some(deck => (!isEmpty(deck) || session.accepted.has(deck.id)) && session.accepted.get(deck.id)?.fingerprint !== fingerprint(deck));
+      const dirty = session.desired?.some(deck => (!isEmptyDeck(deck) || session.accepted.has(deck.id)) && session.accepted.get(deck.id)?.fingerprint !== fingerprint(deck));
       if (session.pending || session.running || session.failed.size || dirty) {
         event.preventDefault(); event.returnValue = "";
       }
@@ -184,12 +205,12 @@ export function DeckSyncProvider({ children }: { children: ReactNode }) {
   }, [session]);
 
   const value = useMemo(() => ({
-    hydrate, persist, flush, retry,
+    hydrate, persist, flush, retry, saveDraft,
     unsynced: status.session === session ? status.unsynced : new Set<string>(),
     syncing: status.session === session && status.syncing,
     needsReload: status.session === session && status.needsReload,
     failed: status.session === session && status.failed,
-  }), [hydrate, persist, flush, retry, status, session]);
+  }), [hydrate, persist, flush, retry, saveDraft, status, session]);
   return <Context.Provider value={value}>{children}</Context.Provider>;
 }
 

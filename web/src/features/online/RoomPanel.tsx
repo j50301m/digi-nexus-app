@@ -21,7 +21,7 @@ export default function RoomPanel() {
   const { state, errorText, pickDeck, clearError, setReady, leaveRoom, setRoomPassword } =
     useOnline();
   const savedDecks = useDeckChoices();
-  const { decks } = savedDecks;
+  const { decks, drafts, hasAccount } = savedDecks;
   // Host-side password editor dialog.
   const [pwDialogOpen, setPwDialogOpen] = useState(false);
   // Resolve violated card numbers to localized names (same format as the
@@ -161,6 +161,8 @@ export default function RoomPanel() {
           <DeckCodeInput
             label={`${t("online.room.you")} — ${you.display_name}`}
             decks={decks}
+            drafts={drafts}
+            hasAccount={hasAccount}
             // The summary card keys off the SERVER echo — what it shows is by
             // construction the deck that will play. A rejected pick clears the seat
             // server-side, so the card falls back to the input state on its own.

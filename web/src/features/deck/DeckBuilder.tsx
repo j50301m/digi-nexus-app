@@ -9,6 +9,7 @@ import {
   copyCapHit,
   emptyDeck,
   fromCodec,
+  isEmptyDeck,
   newId,
   pileFor,
   toCodec,
@@ -20,12 +21,18 @@ import {
 } from "../../lib/deck";
 import type { SearchDoc } from "../../types";
 import { useDeckSync } from "./useDeckSync";
+import { STARTER_DECKS, starterDeck } from "./starterDecks";
+import { useGuestDecks } from "./useGuestDecks";
+import { DeckPicker } from "./DeckPicker";
+import type { DeckSource } from "./DeckSourceTabs";
+import { AuthApiError } from "../../api/auth";
 import { groupColors, groupMain } from "./grouping";
 import { StackGroup } from "./StackGroup";
 import { AddPanel } from "./AddPanel";
 import { LegalityBar } from "./LegalityBar";
 import type { RefusedAdd, RefusedMeta } from "./CapReachedLine";
 import { useRulesMeta } from "../../hooks/useRulesMeta";
+import { useFocusTrap } from "../../hooks/useFocusTrap";
 import { aliasesFromMetas } from "../../lib/cardNumbers";
 import { checkRestrictions, countCopies } from "../../lib/restriction";
 import { useAuth } from "../auth/AuthProvider";
@@ -34,10 +41,19 @@ import { useAuth } from "../auth/AuthProvider";
  * A retry the player asks for is not counted against it. */
 const MAX_AUTO_META_ATTEMPTS = 3;
 
+const deckEntry = (data = emptyDeck()): DeckEntry => ({ id: newId(), data, updatedAt: Date.now() });
+const hasDraftContent = (entry: DeckEntry) => !isEmptyDeck(entry) || entry.data.name !== emptyDeck().name;
+
 export default function DeckBuilder() {
   const { t, i18n } = useTranslation();
   const { token, user, openLogin } = useAuth();
   const [decks, setDecks] = useState<DeckEntry[]>([]);
+  const { drafts, readDrafts, addDraft, editDraft, removeDraft, storageFailed } = useGuestDecks();
+  const [pendingAction, setPendingAction] = useState<"import" | "transfer" | null>(null);
+  const actionInFlight = useRef(false);
+  const busy = pendingAction !== null;
+  const mounted = useRef(false);
+  const [transferFeedback, setTransferFeedback] = useState<string | null>(null);
   const [currentId, setCurrentId] = useState("");
   const [metas, setMetas] = useState<Record<string, CardMeta>>({});
   const [panel, setPanel] = useState<null | "import" | "export">(null);
@@ -57,34 +73,48 @@ export default function DeckBuilder() {
   const [aliasUnavailable, setAliasUnavailable] = useState(false);
 
   // Delete-confirm dialog open state + a ref to restore focus on close.
-  const [confirmOpen, setConfirmOpen] = useState(false);
+  const [confirmId, setConfirmId] = useState<string | null>(null);
   const confirmBtnRef = useRef<HTMLButtonElement>(null);
+  const confirmDialogRef = useRef<HTMLDivElement>(null);
 
-  const { hydrate, persist, flush, retry, unsynced, syncing, needsReload, failed } = useDeckSync();
+  const { hydrate, persist, flush, retry, saveDraft, unsynced, syncing, needsReload, failed } = useDeckSync();
 
-  // The one way `currentId` changes (hydrate, new, delete, the dropdown), so it is also the one
-  // place a refusal ends on a switch. Stable so the hydrate effect can list it as a dep.
+  // A refusal belongs to the deck that was open when it occurred.
   const switchDeck = useCallback((id: string) => {
     setCurrentId(id);
     setRefused(null);
     setAliasUnavailable(false);
+    setTransferFeedback(null);
+  }, []);
+
+  useEffect(() => {
+    mounted.current = true;
+    return () => { mounted.current = false; };
   }, []);
 
   useEffect(() => {
     let stale = false;
     setLoadFailed(false);
+    const local = [...readDrafts()].sort((a, b) => b.updatedAt - a.updatedAt);
+    if (!token) {
+      const saved = local[0];
+      const draft = saved ?? deckEntry();
+      if (!saved) addDraft(draft);
+      switchDeck(draft.id);
+      return;
+    }
+    const draft = local.find(hasDraftContent);
+    if (draft) setCurrentId(id => id || draft.id);
     void hydrate().then((loaded) => {
       if (stale) return;
-      const list = loaded.length ? loaded : [{ id: newId(), data: emptyDeck(), updatedAt: Date.now() }];
+      const list = loaded.length ? loaded : [deckEntry()];
       setDecks(list);
-      switchDeck(list[0].id);
+      setCurrentId(id => id || list[0].id);
     }).catch(() => {
       if (!stale) setLoadFailed(true);
     });
-    return () => {
-      stale = true;
-    };
-  }, [hydrate, switchDeck, loadAttempt]);
+    return () => { stale = true; };
+  }, [token, hydrate, switchDeck, loadAttempt, readDrafts, addDraft]);
 
   useEffect(() => () => { void flush(); }, [flush]);
 
@@ -94,8 +124,14 @@ export default function DeckBuilder() {
     if (decks.length) persist(decks);
   }, [decks, persist]);
 
-  const current = decks.find((d) => d.id === currentId);
+  const selectedDraft = drafts.find(draft => draft.id === currentId);
+  const accountDeck = selectedDraft ? undefined : decks.find(saved => saved.id === currentId) ?? decks[0];
+  const localDraft = selectedDraft ?? (accountDeck ? undefined : drafts[0]);
+  const current = localDraft ?? accountDeck;
+  const confirmDraft = confirmId ? drafts.find(entry => entry.id === confirmId) : undefined;
+  const confirmDeck = confirmDraft ?? (confirmId ? decks.find(entry => entry.id === confirmId) : undefined);
   const deck = current?.data;
+  useFocusTrap(confirmDialogRef, !!confirmDeck);
 
   // Functional updaters: edits must read the freshest `decks`, or two updates dispatched
   // from the same render (e.g. rapid +/- clicks) would each start from a stale snapshot and
@@ -105,14 +141,9 @@ export default function DeckBuilder() {
   const update = (mut: (d: DeckData) => DeckData) => {
     setRefused(null);
     setAliasUnavailable(false);
-    setDecks((prev) =>
-      prev.map((ld) => (ld.id === currentId ? { ...ld, data: mut(ld.data), updatedAt: Date.now() } : ld)),
-    );
-  };
-  const replaceData = (data: DeckData) => {
-    setRefused(null);
-    setAliasUnavailable(false);
-    setDecks((prev) => prev.map((ld) => (ld.id === currentId ? { ...ld, data, updatedAt: Date.now() } : ld)));
+    if (localDraft) editDraft(localDraft.id, mut);
+    else setDecks(prev => prev.map(entry =>
+      entry.id === current?.id ? { ...entry, data: mut(entry.data), updatedAt: Date.now() } : entry));
   };
 
   // Per-number fetch bookkeeping, kept out of state so a failure does not re-render (and, with
@@ -181,23 +212,44 @@ export default function DeckBuilder() {
     });
   }, [deck, metas, aliases]);
 
+  const closeConfirm = useCallback(() => {
+    setConfirmId(null);
+    confirmBtnRef.current?.focus();
+  }, []);
+
   // Esc closes the delete-confirm dialog; restore focus to the trigger on close.
   useEffect(() => {
-    if (!confirmOpen) return;
-    confirmBtnRef.current?.focus();
+    if (!confirmId) return;
+    if (!confirmDeck) {
+      closeConfirm();
+      return;
+    }
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setConfirmOpen(false);
+      if (e.key === "Escape") closeConfirm();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [confirmOpen]);
+  }, [confirmId, confirmDeck, closeConfirm]);
+
+  const newDeck = (source: DeckSource, data?: DeckData) => {
+    const entry = deckEntry(data);
+    if (source === "account") setDecks(prev => [...prev, entry]);
+    else addDraft(entry);
+    setPanel(null);
+    switchDeck(entry.id);
+  };
 
   if (!deck) return (
     <div className="mx-auto max-w-[1240px] px-4 py-6 sm:px-7">
       <p role="status" className={loadFailed ? "text-danger-text" : "text-fg-muted"}>
         {t(loadFailed ? "deck.loadError" : "deck.loading")}
       </p>
-      {loadFailed && <button type="button" className="btn btn-ghost mt-3" onClick={() => setLoadAttempt(value => value + 1)}>{t("deck.retry")}</button>}
+      {loadFailed && (
+        <div className="mt-3 flex flex-wrap gap-2">
+          <button type="button" className="btn btn-ghost" onClick={() => setLoadAttempt(value => value + 1)}>{t("deck.retry")}</button>
+          <button type="button" className="btn btn-accent" onClick={() => newDeck("draft")}>{t("deck.createLocalDraft")}</button>
+        </div>
+      )}
     </div>
   );
 
@@ -255,17 +307,29 @@ export default function DeckBuilder() {
   };
 
   const onImport = async () => {
+    if (actionInFlight.current) return;
     setCodeErr("");
     if (!code.trim()) {
       setCodeErr(t("deck.codeEmpty"));
       return;
     }
+    actionInFlight.current = true;
+    setPendingAction("import");
     try {
-      replaceData(fromCodec(await decodeDeck(code.trim())));
+      const data = fromCodec(await decodeDeck(code.trim()));
+      if (!mounted.current) return;
+      if (localDraft && !readDrafts().some(entry => entry.id === localDraft.id)) {
+        setCodeErr(t("deck.draftMissing"));
+        return;
+      }
+      update(() => data);
       setPanel(null);
       setCode("");
     } catch {
-      setCodeErr(t("deck.importError"));
+      if (mounted.current) setCodeErr(t("deck.importError"));
+    } finally {
+      actionInFlight.current = false;
+      if (mounted.current) setPendingAction(null);
     }
   };
   const onExport = async () => {
@@ -285,36 +349,86 @@ export default function DeckBuilder() {
     window.setTimeout(() => setCopied(false), 1500);
   };
 
-  const newDeck = () => {
-    const ld = { id: newId(), data: emptyDeck(), updatedAt: Date.now() };
-    setDecks((prev) => [...prev, ld]);
-    switchDeck(ld.id);
+  const currentSource: DeckSource = localDraft ? "draft" : "account";
+  const canCreateDeck = !busy &&
+    (currentSource === "draft" || (user?.email_verified === true && decks.length > 0));
+  const deleteDeck = async () => {
+    if (!confirmDeck || actionInFlight.current) return;
+    const id = confirmDeck.id;
+    if (confirmDraft) {
+      await removeDraft(id);
+      if (!mounted.current) return;
+      const next = readDrafts()[0] ?? decks[0];
+      if (next) switchDeck(next.id);
+      else if (!token) newDeck("draft");
+      else switchDeck("");
+    } else {
+      if (needsReload || !decks.some(entry => entry.id === id)) return;
+      const rest = decks.filter(entry => entry.id !== id);
+      const next = rest.length ? rest : [deckEntry()];
+      setDecks(next);
+      switchDeck(next[0].id);
+    }
+    closeConfirm();
   };
-  const deleteDeck = () => {
-    if (needsReload) return;
-    const rest = decks.filter((d) => d.id !== currentId);
-    const next = rest.length ? rest : [{ id: newId(), data: emptyDeck(), updatedAt: Date.now() }];
-    setDecks(next);
-    switchDeck(next[0].id);
-    setConfirmOpen(false);
+
+  const transferDraft = async () => {
+    if (!localDraft || !user?.email_verified || actionInFlight.current) return;
+    actionInFlight.current = true;
+    setPendingAction("transfer");
+    setTransferFeedback(null);
+    try {
+      const saved = await saveDraft(localDraft);
+      if (!mounted.current) return;
+      if (!saved) {
+        setTransferFeedback("deck.draftSaveError");
+        return;
+      }
+      const removed = await removeDraft(localDraft.id, localDraft);
+      if (!mounted.current) return;
+      setDecks(prev => prev.some(entry => entry.id === saved.id) ? prev : [...prev, saved]);
+      switchDeck(saved.id);
+      setPanel(null);
+      setTransferFeedback(removed ? "deck.draftSaved" : "deck.draftSavedKept");
+    } catch (error) {
+      if (mounted.current) {
+        setTransferFeedback(error instanceof AuthApiError && error.status === 422
+          ? "deck.draftLimit" : error instanceof AuthApiError && error.message === "draft_already_saved"
+            ? "deck.draftAlreadySaved" : "deck.draftSaveError");
+      }
+    } finally {
+      actionInFlight.current = false;
+      if (mounted.current) setPendingAction(null);
+    }
   };
 
   return (
     <CardHoverProvider>
     <div className="mx-auto max-w-[1240px] px-4 py-6 sm:px-7">
       {/* top bar */}
-      <div className="mb-4 flex flex-wrap items-center gap-2.5">
+      <div className="relative mb-4 flex flex-wrap items-center gap-2.5">
         <h1 className="page-title whitespace-nowrap">{t("deck.pageTag")}</h1>
-        <select value={currentId} onChange={(e) => switchDeck(e.target.value)} className="deck-select">
-          {decks.map((d) => (
-            <option key={d.id} value={d.id}>
-              {d.data.name || "—"}
-            </option>
-          ))}
-        </select>
-        <button onClick={newDeck} className="btn btn-accent">
-          + {t("deck.new")}
-        </button>
+        <DeckPicker accountDecks={token ? decks : undefined} drafts={drafts}
+          currentId={current.id} currentSource={currentSource}
+          disabled={busy} loadFailed={loadFailed} onChoose={switchDeck}
+          onCreateDraft={() => newDeck("draft")} />
+        <div className="flex flex-wrap items-center gap-2.5">
+          <button onClick={() => newDeck(currentSource)} disabled={!canCreateDeck} className="btn btn-accent">
+            + {t("deck.new")}
+          </button>
+          {token && localDraft && (
+            <button
+              type="button"
+              className="btn border border-accent bg-accent/10 font-semibold text-fg enabled:hover:bg-accent/20
+                disabled:border-border-strong disabled:bg-surface-raised disabled:text-fg-muted disabled:opacity-100"
+              onClick={() => void transferDraft()}
+              disabled={!user?.email_verified || isEmptyDeck(localDraft) || !deck.name.trim() ||
+                panel === "import" || busy || decks.length === 0}
+            >
+              {t(pendingAction === "transfer" ? "deck.syncing" : "deck.saveDraft")}
+            </button>
+          )}
+        </div>
         {syncing ? (
           <span className="text-xs text-fg-muted" role="status">
             ⟳ {t("deck.syncing")}
@@ -324,8 +438,9 @@ export default function DeckBuilder() {
             ⚠ {t("deck.unsynced", { count: unsynced.size })}
           </span>
         ) : null}
-        <div className="ml-auto flex gap-2.5">
+        <div className="ml-auto flex flex-wrap justify-end gap-2.5">
           <button
+            disabled={busy}
             onClick={() => {
               setPanel("import");
               setCode("");
@@ -338,16 +453,22 @@ export default function DeckBuilder() {
           <button onClick={onExport} className="btn btn-ghost">
             ↥ {t("deck.export")}
           </button>
-          <button ref={confirmBtnRef} onClick={() => setConfirmOpen(true)} disabled={needsReload} className="btn btn-danger">
+          <button ref={confirmBtnRef} onClick={() => setConfirmId(current.id)} disabled={busy || (needsReload && !localDraft)} className="btn btn-danger">
             {t("deck.delete")}
           </button>
         </div>
       </div>
 
+      {transferFeedback && <p role="status" className="mb-4 text-sm text-fg-muted">{t(transferFeedback)}</p>}
       {!token && <p className="mb-4 text-sm text-warning-text">
         {t("deck.loginToSave")}{" "}<button type="button" className="btn btn-ghost text-warning-text hover:text-warning-text" onClick={openLogin}>{t("auth.loginRegister")}</button>
       </p>}
       {token && !user?.email_verified && <p className="mb-4 text-sm text-warning-text" role="status">{t("deck.verifyToSave")}</p>}
+      {loadFailed && <div className="mb-4 flex items-center gap-2 text-sm text-warning-text" role="status">
+        {t("deck.loadError")}
+        <button type="button" className="btn btn-ghost" onClick={() => setLoadAttempt(value => value + 1)}>{t("deck.retry")}</button>
+      </div>}
+      {storageFailed && <p role="status" className="mb-4 text-sm text-warning-text">{t("deck.draftStorageError")}</p>}
       {!syncing && failed && <div className="mb-4 flex flex-wrap items-center gap-3 text-sm text-warning-text" role="status">
         <span>{t(needsReload ? "deck.reloadBeforeSave" : "deck.unsyncedHint")}</span>
         {!needsReload && <button type="button" className="btn btn-ghost" onClick={retry}>{t("deck.retry")}</button>}
@@ -358,7 +479,10 @@ export default function DeckBuilder() {
       {/* deck name */}
       <input
         value={deck.name}
-        onChange={(e) => update((d) => ({ ...d, name: e.target.value }))}
+        onChange={(e) => {
+          const name = e.target.value;
+          update(d => ({ ...d, name }));
+        }}
         placeholder={t("deck.namePlaceholder")}
         className="deck-name mb-4"
         aria-label={t("deck.namePlaceholder")}
@@ -390,7 +514,7 @@ export default function DeckBuilder() {
           {codeErr && <div className="mt-2 text-xs text-danger-text">{codeErr}</div>}
           <div className="mt-3 flex gap-2.5">
             {panel === "import" ? (
-              <button onClick={onImport} className="btn btn-accent">
+              <button onClick={onImport} className="btn btn-accent" disabled={busy}>
                 {t("deck.import")}
               </button>
             ) : (
@@ -438,28 +562,42 @@ export default function DeckBuilder() {
           ))}
         </div>
 
-        {/* add cards */}
-        <AddPanel onAdd={addFromResult} refused={refused} metas={metas} />
+        <div className="flex min-w-0 flex-col gap-4">
+          <AddPanel onAdd={addFromResult} refused={refused} metas={metas} />
+          <div className="panel p-3">
+            <label htmlFor="starter-deck" className="mb-2 block text-sm font-semibold">{t("deck.starterDecks")}</label>
+            <select id="starter-deck" value="" className="deck-select min-h-10 w-full"
+              disabled={!canCreateDeck}
+              onChange={event => {
+                const data = starterDeck(event.target.value);
+                if (data) newDeck(currentSource, data);
+              }}>
+              <option value="" disabled>{t("deck.chooseStarter")}</option>
+              {STARTER_DECKS.map(entry => <option key={entry.set} value={entry.set}>{entry.name}</option>)}
+            </select>
+          </div>
+        </div>
       </div>
 
       {/* delete confirmation dialog */}
-      {confirmOpen && (
+      {confirmDeck && (
         <div
           className="deck-confirm-scrim"
           onClick={(e) => {
-            if (e.target === e.currentTarget) setConfirmOpen(false);
+            if (e.target === e.currentTarget) closeConfirm();
           }}
         >
-          <div className="deck-confirm" role="dialog" aria-modal="true" aria-labelledby="deck-confirm-title">
+          <div ref={confirmDialogRef} className="deck-confirm" role="dialog" aria-modal="true" aria-labelledby="deck-confirm-title">
             <h3 id="deck-confirm-title" className="mb-2 text-lg font-extrabold text-danger-text">
               {t("deck.confirmTitle")}
             </h3>
-            <p className="text-sm leading-relaxed text-fg-muted">{t("deck.confirmBody", { name: deck.name || "—" })}</p>
+            <p className="text-sm leading-relaxed text-fg-muted">{t("deck.confirmBody", { name: confirmDeck.data.name || "—" })}</p>
             <div className="mt-5 flex justify-end gap-2.5">
-              <button onClick={() => setConfirmOpen(false)} className="btn btn-ghost">
+              <button onClick={closeConfirm} className="btn btn-ghost">
                 {t("deck.cancel")}
               </button>
-              <button autoFocus onClick={deleteDeck} disabled={needsReload} className="btn btn-danger-solid">
+              <button autoFocus onClick={() => void deleteDeck()}
+                disabled={busy || (needsReload && !confirmDraft)} className="btn btn-danger-solid">
                 {t("deck.confirmDelete")}
               </button>
             </div>

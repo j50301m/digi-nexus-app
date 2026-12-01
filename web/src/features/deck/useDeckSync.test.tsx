@@ -316,3 +316,20 @@ it.each(["resource_busy", "protection_unavailable"])("can manually retry a new d
   expect(createSavedDeck).toHaveBeenCalledTimes(2);
   expect(sync.unsynced.size).toBe(0);
 });
+
+it("adopts an acknowledged browser draft without creating it again in normal sync", async () => {
+  await render();
+  const initial = await hydrate();
+  let imported: DeckEntry | null = null;
+  await act(async () => { imported = await sync.saveDraft(oldDeck); });
+  expect(createSavedDeck).toHaveBeenCalledExactlyOnceWith(
+    "account-a", oldDeck.data.name, JSON.stringify(toCodec(oldDeck.data)), oldDeck.id,
+  );
+  expect(imported).toMatchObject({ id: "created-0", data: oldDeck.data });
+  if (!imported) throw new Error("expected a confirmed draft");
+  const confirmed = imported;
+  await act(async () => { sync.persist([...initial, confirmed]); await sync.flush(); });
+  expect(createSavedDeck).toHaveBeenCalledTimes(1);
+  expect(updateSavedDeck).not.toHaveBeenCalled();
+  expect(deleteSavedDeck).not.toHaveBeenCalled();
+});
